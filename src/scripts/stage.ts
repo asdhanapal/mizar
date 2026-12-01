@@ -793,7 +793,10 @@ export async function mountStage(canvas: HTMLCanvasElement, kind: Kind): Promise
   camera.lookAt(0, 0, 0);
 
   const ctx: Ctx = { renderer, disposables: [], geos: [], mats: [], textures: [], aniso: Math.min(8, renderer.capabilities.getMaxAnisotropy()) };
+  // Split into two ticks (object, then background network) so this never shows up as one long task,
+  // even when requestIdleCallback has to run it eagerly (its 2500ms timeout, or a device that lacks it).
   const built = builders[kind](ctx);
+  await new Promise<void>((resolve) => setTimeout(resolve, 0));
   const holder = new Group();
   holder.add(built.root);
   const orbit = makeNetwork(ctx, NETS[kind]);

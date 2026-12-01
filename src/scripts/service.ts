@@ -4,8 +4,17 @@ const canvas = document.getElementById('stage') as HTMLCanvasElement | null;
 const svc = document.getElementById('svc');
 const clamp01 = (v: number) => Math.min(Math.max(v, 0), 1);
 
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+const nav = navigator as Navigator & { deviceMemory?: number };
+const coarse = matchMedia('(pointer: coarse)').matches;
+const query = new URLSearchParams(location.search);
+const force = query.get('3d');
+const modest = Boolean(conn?.saveData) || (nav.hardwareConcurrency ?? 8) <= 2 || (coarse && ((nav.deviceMemory ?? 8) <= 4 || (nav.hardwareConcurrency ?? 8) <= 4));
+const lowPower = force === 'on' ? false : force === 'off' ? true : modest;
+
 async function boot() {
-  if (!canvas || !svc || !document.documentElement.classList.contains('svc-on')) return;
+  if (reduce || lowPower || !canvas || !svc || !document.documentElement.classList.contains('svc-on')) return;
   const { mountStage } = await import('./stage');
   const stage: Stage | null = await mountStage(canvas, canvas.dataset.kind as Kind);
   if (!stage) {
@@ -24,4 +33,8 @@ async function boot() {
   canvas.style.opacity = '1';
 }
 
-boot();
+// Start only once the page has finished loading and the browser is idle, so building the 3D
+// object (geometry, canvas textures, the background network) never competes with first paint.
+const go = () => ('requestIdleCallback' in window ? requestIdleCallback(boot, { timeout: 2500 }) : setTimeout(boot, 800));
+if (document.readyState === 'complete') go();
+else addEventListener('load', go, { once: true });
