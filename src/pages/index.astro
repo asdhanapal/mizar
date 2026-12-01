@@ -15,6 +15,7 @@ import rayala from '../assets/clients/rayala-logo.webp';
 import seagreen from '../assets/clients/seagreen-logo.jpg';
 import gra from '../assets/clients/gra-logo.png';
 import omshakthy from '../assets/clients/omshakthy-logo.webp';
+import icici from '../assets/clients/icici-logo.webp';
 
 const services = await getCollection('services');
 const svcTitle = (id: string) => services.find((s) => s.id === id)?.data.title ?? id;
@@ -75,6 +76,7 @@ const clients = [
   { name: 'Seagreen', logo: seagreen, url: 'https://www.seagreen.in' },
   { name: 'GRA', logo: gra },
   { name: 'Om Shakthy', logo: omshakthy, square: true },
+  { name: 'ICICI Bank', logo: icici, url: 'https://www.icicibank.com' },
 ];
 ---
 
