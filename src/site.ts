@@ -16,8 +16,14 @@ export const site = {
   verification: { google: '', bing: '' },
   /** Where the business is based. Only the city and region go in the structured data: no street address or postcode is published. */
   location: { neighbourhood: 'Ashok Nagar', locality: 'Chennai', region: 'Tamil Nadu', country: 'IN' },
-  /** Places you serve. Empty = left out of the structured data. */
-  areaServed: ['Ashok Nagar, Chennai', 'Chennai', 'Tamil Nadu'] as string[],
+  /** Places you serve. Empty = left out of the structured data. Based in Chennai, delivering remotely to the rest. */
+  areaServed: [
+    'Ashok Nagar, Chennai', 'Chennai', 'Tamil Nadu', 'India',
+    'United Arab Emirates', 'Saudi Arabia', 'Qatar',
+    'United Kingdom', 'Germany', 'Ireland',
+    'Australia', 'New Zealand',
+    'United States',
+  ] as string[],
   locale: 'en_IN',
   nav: [
     { label: 'Services', href: '/services/' },

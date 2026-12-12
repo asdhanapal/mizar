@@ -26,9 +26,23 @@ const blog = defineCollection({
     updatedDate: z.coerce.date().optional(),
     tags: z.array(z.string()).default([]),
     related: z.object({ href: z.string(), label: z.string() }).optional(),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     /** Drafts are visible while developing but are left out of the production build. */
     draft: z.boolean().default(false),
   }),
 });
 
-export const collections = { services, blog };
+const locations = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/locations' }),
+  schema: z.object({
+    title: z.string(),
+    seoTitle: z.string(),
+    description: z.string(),
+    summary: z.string(),
+    answer: z.string().optional(),
+    order: z.number(),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+  }),
+});
+
+export const collections = { services, blog, locations };

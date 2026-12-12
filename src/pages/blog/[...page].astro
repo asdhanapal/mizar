@@ -1,0 +1,45 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getPosts } from '../../lib/posts';
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const posts = await getPosts();
+  return paginate(posts, { pageSize: 24 });
+}) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+const title = page.currentPage === 1 ? 'Blog: Software, SEO & Growth Insights' : `Blog, Page ${page.currentPage} of ${page.lastPage}`;
+const description =
+  page.currentPage === 1
+    ? 'Practical articles on software development, CRM, Salesforce, SaaS, cloud, SEO and customer communication from the Skandava team.'
+    : `More practical articles on software development, CRM, Salesforce, SaaS, cloud, SEO and customer communication. Page ${page.currentPage} of ${page.lastPage}.`;
+---
+
+<Base title={title} description={description} noindex={page.currentPage > 1}>
+  <PageHero title="Notes from the engineering desk." crumbs={[{ label: 'Blog' }]} />
+  <section class="container-x max-w-3xl pb-10">
+    <ul class="divide-y divide-line border-y border-line">
+      {page.data.map((p) => (
+        <li>
+          <a href={`/blog/${p.id}/`} class="group block py-8">
+            <time datetime={p.data.pubDate.toISOString()} class="text-sm text-muted">{p.data.pubDate.toLocaleDateString('en-GB', { dateStyle: 'long' })}</time>
+            <h2 class="mt-2 text-[2rem] group-hover:text-link">{p.data.title}{p.data.draft && <span class="ml-3 rounded-full bg-fog px-3 py-1 align-middle text-xs font-medium text-muted">Draft</span>}</h2>
+            <p class="mt-2 text-[1.1rem] leading-snug text-muted">{p.data.description}</p>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {page.lastPage > 1 && (
+    <nav class="container-x max-w-3xl pb-20" aria-label="Blog pagination">
+      <div class="flex items-center justify-between border-t border-line pt-6">
+        {page.url.prev ? <a href={page.url.prev} class="link text-[1.1rem]">&larr; Newer posts</a> : <span />}
+        <span class="text-sm text-muted">Page {page.currentPage} of {page.lastPage}</span>
+        {page.url.next ? <a href={page.url.next} class="link text-[1.1rem]">Older posts &rarr;</a> : <span />}
+      </div>
+    </nav>
+  )}
+</Base>
