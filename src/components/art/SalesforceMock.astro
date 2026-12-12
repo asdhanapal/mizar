@@ -1,0 +1,33 @@
+<div class="sf" role="img" aria-label="Illustration: a Salesforce-style sales pipeline board with deals moving through stages">
+  <aside><b class="logo"></b><i class="on"></i><i></i><i></i><i></i></aside>
+  <div class="main">
+    <p class="ttl">Opportunities</p>
+    <div class="kpis"><div><small>Open pipeline</small><b>$482k</b></div><div><small>Win rate</small><b>38%</b></div><div><small>Avg. deal</small><b>$12.4k</b></div></div>
+    <div class="board">
+      <div class="col"><p>Qualification</p><div class="card"><b>Grandeur Homes</b><span>$18k</span></div></div>
+      <div class="col"><p>Proposal</p><div class="card"><b>Om Shakthy</b><span>$24k</span></div></div>
+      <div class="col"><p>Negotiation</p><div class="card"><b>Gsquare Tech.</b><span>$31k</span></div></div>
+      <div class="col"><p>Closed Won</p><div class="card won"><b>ICICI Bank</b><span>$52k</span></div></div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .sf { display: flex; width: min(100%, 36rem); margin-inline: auto; overflow: hidden; border-radius: 1.2rem; background: #fff; color: #1d1d1f; text-align: left; box-shadow: 0 1px 0 rgb(0 0 0 / .04), 0 30px 60px -30px rgb(0 0 0 / .3); }
+  aside { display: flex; flex-direction: column; gap: .7rem; width: 3.6rem; padding: 1rem .8rem; background: #f5f5f7; }
+  .logo { display: block; width: 1.6rem; height: 1.6rem; border-radius: .5rem; background: #227e0d; }
+  aside i { display: block; height: .7rem; border-radius: 99px; background: #d2d2d7; }
+  aside i.on { background: #227e0d; }
+  .main { flex: 1; padding: 1rem 1.2rem 1.2rem; min-width: 0; }
+  .ttl { font-size: 1.1rem; font-weight: 600; letter-spacing: -.02em; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin-top: .8rem; }
+  .kpis div { padding: .6rem .7rem; border-radius: .8rem; background: #f5f5f7; }
+  .kpis small { display: block; font-size: .6rem; color: #6e6e73; }
+  .kpis b { font-size: .98rem; font-weight: 600; letter-spacing: -.02em; }
+  .board { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; margin-top: .9rem; }
+  .col p { font-size: .62rem; font-weight: 600; color: #6e6e73; margin-bottom: .4rem; }
+  .card { border-radius: .6rem; background: #f5f5f7; padding: .5rem .55rem; }
+  .card b { display: block; font-size: .72rem; font-weight: 600; line-height: 1.2; }
+  .card span { display: block; margin-top: .15rem; font-size: .78rem; font-weight: 600; color: #227e0d; }
+  .card.won span { color: #30d158; }
+</style>

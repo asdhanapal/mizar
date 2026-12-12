@@ -8,6 +8,7 @@ import CodeWindow from '../../components/art/CodeWindow.astro';
 import ArchDiagram from '../../components/art/ArchDiagram.astro';
 import DashMock from '../../components/art/DashMock.astro';
 import AgentMock from '../../components/art/AgentMock.astro';
+import SalesforceMock from '../../components/art/SalesforceMock.astro';
 import Abstract from '../../components/Abstract.astro';
 import { getPosts } from '../../lib/posts';
 import { site } from '../../site';
@@ -27,10 +28,11 @@ const look: Record<string, { dark: boolean; Art: any }> = {
   'crm-integration-development': { dark: false, Art: DashMock },
   'android-app-development': { dark: false, Art: ChatMock },
   'it-services': { dark: false, Art: ArchDiagram },
+  'salesforce-implementation': { dark: false, Art: SalesforceMock },
 };
 
-const washes: Record<string, string> = { 'ai-agents-automation': 'wash-violet', 'saas-development': '', 'seo-digital-marketing': 'wash-green', 'web-development': 'wash-amber', 'whatsapp-messaging': 'wash-green', 'cloud-aws': '', 'crm-integration-development': '', 'android-app-development': 'wash-green', 'it-services': 'wash-amber' };
-const kinds: Record<string, string> = { 'ai-agents-automation': 'agent', 'saas-development': 'saas', 'seo-digital-marketing': 'cards', 'web-development': 'laptop', 'whatsapp-messaging': 'chat', 'cloud-aws': 'stack', 'crm-integration-development': 'saas', 'android-app-development': 'chat', 'it-services': 'stack' };
+const washes: Record<string, string> = { 'ai-agents-automation': 'wash-violet', 'saas-development': '', 'seo-digital-marketing': 'wash-green', 'web-development': 'wash-amber', 'whatsapp-messaging': 'wash-green', 'cloud-aws': '', 'crm-integration-development': '', 'android-app-development': 'wash-green', 'it-services': 'wash-amber', 'salesforce-implementation': 'wash-green' };
+const kinds: Record<string, string> = { 'ai-agents-automation': 'agent', 'saas-development': 'saas', 'seo-digital-marketing': 'cards', 'web-development': 'laptop', 'whatsapp-messaging': 'chat', 'cloud-aws': 'stack', 'crm-integration-development': 'saas', 'android-app-development': 'chat', 'it-services': 'stack', 'salesforce-implementation': 'salesforce' };
 
 const { entry } = Astro.props;
 const { data } = entry;

@@ -8,6 +8,7 @@ import DashMock from '../components/art/DashMock.astro';
 import SerpMock from '../components/art/SerpMock.astro';
 import CodeWindow from '../components/art/CodeWindow.astro';
 import AgentMock from '../components/art/AgentMock.astro';
+import SalesforceMock from '../components/art/SalesforceMock.astro';
 import tileWhatsapp from '../assets/tiles/tile-whatsapp.png';
 import tileCloud from '../assets/tiles/tile-cloud.png';
 import gsquare from '../assets/clients/gsquare-logo.webp';
@@ -35,6 +36,14 @@ const showcase = [
       { title: 'SaaS products, built to scale.', text: 'Start with the smallest version that proves the idea. We define who the product is for, what it must do on day one and what can wait, then give you a clear scope, a fixed estimate and a first version real users can try.' },
       { title: 'Everything a subscription needs.', text: 'Accounts and permissions, plans and trials, invoices and payments, and dashboards for your customers and your own team. We build them together, so billing, usage and access always agree with each other.' },
       { title: 'Ready for the day it grows.', text: 'Multi-tenant architecture, clean APIs and integrations, and AWS infrastructure that is monitored, backed up and sized for real traffic. Growth should be good news for your team, not an emergency.' },
+    ],
+  },
+  {
+    key: 'salesforce', len: 260, Art: SalesforceMock, href: '/services/salesforce-implementation/', cta: 'Explore Salesforce implementation',
+    chapters: [
+      { title: 'Salesforce that fits how you sell.', text: 'Pipelines, stages and permissions configured around your actual sales process, backed by more than 12 years of combined Salesforce experience, not switched on and left at the defaults.' },
+      { title: 'Your data, moved in cleanly.', text: 'Leads, accounts and deal history migrated from spreadsheets or your old CRM, deduplicated and mapped to the right fields before anyone relies on it.' },
+      { title: 'Automated, trained and supported.', text: 'Lead routing and reminders built with Salesforce\'s own Flow tools, your team trained at go-live, and us staying on as administrators afterwards.' },
     ],
   },
   {
@@ -132,8 +141,8 @@ const clients = [
     <section class="mx-auto max-w-[1200px] px-3 pb-3" aria-labelledby="more-h">
       <h2 id="more-h" class="h2 pb-10 text-center">And the rest of what we build.</h2>
       <ul class="grid gap-3 md:grid-cols-2">
-        {more.map(({ svc, dark, img, alt, width }) => (
-          <li class:list={['tile flex min-h-[38rem] flex-col items-center px-6 pt-14 sm:px-10', dark ? 'tile-dark' : 'tile-light']}>
+        {more.map(({ svc, dark, img, alt, width }, i) => (
+          <li class:list={['tile flex min-h-[38rem] flex-col items-center px-6 pt-14 sm:px-10', dark ? 'tile-dark' : 'tile-light', i === more.length - 1 && more.length % 2 === 1 && 'md:col-span-2']}>
             <h3 class="h3"><a href={`/services/${svc.id}/`} class="after:absolute after:inset-0">{svc.data.title}</a></h3>
             <p class="sub mt-3 max-w-md text-[1.3rem] leading-snug tracking-tight">{svc.data.summary}</p>
             <span class="link mt-4 text-[1.2rem]" aria-hidden="true">Learn more</span>

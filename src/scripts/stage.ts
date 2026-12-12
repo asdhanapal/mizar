@@ -22,12 +22,13 @@ import {
   PointsMaterial,
   SRGBColorSpace,
   WebGLRenderer,
+  Shape,
 } from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { baseScreen, buildPhone, clamp01, easeOutCubic, lerp, roundedShape, rr, screenGeometry, smooth, text } from './scene';
 
-export type Kind = 'laptop' | 'cards' | 'stack' | 'chat' | 'saas' | 'agent';
+export type Kind = 'laptop' | 'cards' | 'stack' | 'chat' | 'saas' | 'agent' | 'salesforce';
 
 export interface Stage {
   setProgress(p: number): void;
@@ -462,7 +463,16 @@ function drawUsage(g: CanvasRenderingContext2D, w: number, h: number) {
   text(g, 'of monthly limit', cx, 402, 24, '#6e6e73', 400, 'center');
 }
 
-export function buildSaas(c: Ctx): Built {
+/**
+ * Shared "studio display on a stand" rig: a monitor showing a main screen, with a set of
+ * cards that pop out in front of it as scroll/hold progress increases. Used by both the SaaS
+ * dashboard and the Salesforce pipeline, so the same proven geometry carries different content.
+ */
+function buildDisplayRig(
+  c: Ctx,
+  mainDraw: (g: CanvasRenderingContext2D, w: number, h: number) => void,
+  panelDraws: [(g: CanvasRenderingContext2D, w: number, h: number) => void, [number, number, number], [number, number, number], number][],
+): Built {
   const root = new Group();
   const metal = mat(c, new MeshPhysicalMaterial({ color: '#c9cace', metalness: 0.85, roughness: 0.33, clearcoat: 0.15 }));
   const display = new Group();
@@ -472,7 +482,7 @@ export function buildSaas(c: Ctx): Built {
   const bezel = new Mesh(geo(c, screenGeometry(5.56, 3.46, 0.06)), mat(c, new MeshBasicMaterial({ color: 0x000000, toneMapped: false })));
   bezel.position.z = 0.081;
   display.add(bezel);
-  const screen = new Mesh(geo(c, screenGeometry(5.4, 3.3, 0.04)), flat(c, tex(c, 1400, 855, drawDashboard)));
+  const screen = new Mesh(geo(c, screenGeometry(5.4, 3.3, 0.04)), flat(c, tex(c, 1400, 855, mainDraw)));
   screen.position.z = 0.083;
   display.add(screen);
   const neck = new Mesh(geo(c, new RoundedBoxGeometry(0.8, 1.6, 0.12, 4, 0.05)), metal);
@@ -482,11 +492,7 @@ export function buildSaas(c: Ctx): Built {
   foot.position.set(0, -2.86, 0.05);
   root.add(foot);
 
-  const panels = [
-    { g: makeCard(c, 2.2, 1.43, drawBilling, 660, 430), from: [-1.4, -0.7, 0.2], to: [-3.05, -1.05, 1.5], ry: 0.3 },
-    { g: makeCard(c, 2.2, 1.43, drawTeam, 660, 430), from: [1.6, 0.7, 0.2], to: [3.1, 1.05, 1.15], ry: -0.28 },
-    { g: makeCard(c, 2.2, 1.43, drawUsage, 660, 430), from: [1.4, -0.9, 0.2], to: [2.5, -1.85, 1.9], ry: -0.2 },
-  ];
+  const panels = panelDraws.map(([draw, from, to, ry]) => ({ g: makeCard(c, 2.2, 1.43, draw, 660, 430), from, to, ry }));
   panels.forEach((p) => { p.g.position.set(p.from[0], p.from[1] + 0.4, p.from[2]); display.add(p.g); });
 
   return {
@@ -497,6 +503,238 @@ export function buildSaas(c: Ctx): Built {
       display.rotation.x = 0.03;
       panels.forEach((p, i) => {
         p.g.position.set(lerp(p.from[0], p.to[0], e), lerp(p.from[1], p.to[1], e) + 0.4 + Math.sin(t * 0.9 + i * 2) * 0.04 * e, lerp(p.from[2], p.to[2], e));
+        p.g.rotation.y = p.ry * e;
+        p.g.visible = e > 0.03;
+        p.g.scale.setScalar(lerp(0.3, 1, e));
+      });
+    },
+    wide: { x: 2.9, y: 0.1, s: 0.72 },
+    narrow: { x: 0, y: -1.4, s: 0.48 },
+    still: { x: 0, y: 0, s: 0.95, p: 1 },
+  };
+}
+
+export function buildSaas(c: Ctx): Built {
+  return buildDisplayRig(c, drawDashboard, [
+    [drawBilling, [-1.4, -0.7, 0.2], [-3.05, -1.05, 1.5], 0.3],
+    [drawTeam, [1.6, 0.7, 0.2], [3.1, 1.05, 1.15], -0.28],
+    [drawUsage, [1.4, -0.9, 0.2], [2.5, -1.85, 1.9], -0.2],
+  ]);
+}
+
+// ============================================================================
+// Salesforce implementation: the same studio display, showing a pipeline board
+// instead of a SaaS dashboard, with migration, automation and adoption panels.
+// ============================================================================
+function drawPipeline(g: CanvasRenderingContext2D, w: number, h: number) {
+  g.fillStyle = '#fff'; g.fillRect(0, 0, w, h);
+  g.fillStyle = '#f5f5f7'; g.fillRect(0, 0, 250, h);
+  rr(g, 30, 34, 44, 44, 12); g.fillStyle = '#227e0d'; g.fill();
+  text(g, 'YourCRM', 90, 66, 28, '#1d1d1f', 600);
+  ['Opportunities', 'Accounts', 'Leads', 'Reports', 'Settings'].forEach((n, i) => {
+    const y = 130 + i * 62;
+    if (i === 0) { rr(g, 18, y - 6, 214, 50, 14); g.fillStyle = 'rgba(34,126,13,.12)'; g.fill(); }
+    g.beginPath(); g.arc(50, y + 19, 9, 0, Math.PI * 2); g.fillStyle = i === 0 ? '#227e0d' : '#c7c7cc'; g.fill();
+    text(g, n, 78, y + 28, 22, i === 0 ? '#227e0d' : '#424245', i === 0 ? 600 : 400);
+  });
+  text(g, 'Opportunities', 290, 78, 38, '#1d1d1f', 600);
+  rr(g, w - 520, 36, 340, 56, 28); g.fillStyle = '#f2f2f4'; g.fill();
+  text(g, 'Search', w - 480, 72, 22, '#8e8e93', 400);
+  g.beginPath(); g.arc(w - 120, 64, 28, 0, Math.PI * 2); g.fillStyle = '#ff9f0a'; g.fill();
+  text(g, 'P', w - 120, 74, 26, '#fff', 600, 'center');
+  const kpis: [string, string, string][] = [['Open pipeline', '$482k', '+14%'], ['Win rate', '38%', '+5%'], ['Avg. deal size', '$12.4k', '+2%']];
+  kpis.forEach(([label, val, d], i) => {
+    const x = 290 + i * 366;
+    rr(g, x, 120, 340, 150, 24); g.fillStyle = '#f5f5f7'; g.fill();
+    text(g, label, x + 26, 164, 21, '#6e6e73', 400);
+    text(g, val, x + 26, 224, 52, '#1d1d1f', 600);
+    text(g, d, x + 314, 224, 22, '#30d158', 600, 'right');
+  });
+  const cols: [string, [string, string][]][] = [
+    ['Qualification', [['Grandeur Homes', '$18k'], ['Seagreen Log.', '$9k']]],
+    ['Proposal', [['Om Shakthy', '$24k']]],
+    ['Negotiation', [['Gsquare Tech.', '$31k']]],
+    ['Closed Won', [['ICICI Bank', '$52k']]],
+  ];
+  const colW = 1064 / cols.length - 18;
+  cols.forEach(([label, deals], i) => {
+    const x = 290 + i * (colW + 18);
+    text(g, label, x, 322, 22, '#6e6e73', 600);
+    g.fillStyle = '#ececf0'; g.fillRect(x, 334, colW, 3);
+    deals.forEach(([name, val], j) => {
+      const y = 356 + j * 112;
+      rr(g, x, y, colW, 92, 16); g.fillStyle = '#f5f5f7'; g.fill();
+      text(g, name, x + 20, y + 38, 22, '#1d1d1f', 600);
+      text(g, val, x + 20, y + 70, 26, '#227e0d', 600);
+    });
+  });
+}
+
+function drawMigration(g: CanvasRenderingContext2D, w: number, h: number) {
+  g.fillStyle = '#fff'; g.fillRect(0, 0, w, h);
+  text(g, 'Data migration', 44, 72, 34, '#6e6e73', 500);
+  text(g, 'Complete', 44, 170, 58, '#1d1d1f', 600);
+  text(g, '12,480 records migrated', 44, 220, 27, '#6e6e73', 400);
+  g.fillStyle = '#ececf0'; g.fillRect(44, 254, w - 88, 2);
+  ['Leads', 'Accounts', 'Deal history'].forEach((label, i) => {
+    const y = 300 + i * 54;
+    g.beginPath(); g.arc(60, y, 9, 0, Math.PI * 2); g.fillStyle = '#30d158'; g.fill();
+    g.strokeStyle = '#fff'; g.lineWidth = 2.5; g.lineCap = 'round'; g.lineJoin = 'round';
+    g.beginPath(); g.moveTo(55, y); g.lineTo(59, y + 4); g.lineTo(66, y - 5); g.stroke();
+    text(g, label, 84, y + 8, 25, '#1d1d1f', 500);
+  });
+}
+
+function drawAutomationFlow(g: CanvasRenderingContext2D, w: number, h: number) {
+  g.fillStyle = '#fff'; g.fillRect(0, 0, w, h);
+  text(g, 'Automation', 44, 72, 34, '#6e6e73', 500);
+  const steps = ['New lead', 'Auto-assign', 'Notify owner'];
+  const bw = 170, bh = 70, y = 190, gap = (w - 88 - bw * steps.length) / (steps.length - 1);
+  steps.forEach((label, i) => {
+    const x = 44 + i * (bw + gap);
+    rr(g, x, y, bw, bh, 16); g.fillStyle = i === 0 ? '#227e0d' : '#f5f5f7'; g.fill();
+    text(g, label, x + bw / 2, y + bh / 2 + 8, 21, i === 0 ? '#fff' : '#1d1d1f', 600, 'center');
+    if (i < steps.length - 1) {
+      g.strokeStyle = '#c7c7cc'; g.lineWidth = 3; g.lineCap = 'round';
+      g.beginPath(); g.moveTo(x + bw, y + bh / 2); g.lineTo(x + bw + gap - 14, y + bh / 2); g.stroke();
+      g.beginPath(); g.moveTo(x + bw + gap - 22, y + bh / 2 - 8); g.lineTo(x + bw + gap - 8, y + bh / 2); g.lineTo(x + bw + gap - 22, y + bh / 2 + 8); g.stroke();
+    }
+  });
+  text(g, 'Built with Salesforce Flow, easy for any admin to change', 44, 340, 24, '#8e8e93', 400);
+}
+
+function drawAdoption(g: CanvasRenderingContext2D, w: number, h: number) {
+  g.fillStyle = '#fff'; g.fillRect(0, 0, w, h);
+  text(g, 'Team adoption', 44, 72, 34, '#6e6e73', 500);
+  const cx = w / 2, cy = 254, r = 112;
+  g.lineWidth = 28; g.lineCap = 'round';
+  g.strokeStyle = '#ececf0'; g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.stroke();
+  g.strokeStyle = '#227e0d'; g.beginPath(); g.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * 0.96); g.stroke();
+  text(g, '96%', cx, cy + 20, 62, '#1d1d1f', 600, 'center');
+  text(g, 'of the team active weekly', cx, 402, 24, '#6e6e73', 400, 'center');
+}
+
+/**
+ * Salesforce's own object: a core crystal mounted on a stand, not a dressed-up cylinder.
+ * A quiet dark base and stand lead the eye to one bright thing — a faceted gem with a
+ * glowing core, slowly turning — matching how every other object on this site spends its
+ * boldness in one place (the agent's visor, the laptop's lit screen), not spread thin.
+ */
+// A cloud silhouette built the same way a thought-bubble is drawn by hand: a cluster of
+// overlapping circles, traced as a single outer outline (not separate shapes), so the result
+// is one continuous bumpy-but-connected form with no seams between the bumps.
+function cloudOutline(): Shape {
+  const circles: [number, number, number][] = [
+    [0, 0.3, 0.75],
+    [-1.0, 0.0, 0.55],
+    [1.02, -0.02, 0.53],
+    [-0.8, -0.32, 0.55],
+    [0.82, -0.34, 0.53],
+    [0, -0.42, 0.6],
+  ];
+  const ox = 0, oy = -0.15; // sample origin, roughly central to the cluster
+  const N = 140;
+  const pts: [number, number][] = [];
+  for (let i = 0; i < N; i++) {
+    const theta = (i / N) * Math.PI * 2;
+    const dx = Math.cos(theta), dy = Math.sin(theta);
+    let best = 0;
+    for (const [cx, cy, r] of circles) {
+      const relX = ox - cx, relY = oy - cy;
+      const b = 2 * (dx * relX + dy * relY);
+      const cc = relX * relX + relY * relY - r * r;
+      const disc = b * b - 4 * cc;
+      if (disc < 0) continue;
+      const tFar = (-b + Math.sqrt(disc)) / 2;
+      if (tFar > best) best = tFar;
+    }
+    pts.push([ox + dx * best, oy + dy * best]);
+  }
+  const shape = new Shape();
+  shape.moveTo(pts[0][0], pts[0][1]);
+  for (let i = 1; i < pts.length; i++) shape.lineTo(pts[i][0], pts[i][1]);
+  shape.closePath();
+  return shape;
+}
+
+export function buildSalesforce(c: Ctx): Built {
+  const root = new Group();
+  const hub = new Group();
+  root.add(hub);
+
+  // A real cloud — Salesforce runs on one, and "the cloud" is the generic, decades-old
+  // computing shape, not any one company's property. Built the same way the laptop body and
+  // the orbiting cards are: a flat 2D silhouette, extruded with a heavy bevel for a soft,
+  // rounded "pillow" edge, the one solid-shape technique this whole site already relies on.
+  const cloudGeo = new ExtrudeGeometry(cloudOutline(), { depth: 0.55, bevelEnabled: true, bevelThickness: 0.24, bevelSize: 0.24, bevelSegments: 10, curveSegments: 32 });
+  cloudGeo.translate(0, 0, -0.275);
+  const cloudMat = mat(c, new MeshPhysicalMaterial({ color: '#4da3e0', metalness: 0, roughness: 0.42, clearcoat: 0.4, clearcoatRoughness: 0.35 }));
+  const cloud = new Mesh(geo(c, cloudGeo), cloudMat);
+  hub.add(cloud);
+
+  // The signature detail: a soft glowing disc pulsing beneath the cloud, standing in for a
+  // physical stand (a floating cloud doesn't sit on a plinth) while still grounding it in frame.
+  const haloMat = flat(c, tex(c, 256, 256, (g, w, h) => {
+    const grad = g.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, w / 2);
+    grad.addColorStop(0, 'rgba(34,126,13,0.55)');
+    grad.addColorStop(0.55, 'rgba(34,126,13,0.22)');
+    grad.addColorStop(1, 'rgba(34,126,13,0)');
+    g.fillStyle = grad; g.fillRect(0, 0, w, h);
+  }), true);
+  haloMat.toneMapped = false;
+  const halo = new Mesh(geo(c, new PlaneGeometry(2.6, 2.6)), haloMat);
+  halo.rotation.x = -Math.PI / 2;
+  halo.position.y = -1.4;
+  hub.add(halo);
+
+  // Synced records: small glowing spheres drifting down out of the cloud toward the halo,
+  // looping — data flowing out of Salesforce into the boards it feeds.
+  const dealMat = mat(c, new MeshBasicMaterial({ color: '#227e0d', toneMapped: false }));
+  const deals = [0, 0.3, 0.6].map((phase) => {
+    const d = new Mesh(geo(c, new SphereGeometry(0.06, 16, 16)), dealMat);
+    hub.add(d);
+    return { mesh: d, phase };
+  });
+  const dealTopY = -0.3, dealBotY = -1.32;
+
+  // Each card gets its own quadrant, clear of the cloud's own silhouette (roughly
+  // x: [-2.0, 2.1], y: [-1.1, 1.15] once scaled) so nothing physically overlaps it.
+  const cardDefs: [ (g: CanvasRenderingContext2D, w: number, h: number) => void, number, number, [number, number, number], [number, number, number], number ][] = [
+    [drawPipeline, 2.85, 1.73, [-0.4, -0.3, 0.3], [-2.75, -0.6, 1.4], 0.18],
+    [drawMigration, 2.1, 1.37, [-0.8, 1.0, 0.2], [-2.9, 1.65, 0.75], 0.26],
+    [drawAutomationFlow, 2.1, 1.37, [0.85, 1.05, 0.2], [2.95, 1.65, 0.75], -0.24],
+    [drawAdoption, 2.1, 1.37, [0.6, -0.6, 0.2], [2.8, -1.5, 1.1], -0.16],
+  ];
+  const tw = (w: number) => (w === 2.85 ? 1400 : 660);
+  const th = (w: number) => (w === 2.85 ? 855 : 430);
+  const cards = cardDefs.map(([draw, w, h, from, to, ry]) => {
+    const g = makeCard(c, w, h, draw, tw(w), th(w));
+    g.position.set(from[0], from[1], from[2]);
+    root.add(g);
+    return { g, from, to, ry };
+  });
+
+  return {
+    root,
+    update(a, t) {
+      const e = smooth(clamp01(a / 0.9));
+      hub.rotation.y = lerp(-0.26, 0.3, smooth(a)) + Math.sin(t * 0.3) * 0.02;
+      cloud.position.y = Math.sin(t * 0.5) * 0.05;
+      haloMat.opacity = 0.35 + 0.25 * (0.5 + 0.5 * Math.sin(t * 1.4));
+      const speed = 0.3;
+      deals.forEach(({ mesh, phase }) => {
+        const u = (t * speed + phase) % 1; // 0 leaving the cloud, 1 reaching the halo
+        const ang = phase * Math.PI * 2 + t * 0.4;
+        const r = lerp(0.3, 0.75, u);
+        mesh.position.set(Math.cos(ang) * r, lerp(dealTopY, dealBotY, u), Math.sin(ang) * r * 0.7);
+        mesh.scale.setScalar(lerp(1, 0.4, u));
+      });
+      cards.forEach((p, i) => {
+        p.g.position.set(
+          lerp(p.from[0], p.to[0], e),
+          lerp(p.from[1], p.to[1], e) + Math.sin(t * 0.9 + i * 2) * 0.04 * e,
+          lerp(p.from[2], p.to[2], e),
+        );
         p.g.rotation.y = p.ry * e;
         p.g.visible = e > 0.03;
         p.g.scale.setScalar(lerp(0.3, 1, e));
@@ -627,6 +865,7 @@ export const NETS: Record<string, NetStyle> = {
   chat: { kind: 'mesh', color: '#2a9d4f', seed: 13 },
   stack: { kind: 'neural', color: '#227e0d', seed: 17 },
   agent: { kind: 'neural', color: '#227e0d', seed: 19 },
+  salesforce: { kind: 'neural', color: '#227e0d', seed: 23 },
 };
 
 function rng(seed: number) {
@@ -758,7 +997,7 @@ export function makeNetwork(c: Ctx, style: NetStyle, opts: { scale?: number; z?:
   return { group, update, setColor };
 }
 
-const builders: Record<Kind, (c: Ctx) => Built> = { laptop: buildLaptop, cards: buildCards, stack: buildStack, chat: buildChat, saas: buildSaas, agent: buildAgent };
+const builders: Record<Kind, (c: Ctx) => Built> = { laptop: buildLaptop, cards: buildCards, stack: buildStack, chat: buildChat, saas: buildSaas, agent: buildAgent, salesforce: buildSalesforce };
 
 // ============================================================================
 export function makeCtx(renderer: WebGLRenderer): Ctx {

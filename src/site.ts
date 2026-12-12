@@ -22,6 +22,7 @@ export const site = {
   nav: [
     { label: 'Services', href: '/services/' },
     { label: 'AI Agents', href: '/services/ai-agents-automation/' },
+    { label: 'Salesforce', href: '/services/salesforce-implementation/' },
     { label: 'CORE', href: '/core/' },
     { label: 'About', href: '/about/' },
     { label: 'Blog', href: '/blog/' },
