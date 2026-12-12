@@ -61,4 +61,11 @@ A few practical signals help, without needing elaborate analytics:
 
 Good onboarding usually needs input from product, support and sometimes whoever first talks to the customer before they even sign up, since expectations set during a sales conversation shape what a customer expects to see in their first week. Treating onboarding as purely a design or engineering task misses a lot of what actually makes it work.
 
+## Related reading
+
+- [SaaS Churn: Why Customers Leave and What Actually Reduces It](/blog/why-saas-customers-churn-and-what-reduces-it/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+
 If you are building or rethinking your SaaS onboarding and want help getting new customers to a real first win faster, [talk to us](/contact/) about what that could look like for your product.

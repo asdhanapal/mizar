@@ -72,4 +72,11 @@ Understanding this breakdown helps explain some otherwise confusing results. A b
 - **Multiple listings for one location.** Duplicate Google Business Profiles confuse both customers and search engines and should be merged.
 - **Stuffing city names unnaturally into text.** Written content should read like it was written for a person first.
 
+## Related reading
+
+- [Google Business Profile: The Most Underused Free SEO Tool](/blog/google-business-profile-seo/)
+- [SEO for Multi-Location Businesses: What Actually Changes](/blog/seo-for-multi-location-businesses/)
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+
 Local SEO rewards accuracy, consistency and genuine engagement more than any clever trick. If you want help auditing your current local presence or setting up location pages properly, [talk to us](/contact/).

@@ -70,4 +70,11 @@ If you genuinely do not know how much support you will need, start with pay-as-y
 
 If you already know your business cannot afford slow response when something breaks, do not wait for the data. The downside of being wrong about a retainer is a slightly inflated bill. The downside of being wrong about pay-as-you-go is a day of lost business while you wait in someone else's queue.
 
+## Related reading
+
+- [How to Plan an IT Budget When You've Never Had One](/blog/how-to-plan-an-it-budget/)
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [IT Documentation: Why Everything Can't Just Live in Someone's Head](/blog/it-documentation-tribal-knowledge-risk/)
+- [How to Choose Between Managed IT and an In-House IT Person](/blog/managed-it-vs-in-house-it-person/)
+
 If you want help working out which model actually fits your setup, [get in touch](/contact/) and we will walk through your current support needs honestly, including telling you if you do not need a retainer at all.

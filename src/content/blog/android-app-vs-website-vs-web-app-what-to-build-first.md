@@ -70,4 +70,11 @@ Notice that the answer was not one format for the whole business. It was two dif
 
 If you are not sure yet, build in this order: website first to establish findability and a clear offer, a web app next once you know people need accounts or workflows, and a native Android app last, once usage has proven the daily, device-dependent need that justifies it. Skipping ahead to a native app before that need is proven is the single most common way we see budget wasted in this decision.
 
+## Related reading
+
+- [Should Your Business Build an App or Just a Mobile Website](/blog/should-you-build-an-app-or-a-mobile-website/)
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you are weighing this for a real project and want a straight opinion on which one, or which order, actually fits what you are trying to do, [talk to us](/contact/).

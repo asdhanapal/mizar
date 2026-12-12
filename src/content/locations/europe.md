@@ -53,4 +53,10 @@ We also keep documentation and handover material current as we go, rather than w
 
 If you're comparing a few teams for a European engagement, ask each one plainly: where is the team physically based, what hours will they realistically be online relative to yours, who owns the code and the underlying data once the engagement ends, and is there a named person still reachable six months after launch if something breaks. Any agency that can't answer all four without hedging is worth a second look before you sign.
 
+## Related reading
+
+- [GDPR Basics Every Business Selling Into Europe Should Know](/blog/gdpr-basics-for-businesses-selling-to-europe/)
+- [Hiring Offshore Development as a UK Small Business: What to Know](/blog/uk-small-business-hiring-offshore-development/)
+- [Currency and Invoicing When Paying an Offshore Software Team](/blog/currency-invoicing-offshore-software-team/)
+
 If you want a straight answer on what a CRM rollout, Salesforce implementation or custom platform would cost and take for your business, [talk to us](/contact/) and we'll reply with real numbers rather than a sales pitch.

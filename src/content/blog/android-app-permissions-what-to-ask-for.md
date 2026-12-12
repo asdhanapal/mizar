@@ -60,4 +60,11 @@ Google requires every app to fill out a data safety declaration describing what 
 
 Apps that ask for permissions sparingly, in context, with a clear reason, consistently see higher approval rates and fewer uninstalls tied to privacy concerns. This is not a minor polish detail. For many apps it is the difference between a user finishing the thing they came to do and a user closing the app at the first unexplained prompt.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+- [App Store vs Play Store: What's Different About Launching on Android](/blog/app-store-vs-play-store-launching-on-android/)
+
 If you are designing permission flows for an Android app and want them to actually earn user trust, [talk to us](/contact/) about getting the build right from the start.

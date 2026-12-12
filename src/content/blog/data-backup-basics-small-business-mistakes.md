@@ -69,4 +69,11 @@ Assigning clear ownership, even in a small business where that might be one pers
 
 None of this requires expensive or complicated technology. Most of these failures come from assumptions nobody checked, not from a lack of good tools. The businesses that get burned are usually the ones who set backup up once, years ago, and never looked at it again.
 
+## Related reading
+
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [What Happens to Your Business Data When an Employee Leaves](/blog/business-data-when-employee-leaves/)
+- [Device Management for Small Teams: What Actually Matters](/blog/device-management-for-small-teams/)
+- [Network Basics for Non-Technical Business Owners](/blog/network-basics-for-business-owners/)
+
 If you want a second pair of eyes on your current backup setup, including an honest answer about whether it would actually work in an emergency, [get in touch](/contact/) and we will go through it with you.

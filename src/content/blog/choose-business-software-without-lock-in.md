@@ -67,4 +67,11 @@ Software that is easier to leave is sometimes, though not always, slightly more 
 
 The goal is not to avoid commitment entirely. It is to make lock-in a conscious choice you accepted for a clear reason, rather than something that happened to you gradually without anyone noticing.
 
+## Related reading
+
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [CRM API Integration: What It Actually Takes to Connect Two Systems](/blog/crm-api-integration-explained/)
+
 If you are choosing new business software or a CRM and want a second opinion on what you might be signing up for, [get in touch](/contact/) and we can help you look at it properly before you commit.

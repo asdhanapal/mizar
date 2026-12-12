@@ -76,4 +76,11 @@ Tight budgets do not remove the need for basic data care, particularly for benef
 
 Most NGOs do not need custom software, and should be cautious of anyone suggesting otherwise as a first step. A sensible approach is: use free or low-cost general tools for communication and basic data collection, invest modestly in a proper donor and beneficiary record system once informal tracking starts causing real problems, and only consider custom development for a specific, recurring need that genuinely has no existing nonprofit-friendly tool to solve it.
 
+## Related reading
+
+- [Digital Tools for Construction and Contracting Businesses](/blog/digital-tools-for-construction-and-contracting-businesses/)
+- [Digital Transformation for Family Businesses Making the Jump From Paper and Spreadsheets](/blog/digital-transformation-for-family-businesses-leaving-spreadsheets/)
+- [How Much Should a Small Business Spend on CRM Customization](/blog/how-much-spend-crm-customization/)
+- [8 Questions to Ask Before Hiring a Software Company](/blog/questions-to-ask-before-hiring-a-software-company/)
+
 If you are an NGO trying to figure out what is actually worth spending limited budget on, [talk to us](/contact/).

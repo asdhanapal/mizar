@@ -64,4 +64,11 @@ Some industries come with specific compliance, integration or support demands th
 
 Vertical SaaS pricing rewards founders who understand their chosen industry deeply, often more than founders who are simply skilled at general SaaS pricing theory. The research into how that specific industry thinks about cost and value matters more than any generic pricing framework.
 
+## Related reading
+
+- [SaaS Pricing Models Explained: Flat, Tiered, Usage-Based and Per-Seat](/blog/saas-pricing-models-flat-tiered-usage-based-per-seat/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+
 If you are building a SaaS product for a specific industry and want to think through pricing with people who have worked across several verticals, [talk to us](/contact/).

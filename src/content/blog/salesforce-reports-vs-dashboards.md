@@ -64,4 +64,11 @@ Reports and dashboards also tend to get shared differently, which is worth plann
 
 We regularly see dashboards built first, with reports created hastily just to feed a chart someone wanted to see, without checking whether the underlying report logic is actually correct. This produces a dashboard that looks professional while quietly showing the wrong numbers, which is worse than no dashboard at all, since it creates false confidence. Always verify the report before trusting the chart built from it.
 
+## Related reading
+
+- [Building a Sales Forecast Dashboard in Salesforce That Managers Actually Trust](/blog/salesforce-sales-forecast-dashboard-managers-trust/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How Lead Scoring Works in Salesforce and When It's Worth Setting Up](/blog/how-lead-scoring-works-in-salesforce/)
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+
 If you need help building reports and dashboards in Salesforce that your team can actually rely on, [talk to us](/contact/).

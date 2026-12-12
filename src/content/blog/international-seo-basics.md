@@ -68,4 +68,11 @@ Treating all international traffic as one combined number hides more than it rev
 
 International SEO adds genuine, ongoing maintenance overhead. It is worth pursuing seriously only where there is a real, realistic market opportunity in that country, not simply because expanding internationally sounds appealing in principle.
 
+## Related reading
+
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+- [Google Business Profile: The Most Underused Free SEO Tool](/blog/google-business-profile-seo/)
+
 If you are considering targeting new markets and want an honest view of what it would actually take, [talk to us](/contact/).

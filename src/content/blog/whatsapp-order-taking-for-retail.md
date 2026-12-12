@@ -59,4 +59,11 @@ A lot of the trouble in WhatsApp order-taking comes from the confirmation messag
 
 The businesses that run into trouble with WhatsApp order-taking are usually the ones treating it as a casual chat feature rather than a real sales channel that needs the same discipline as any other order process: accurate stock, clear confirmation, and a system that does not depend entirely on one person's memory.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [How to Measure WhatsApp Marketing ROI Honestly](/blog/measuring-whatsapp-marketing-roi/)
+- [Multi-Agent WhatsApp: How Teams Share One Business Number Properly](/blog/multi-agent-whatsapp-shared-number/)
+- [Salesforce Integration With WhatsApp: What's Actually Possible](/blog/salesforce-whatsapp-integration-whats-possible/)
+
 If you want your WhatsApp orders connected to real stock and order records instead of tracked by hand, [talk to us](/contact/). We build WhatsApp order flows wired into your inventory or CRM system so nothing falls through the cracks.

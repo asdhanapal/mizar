@@ -55,4 +55,11 @@ Even a well-reasoned timeline is an estimate, not a guarantee, and the right res
 
 A vendor willing to give you a slightly longer, carefully reasoned timeline, instead of the shortest number that will keep you interested, is telling you something useful about how they operate generally. It is a small, early signal worth paying attention to, long before the actual delivery date arrives to prove the estimate right or wrong.
 
+## Related reading
+
+- [Fixed Price vs. Time and Materials: Which Contract Type Fits Your Project](/blog/fixed-price-vs-time-and-materials-contracts/)
+- [How to Structure a Software Contract to Protect Your Business](/blog/how-to-structure-a-software-contract/)
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+- [How to Hand Over a Software Project to a New Developer Without Starting Over](/blog/how-to-hand-over-a-software-project-to-a-new-developer/)
+
 If you want a straight read on whether a timeline you have been quoted is realistic, or want an estimate built from an honest look at your actual scope, [get in touch](/contact/).

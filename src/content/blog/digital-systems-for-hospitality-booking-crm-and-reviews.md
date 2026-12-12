@@ -83,4 +83,11 @@ Many hospitality businesses leave money on the table by pricing the same way reg
 
 If you are relying entirely on booking platforms and have no direct booking option or guest CRM, that is usually the highest-value place to start, since it reduces ongoing commission costs and starts building a direct guest relationship you actually own. Review management and WhatsApp-based guest communication are comparatively quick wins that improve both reputation and repeat business.
 
+## Related reading
+
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+
 If you want help building a direct booking system or a guest CRM that fits how your property or restaurant actually runs, [talk to us](/contact/).

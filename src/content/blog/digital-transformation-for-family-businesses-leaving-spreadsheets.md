@@ -67,4 +67,11 @@ A reasonable sequence for many family businesses looks like:
 
 This is slower than a full digital overhaul, but it is far more likely to actually stick, which matters more than speed in a business that has run successfully on its own terms for years.
 
+## Related reading
+
+- [Digital Tools for Construction and Contracting Businesses](/blog/digital-tools-for-construction-and-contracting-businesses/)
+- [8 Questions to Ask Before Hiring a Software Company](/blog/questions-to-ask-before-hiring-a-software-company/)
+- [Software for Financial Services Startups: Compliance-Aware Basics](/blog/software-for-financial-services-startups-compliance-aware-basics/)
+- [Software for Logistics and Delivery Businesses: The Core Needs](/blog/software-for-logistics-and-delivery-businesses-core-needs/)
+
 If you want help planning a digitisation that respects how your business actually runs and brings your team along with it, [talk to us](/contact/).

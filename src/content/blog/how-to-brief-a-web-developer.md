@@ -79,4 +79,11 @@ Decide, before building begins, who gives feedback and how many rounds of change
 
 You do not need a formal document. A page of notes covering the sections above, sent by email, is enough. What matters is that it exists somewhere both sides can refer back to, rather than living only in a conversation that one person remembers differently from the other a month later.
 
+## Related reading
+
+- [How to Tell If Your Website Developer Did a Good Job](/blog/did-your-website-developer-do-a-good-job/)
+- [How Long Should a Business Website Actually Take to Build?](/blog/how-long-should-a-website-take-to-build/)
+- [Website Redesign vs Rebuild: How to Tell Which One You Need](/blog/website-redesign-vs-rebuild/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+
 If you are putting together a brief for a new website and want a second opinion before you send it out for quotes, [get in touch](/contact/). We are happy to look at what you have and tell you honestly what is missing.

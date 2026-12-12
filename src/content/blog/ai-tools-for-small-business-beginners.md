@@ -64,4 +64,11 @@ Once you notice a repeated, specific need, the same kind of question coming up c
 
 You do not need to master AI to get real value from it. You need a low-stakes way to learn how it actually behaves, a habit of checking anything specific before you rely on it, and patience to build up from simple, safe uses toward anything more automated or customer-facing. Most of the value available to a small business right now does not require anything more advanced than that.
 
+## Related reading
+
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [Building vs Buying AI Automation for Your Business](/blog/building-vs-buying-ai-automation/)
+- [Data Privacy and AI Tools: What to Check Before You Adopt One](/blog/data-privacy-ai-tools-checklist/)
+- [How to Measure Whether an Automation Project Actually Paid Off](/blog/measuring-automation-project-roi/)
+
 If you want a straightforward conversation about where AI tools would genuinely help your specific business, with no pressure and no jargon, [talk to us](/contact/).

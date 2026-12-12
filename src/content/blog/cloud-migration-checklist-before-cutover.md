@@ -72,4 +72,11 @@ As you work through a checklist like this, write down what you actually checked 
 
 Almost every item on this list exists because something looked fine in isolation but failed once it met real conditions: real data volume, real usage patterns, and real timing. A checklist does not replace good judgment, but it catches the specific things that time pressure tends to make people skip. Running through a list like this calmly, a few days before cutover rather than the night before, gives you room to actually fix what it finds.
 
+## Related reading
+
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+- [Migrating From a Local Server to the Cloud: What Actually Changes](/blog/migrating-local-server-to-cloud/)
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+
 If you want a second pair of eyes on your migration plan before you cut over, [talk to our team](/services/it-services/).

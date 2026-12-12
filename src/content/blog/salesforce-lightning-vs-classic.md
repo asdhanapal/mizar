@@ -66,4 +66,11 @@ For almost every business still on Classic today, yes. Lightning is where Salesf
 
 The disruption is real but temporary, and it is smaller than most teams fear once they see that their data and core processes are untouched.
 
+## Related reading
+
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How Lead Scoring Works in Salesforce and When It's Worth Setting Up](/blog/how-lead-scoring-works-in-salesforce/)
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+- [Migrating From Spreadsheets to Salesforce Without Losing Your Sales Team](/blog/migrating-spreadsheets-to-salesforce-without-losing-sales-team/)
+
 If you are planning a move from Classic to Lightning, or inherited a Classic org and are not sure what shape it is in, [talk to us](/contact/) about a review before you start.

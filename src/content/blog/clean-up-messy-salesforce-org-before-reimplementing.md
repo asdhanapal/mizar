@@ -80,4 +80,11 @@ Not everything needs to move into the rebuilt org. For each object, make a clear
 
 A re-implementation is expensive in time and attention even before you count any fees. Spending extra weeks cleaning data before the rebuild is far cheaper than discovering, three months after go-live, that your shiny new reports are built on the same unreliable numbers as before. Clean data is also what makes automation, like validation rules and lead scoring, actually trustworthy once they are turned on.
 
+## Related reading
+
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+- [Salesforce for Real Estate Businesses: What Actually Needs Customizing](/blog/salesforce-for-real-estate-businesses/)
+- [Salesforce Service Cloud vs Sales Cloud: Which to Set Up First](/blog/salesforce-service-cloud-vs-sales-cloud/)
+- [Salesforce vs HubSpot vs Zoho: How to Actually Choose](/blog/salesforce-vs-hubspot-vs-zoho-how-to-choose/)
+
 If your org has grown messy over the years and you are planning a rebuild, [talk to us](/contact/) about an audit before you start migrating anything.

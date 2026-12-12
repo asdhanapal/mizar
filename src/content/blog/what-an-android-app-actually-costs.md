@@ -64,4 +64,11 @@ The only reliable way to get a real estimate is a short discovery conversation w
 
 The fastest way to control cost is to build less in version one, deliberately. Identify the one job the app absolutely must do well, build that properly, and leave the rest for a second version once real usage tells you what is actually worth adding. This is not a compromise on quality. It is usually how a well-run first app gets built.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you want a real, scoped estimate for an Android app you are planning, [tell us what it needs to do](/contact/) and we will walk through it with you properly.

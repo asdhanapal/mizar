@@ -55,4 +55,11 @@ Making an on-premises system and a cloud system work together reliably usually m
 
 Hybrid cloud is best thought of as a tool for a specific constraint, or a deliberate stage in a longer migration, rather than a permanent architecture to aim for on its own merits. Businesses that end up genuinely well served by hybrid cloud usually arrived there because something specific required it, not because it seemed like the responsible middle-ground choice between two simpler options.
 
+## Related reading
+
+- [Migrating From a Local Server to the Cloud: What Actually Changes](/blog/migrating-local-server-to-cloud/)
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+
 If you are trying to work out whether a hybrid setup actually fits a real constraint in your business, or whether a simpler fully cloud approach would serve you just as well, [talk to our cloud team](/services/cloud-aws/).

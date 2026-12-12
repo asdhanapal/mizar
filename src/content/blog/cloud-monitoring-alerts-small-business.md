@@ -56,4 +56,11 @@ It is worth setting aside a short, regular time, even once a month, to look back
 
 You do not need a sophisticated monitoring setup from day one. Starting with a basic uptime check, an error rate alert, and a resource usage alert covers a large share of the real risk for most small businesses. More detailed monitoring can be added later as your systems and team grow, in response to specific gaps you actually run into, rather than configured upfront on the assumption that more monitoring is automatically better.
 
+## Related reading
+
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+- [AWS vs Google Cloud vs Azure: Does It Matter for a Small Business](/blog/aws-vs-google-cloud-vs-azure-small-business/)
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+
 If you want help setting up monitoring that actually tells you what matters, without drowning anyone in noise, [talk to our cloud team](/services/cloud-aws/).

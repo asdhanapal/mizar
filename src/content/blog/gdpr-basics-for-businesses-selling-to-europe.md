@@ -64,4 +64,11 @@ GDPR does allow for substantial financial penalties in serious cases, with amoun
 
 If you sell into Europe, a few practical habits tend to come up in almost any GDPR conversation with a lawyer: knowing what personal data your product actually collects and why, having a clear and accurate privacy notice, not collecting more data than you actually need, having a plan for responding to data requests and potential breaches, and reviewing the data protection terms of any third-party tools or hosting providers you rely on. None of this replaces proper legal advice, but it is a reasonable starting point for the conversation.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [Data Residency Basics for International Clients Hiring Offshore Teams](/blog/data-residency-basics-offshore-teams/)
+- [How Cloud Backups Actually Work, and Why the Cloud Isn't a Backup Strategy by Itself](/blog/how-cloud-backups-actually-work/)
+- [Salesforce for Healthcare Businesses: Compliance-Aware Setup Basics](/blog/salesforce-for-healthcare-businesses-compliance-aware-setup/)
+
 This post is general awareness information, not legal advice. If your business is selling software or services into Europe, or already has European customers, talk to a qualified data protection lawyer about your specific situation before making compliance decisions. If you want help thinking through how your product or website actually handles data as part of a wider development or SaaS project, [talk to us](/contact/).

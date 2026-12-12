@@ -62,4 +62,11 @@ Almost all custom software is built partly on open-source libraries and framewor
 
 Most engagements end amicably, and most vendors are straightforward about this if asked directly. The reason to check anyway is that circumstances change: a vendor closes, a relationship sours over an unrelated dispute, or you simply want to switch providers years later. Clear ownership terms, confirmed in writing at the start, mean that change is a logistical task rather than a legal fight. It is far easier to get this right before signing than to untangle it afterward.
 
+## Related reading
+
+- [How to Hand Over a Software Project to a New Developer Without Starting Over](/blog/how-to-hand-over-a-software-project-to-a-new-developer/)
+- [How to Structure a Software Contract to Protect Your Business](/blog/how-to-structure-a-software-contract/)
+- [What to Ask a Vendor Before Signing an Annual Software Contract](/blog/questions-before-signing-an-annual-software-contract/)
+- [Red Flags When Hiring a Freelance Developer](/blog/red-flags-hiring-a-freelance-developer/)
+
 If you want a plain-language review of how a vendor's contract handles code ownership, or want to make sure your own agreements get this right from the start, [get in touch](/contact/).

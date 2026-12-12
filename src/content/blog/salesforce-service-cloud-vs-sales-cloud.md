@@ -66,4 +66,11 @@ Neither product tends to feel finished straight out of the box for most real bus
 
 Sales Cloud and Service Cloud are not competing products, they are complementary ones aimed at different parts of the customer relationship. The right first choice is whichever one matches your most pressing operational pain today, not whichever one sounds more impressive in a sales pitch.
 
+## Related reading
+
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+- [Salesforce for Real Estate Businesses: What Actually Needs Customizing](/blog/salesforce-for-real-estate-businesses/)
+- [Salesforce vs HubSpot vs Zoho: How to Actually Choose](/blog/salesforce-vs-hubspot-vs-zoho-how-to-choose/)
+
 If you are not sure which one fits your business first, [talk to us](/contact/) and we can help you scope the right starting point.

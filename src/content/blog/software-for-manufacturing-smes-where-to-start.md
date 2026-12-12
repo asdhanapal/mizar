@@ -89,4 +89,11 @@ Most manufacturing SMEs do better adopting this in stages rather than all at onc
 
 Jumping straight to a full ERP before the underlying data habits are in place is a common and expensive mistake. The software is rarely the actual problem in that scenario, the lack of accurate, real-time data feeding into it is.
 
+## Related reading
+
+- [Technology Stack for a Multi-Branch Retail Chain](/blog/technology-stack-for-a-multi-branch-retail-chain/)
+- [Digital Tools for Construction and Contracting Businesses](/blog/digital-tools-for-construction-and-contracting-businesses/)
+- [Digital Tools for Trading and Distribution Companies](/blog/digital-tools-for-trading-and-distribution-companies/)
+- [Digital Transformation for Family Businesses Making the Jump From Paper and Spreadsheets](/blog/digital-transformation-for-family-businesses-leaving-spreadsheets/)
+
 If you want help figuring out where your manufacturing operation would benefit most from digitising first, [talk to us](/contact/).

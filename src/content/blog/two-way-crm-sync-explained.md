@@ -68,4 +68,11 @@ This sounds like a small distinction, but it removes most of the hardest failure
 
 ## Getting the design right before the data depends on it
 
+## Related reading
+
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [CRM API Integration: What It Actually Takes to Connect Two Systems](/blog/crm-api-integration-explained/)
+- [How to Build a Customer 360 View Without Buying New Software](/blog/customer-360-view-without-new-software/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+
 Two-way sync is genuinely useful when it is needed and genuinely risky when it is built without thinking through conflicts, loops and failure handling up front. If you are weighing whether your systems need two-way sync, or inheriting one that already behaves unpredictably, [talk to us](/contact/) about the right approach for your specific setup, or see our [CRM integration service](/services/crm-integration-development/).

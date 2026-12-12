@@ -61,4 +61,11 @@ Everyone gets busy, and a single slow week is not damning on its own. A pattern 
 
 A single red flag is not always disqualifying on its own; context matters, and reasonable people can have an off day in a first conversation. A pattern of several together is a different story, and it is worth trusting that pattern rather than talking yourself out of it because the price is good or the timeline is tight. The cost of walking away from a bad fit before signing anything is almost always smaller than the cost of unwinding it after money and time have already gone in.
 
+## Related reading
+
+- [How to Evaluate a Developer's Portfolio Before Hiring Them](/blog/how-to-evaluate-a-developers-portfolio/)
+- [How to Structure a Software Contract to Protect Your Business](/blog/how-to-structure-a-software-contract/)
+- [Why the Cheapest Quote Is Rarely the Cheapest Outcome](/blog/why-the-cheapest-quote-is-rarely-the-cheapest-outcome/)
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+
 If you want a second opinion on a freelancer you are considering, or would rather work with a team that puts these basics in writing as standard, [get in touch](/contact/).

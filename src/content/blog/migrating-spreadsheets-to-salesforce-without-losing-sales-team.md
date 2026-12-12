@@ -67,4 +67,11 @@ Letting people fall back to their spreadsheet "just for now" for weeks tends to 
 
 The point of moving off spreadsheets is not just tidiness. It is having one reliable record of what is actually happening in your pipeline, visible to managers without chasing people for updates, and not dependent on one person's personal spreadsheet surviving a laptop crash or a departure from the company. That benefit only shows up if your sales team actually uses the system daily, which means the migration has to respect their workflow, not just your reporting needs.
 
+## Related reading
+
+- [How Lead Scoring Works in Salesforce and When It's Worth Setting Up](/blog/how-lead-scoring-works-in-salesforce/)
+- [Common Salesforce Rollout Mistakes That Kill Team Adoption](/blog/salesforce-rollout-mistakes-that-kill-adoption/)
+- [CRM Adoption: Why Sales Teams Resist New Systems and How to Fix It](/blog/why-sales-teams-resist-new-crm/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+
 If you are planning to move your sales team off spreadsheets and want it to actually stick, [talk to us](/contact/) about how we approach the migration and rollout.

@@ -74,4 +74,11 @@ Whatever you find, write it down somewhere you will actually look again, with th
 
 Write down what you actually found, prioritise anything blocking indexing or affecting many pages at once, and work through the rest in order of how directly it affects your most important pages. This alone puts most small businesses well ahead of where they started.
 
+## Related reading
+
+- [Common Mistakes Businesses Make When Hiring an SEO or Marketing Agency](/blog/mistakes-hiring-digital-marketing-seo-agency/)
+- [Why Page Speed Affects SEO More Than Most Businesses Realize](/blog/page-speed-and-seo/)
+- [Technical SEO Basics Every Business Owner Should Actually Understand](/blog/technical-seo-basics-for-business-owners/)
+- [Website Speed: What Actually Slows Sites Down (and What Doesn't)](/blog/website-speed-what-actually-matters/)
+
 If you want a second, more thorough look at what you found, or help fixing the issues properly, [talk to us](/contact/).

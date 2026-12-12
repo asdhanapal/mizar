@@ -77,4 +77,11 @@ These hybrids work because they target the specific point of mismatch, rather th
 
 Many businesses that think they need a custom tracker actually need a well-configured CRM with the unnecessary parts hidden or ignored. Before building anything from scratch, it is worth testing whether a CRM, configured carefully around your actual process, gets you 90% of the way there for a fraction of the cost and risk.
 
+## Related reading
+
+- [CRM Data Hygiene: How to Stop Duplicate Leads Piling Up](/blog/crm-data-hygiene-duplicate-leads/)
+- [Lead Routing Rules: How to Make Sure No Enquiry Gets Missed](/blog/lead-routing-rules-crm/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+
 If you are stuck between these two options, [talk to us](/contact/) about your specific process. If custom genuinely is the right call, see our [SaaS development service](/services/saas-development/) for how we approach building purpose-built tools properly.

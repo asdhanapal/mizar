@@ -71,4 +71,11 @@ Over the life of a business, it is common for an old listing to exist alongside 
 
 Google Business Profile will not replace a proper website or genuine content strategy, and it will not substitute for actually running a good business. What it does is remove friction at exactly the moment someone nearby is deciding whether to choose you, for no cost beyond the time it takes to set up and maintain properly.
 
+## Related reading
+
+- [Local SEO: How to Actually Rank for "Near Me" Searches](/blog/local-seo-near-me-searches/)
+- [SEO for Multi-Location Businesses: What Actually Changes](/blog/seo-for-multi-location-businesses/)
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+
 If you want help setting this up correctly or auditing what is already there, [talk to us](/contact/).

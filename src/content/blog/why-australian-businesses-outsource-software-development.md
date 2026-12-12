@@ -60,4 +60,11 @@ None of these are reasons to avoid offshore development. They are reasons to pic
 
 The core driver behind Australian businesses outsourcing offshore, a persistent gap between local salary levels and local talent availability, is structural rather than a passing trend. The usable time zone overlap with India is an additional, specific reason this particular pairing works better than offshore arrangements with more distant markets. Together, they explain why this has gone from an unusual choice a decade ago to a fairly standard option on the table today.
 
+## Related reading
+
+- [Offshore, Outsourced or In-House: What the Terms Actually Mean](/blog/offshore-vs-outsourced-vs-in-house-development/)
+- [How to Vet an Offshore Software Development Team Before You Sign Anything](/blog/how-to-vet-an-offshore-software-development-team/)
+- [New Zealand SMEs and Offshore Software Development: A Practical Guide](/blog/new-zealand-smes-offshore-software-development-guide/)
+- [Onshore, Nearshore or Offshore: What the Terms Actually Mean and How to Choose](/blog/onshore-nearshore-offshore-what-the-terms-mean/)
+
 If you are an Australian business weighing whether a CRM build, Salesforce rollout or custom platform makes sense with an offshore team, [see our Australia service page](/locations/australia/) for exactly how the overlap and delivery process work, or [talk to us](/contact/) for a straight read on your specific project.

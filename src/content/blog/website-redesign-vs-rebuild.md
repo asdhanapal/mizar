@@ -70,4 +70,11 @@ A rebuild done properly keeps the same page addresses where possible, or sets up
 
 Write down, honestly, what is actually wrong with your current site. Separate "looks old" from "does not work." If the list is mostly about appearance, a redesign will solve it for less money and less disruption. If the list includes things like speed, security, an outdated platform, or a structure that no longer fits your business, a rebuild is the more honest answer, even though it costs more.
 
+## Related reading
+
+- [How Long Should a Business Website Actually Take to Build?](/blog/how-long-should-a-website-take-to-build/)
+- [How to Brief a Web Developer So You Get What You Actually Wanted](/blog/how-to-brief-a-web-developer/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [Web Developer Won't Give You Access? How to Get Control Back](/blog/developer-wont-give-website-access/)
+
 If you are not sure which camp your situation falls into, [talk to us](/contact/) about your current site. We will tell you plainly whether it needs a new look or a new foundation, and we will not push you toward the more expensive option if the cheaper one actually solves your problem.

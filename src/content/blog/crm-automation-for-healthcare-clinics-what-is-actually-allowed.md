@@ -72,4 +72,11 @@ A reasonably safe system can still be used unsafely by staff who were never told
 
 If you run a clinic and want to reduce no-shows, speed up scheduling and cut down on manual admin work, that is a genuinely useful and comparatively low-risk place to start with CRM and automation. If you are considering automating anything that touches clinical information, treat that as a separate, higher-stakes decision and get proper compliance input first.
 
+## Related reading
+
+- [CRM Automation Rules That Actually Save Time (and Ones That Don't)](/blog/crm-automation-rules-that-work/)
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+
 This post is general awareness information, not legal or medical advice. If you want help building the administrative side of this, scheduling, reminders, and a CRM configured sensibly around what it should and should not hold, [talk to us](/contact/).

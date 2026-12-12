@@ -56,4 +56,11 @@ Set up analytics with a specific person in mind who will actually open the dashb
 
 Once the app is live and the core metrics above are in place, let actual questions drive what gets added next. If you notice a sharp drop-off at a particular step, that is the moment to add a more detailed event around that specific step, not before. Analytics added to answer a real, current question is far more likely to get used than analytics added speculatively in case it might be useful someday.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Store vs Play Store: What's Different About Launching on Android](/blog/app-store-vs-play-store-launching-on-android/)
+
 If you are planning the first version of an Android app and want help deciding what is actually worth measuring, [talk to us](/contact/) about the build.

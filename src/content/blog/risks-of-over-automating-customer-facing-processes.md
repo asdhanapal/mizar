@@ -64,4 +64,11 @@ Once a quarter or so, ask a simple question about every automated step in your c
 
 Automation genuinely helps customer-facing processes when it removes friction from routine interactions and gets people to the right help faster. It genuinely harms those same processes when it is piled on without checking the cumulative experience, loses context between steps, or gets applied to moments that called for a person's attention instead. The goal is not maximum automation or minimum automation. It is automation placed deliberately, with a real person always reachable close by.
 
+## Related reading
+
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+- [AI Chatbots vs AI Agents: What's Actually Different](/blog/ai-chatbots-vs-ai-agents-difference/)
+
 If you want a fresh look at whether your current customer-facing process has drifted toward over-automated, [talk to us](/contact/).

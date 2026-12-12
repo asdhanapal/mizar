@@ -66,4 +66,11 @@ This also explains why fixing speed sometimes feels disproportionately rewarding
 
 Fixing speed will not rescue a page with thin, unhelpful content, and it will not substitute for genuine credibility built over time. What it does is remove a real, measurable barrier between your content and the people trying to reach it, on both the search engine side and the human side. That is worth taking seriously on its own terms, without expecting it to solve every SEO problem at once.
 
+## Related reading
+
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+- [How to Audit Your Own Website's SEO Without Paying Anyone](/blog/how-to-audit-your-own-website-seo/)
+- [Common Mistakes Businesses Make When Hiring an SEO or Marketing Agency](/blog/mistakes-hiring-digital-marketing-seo-agency/)
+- [Technical SEO Basics Every Business Owner Should Actually Understand](/blog/technical-seo-basics-for-business-owners/)
+
 If you want your site's actual speed measured honestly and know what is worth fixing first, [talk to us](/contact/).

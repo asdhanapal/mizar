@@ -83,4 +83,11 @@ A short round of this kind of testing, done once at launch, catches most of the 
 
 ## Getting it set up properly
 
+## Related reading
+
+- [CRM API Integration: What It Actually Takes to Connect Two Systems](/blog/crm-api-integration-explained/)
+- [How to Build a Customer 360 View Without Buying New Software](/blog/customer-360-view-without-new-software/)
+- [Two-Way CRM Sync Explained: What Breaks and Why](/blog/two-way-crm-sync-explained/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+
 If your forms are not yet feeding your CRM automatically, this is usually one of the fastest wins available for a sales team, since it removes a manual step that adds nothing but delay. [Talk to us](/contact/) about connecting your specific website setup to your CRM, or see our [CRM integration service](/services/crm-integration-development/) for how we approach this kind of work.

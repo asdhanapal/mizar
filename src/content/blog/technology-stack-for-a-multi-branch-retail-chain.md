@@ -80,4 +80,11 @@ Technology decisions made for your first two or three branches do not always hol
 
 A well-configured standard retail point-of-sale and inventory system, used consistently across branches, is sufficient for most chains well into meaningful scale. It becomes worth considering something more robust, whether that is a platform like Salesforce or custom-built software, once you need deeper customisation that a standard system cannot support cleanly: complex loyalty logic, tailored multi-location inventory rules, or integration across several other business systems that would otherwise require significant manual work to keep in sync.
 
+## Related reading
+
+- [Software for Manufacturing SMEs: Where to Start](/blog/software-for-manufacturing-smes-where-to-start/)
+- [Technology Checklist for Opening a New Retail Location](/blog/technology-checklist-for-opening-a-new-retail-location/)
+- [Technology Needs for Growing E-Commerce Brands](/blog/technology-needs-for-growing-ecommerce-brands/)
+- [Digital Tools for Construction and Contracting Businesses](/blog/digital-tools-for-construction-and-contracting-businesses/)
+
 If you are planning to open additional branches or are already managing several and the central visibility is not there yet, [talk to us](/contact/).

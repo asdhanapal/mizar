@@ -55,4 +55,11 @@ Access to the WhatsApp Business API almost always goes through an approved third
 
 Because this touches both your Salesforce data model and WhatsApp's own platform rules, it is worth mapping your actual communication workflows first: who messages customers, about what, how often, and what should happen automatically versus what genuinely needs a person. Building the integration around that real workflow, rather than a generic "connect WhatsApp to Salesforce" request, produces a far more useful result.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [CRM API Integration: What It Actually Takes to Connect Two Systems](/blog/crm-api-integration-explained/)
+
 If you are looking to connect WhatsApp and Salesforce for your business, [talk to us](/contact/) and we can help you scope what is realistic and valuable for your specific workflow.

@@ -60,4 +60,11 @@ Separating these gives a far clearer picture than a single churn number, which c
 
 Treated honestly, churn data is one of the most useful sources of product feedback a SaaS company has. Patterns in who leaves, when and why point directly at what to fix, whether that is onboarding, a missing feature for growing customers, or a support process that is letting people down. Chasing a lower churn number without understanding the reasons behind it rarely leads anywhere useful.
 
+## Related reading
+
+- [SaaS Onboarding: Why the First Week Decides Retention](/blog/saas-onboarding-why-the-first-week-matters/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+
 If churn is a problem for your SaaS product and you want a second opinion on where it is actually coming from, [talk to us](/contact/).

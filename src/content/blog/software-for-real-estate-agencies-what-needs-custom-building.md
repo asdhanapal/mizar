@@ -75,4 +75,11 @@ A detail that gets overlooked until it matters: make sure lead and listing data 
 
 If you are a small agency, start by properly configuring an existing CRM and connecting WhatsApp to it. If you are past that stage and are losing time or deals to commission disputes, inventory confusion or lost leads between channels, that is usually the point where custom development on top of your CRM becomes worth the cost.
 
+## Related reading
+
+- [Salesforce for Real Estate Businesses: What Actually Needs Customizing](/blog/salesforce-for-real-estate-businesses/)
+- [Software Needs for Growing Education and Coaching Businesses](/blog/software-needs-for-growing-education-and-coaching-businesses/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+
 If you want an honest read on which parts of your current setup are worth keeping and which parts need custom work, [talk to us](/contact/).

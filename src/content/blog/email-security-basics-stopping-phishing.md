@@ -74,4 +74,11 @@ It is worth mentioning this explicitly to a team that has only ever been warned 
 
 Phishing techniques change constantly, and attacks that worked five years ago look obviously fake today, while new techniques keep emerging. Treat email security as something to revisit periodically, not something set up once and forgotten, especially as your business grows and becomes a more visible target.
 
+## Related reading
+
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [What Happens to Your Business Data When an Employee Leaves](/blog/business-data-when-employee-leaves/)
+- [Data Backup Basics Every Small Business Gets Wrong](/blog/data-backup-basics-small-business-mistakes/)
+- [Device Management for Small Teams: What Actually Matters](/blog/device-management-for-small-teams/)
+
 If you want help setting up stronger email protection or training your team to spot these attempts, [get in touch](/contact/) and we can put together a practical plan for your business.

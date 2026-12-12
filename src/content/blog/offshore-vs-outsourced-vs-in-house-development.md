@@ -94,4 +94,11 @@ Another pattern is starting fully outsourced to validate an idea cheaply, then b
 
 In our experience, the model you pick matters less than how well the engagement is run. A clearly scoped brief, a named contact on both sides, regular visible progress and an honest conversation about cost upfront make almost any model work. A vague brief and no process will cause problems whether the team sits down the hall or on the other side of the world.
 
+## Related reading
+
+- [How to Vet an Offshore Software Development Team Before You Sign Anything](/blog/how-to-vet-an-offshore-software-development-team/)
+- [Why Australian Businesses Are Increasingly Outsourcing Software Development](/blog/why-australian-businesses-outsource-software-development/)
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+- [How to Evaluate a Developer's Portfolio Before Hiring Them](/blog/how-to-evaluate-a-developers-portfolio/)
+
 If you are weighing these options for a real project and want an honest view of which structure fits what you are trying to build, [talk to us](/contact/).

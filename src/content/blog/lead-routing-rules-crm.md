@@ -75,4 +75,11 @@ A short quarterly check, comparing current routing rules against the current tea
 
 ## Making sure the system does its job
 
+## Related reading
+
+- [CRM Data Hygiene: How to Stop Duplicate Leads Piling Up](/blog/crm-data-hygiene-duplicate-leads/)
+- [CRM Reporting for Owners Who Don't Trust Their Sales Numbers](/blog/crm-reporting-owners-dont-trust-numbers/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+- [How to Record Sales Calls and Stay Within the Law](/blog/how-to-record-sales-calls-legally/)
+
 A good routing setup does its work silently: leads land with the right person fast, and nobody has to think about it. The signs it is working are rarely obvious successes, they are the absence of missed leads nobody noticed. If your current setup leaves this to manual assignment or a loose convention, [talk to us](/contact/) about building routing rules that actually hold up, or see our [CRM integration service](/services/crm-integration-development/) for how we approach this.

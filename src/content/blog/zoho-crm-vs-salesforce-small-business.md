@@ -82,4 +82,11 @@ A rough way to think about it:
 - **Choose Salesforce** if you expect significant growth soon, need deep customization, or already rely on other tools in the Salesforce ecosystem.
 - **Get outside advice first** if you are unsure, since switching CRMs later is possible but costs time and money you would rather spend once, correctly.
 
+## Related reading
+
+- [Salesforce vs HubSpot vs Zoho: How to Actually Choose](/blog/salesforce-vs-hubspot-vs-zoho-how-to-choose/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+- [Salesforce for Real Estate Businesses: What Actually Needs Customizing](/blog/salesforce-for-real-estate-businesses/)
+
 If you want a second opinion based on your actual sales process rather than a generic comparison, [talk to us](/contact/), or see our [Salesforce implementation service](/services/salesforce-implementation/) if you are already leaning that way.

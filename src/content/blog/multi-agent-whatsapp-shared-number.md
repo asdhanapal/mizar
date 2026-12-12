@@ -67,4 +67,11 @@ A rushed switch, done without any of this, tends to produce the same kind of cha
 
 The point of a proper multi-agent setup is not just technical capacity. It is making sure a customer messaging your business feels like they are talking to one consistent business, even though several different people might answer across a week. Get the tooling right, and that consistency becomes much easier to deliver.
 
+## Related reading
+
+- [WhatsApp Chatbots: What They Can and Can't Actually Handle](/blog/whatsapp-chatbots-capabilities-and-limits/)
+- [AI in Customer Support: What to Automate and What to Keep Human](/blog/ai-customer-support-what-to-automate/)
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [How to Measure WhatsApp Marketing ROI Honestly](/blog/measuring-whatsapp-marketing-roi/)
+
 If your team has outgrown the free WhatsApp Business app, [talk to us](/contact/). We set up shared WhatsApp inboxes connected to your CRM, so every conversation has context and nothing gets answered twice.

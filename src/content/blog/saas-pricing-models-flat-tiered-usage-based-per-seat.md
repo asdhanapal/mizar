@@ -78,4 +78,11 @@ Before picking a model, it helps to answer a few questions honestly:
 
 Getting the pricing model right early does not mean you will never change it. It means you will change it less often, and with fewer unhappy customers when you do.
 
+## Related reading
+
+- [How to Price a Vertical SaaS Product for a Niche Industry](/blog/how-to-price-vertical-saas-for-a-niche-industry/)
+- [SaaS vs Custom Software: When Buying Beats Building](/blog/saas-vs-custom-software-when-to-buy-vs-build/)
+- [What Is SaaS? A Plain-English Guide for Owners](/blog/what-is-saas-plain-english-guide/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+
 If you are building a SaaS product and are not sure which pricing model fits what you are building, [talk to us](/contact/) before you lock anything in. It is far easier to get this right before launch than to fix it after your first hundred customers are already used to the old price.

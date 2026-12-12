@@ -63,4 +63,11 @@ None of this requires specialist software or a dedicated role. A shared spreadsh
 
 The pattern worth remembering is that licensing waste rarely happens through one bad decision. It happens through many small, reasonable decisions made at different times by different people, none of whom had the full picture. A single shared record is what gives someone that full picture.
 
+## Related reading
+
+- [How to Plan an IT Budget When You've Never Had One](/blog/how-to-plan-an-it-budget/)
+- [IT Support Retainer vs Pay-As-You-Go: Which Fits a Small Business](/blog/it-support-retainer-vs-pay-as-you-go/)
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [What Happens to Your Business Data When an Employee Leaves](/blog/business-data-when-employee-leaves/)
+
 If you want help auditing your current software spend or setting up business software that fits your needs properly from the start, [get in touch](/contact/) and we can take a look.

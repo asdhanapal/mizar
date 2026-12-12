@@ -70,4 +70,11 @@ If you are uncertain and the project is significant, having an independent devel
 
 It is worth being fair in the other direction too. No website, built by anyone, is flawless at launch, and expecting perfection is its own kind of unreasonable standard that can sour an otherwise good working relationship over minor, normal issues. A good developer will have made sensible tradeoffs under a real budget and a real timeline, and some of those tradeoffs will mean certain things were kept simple rather than built to the most elaborate possible standard. The actual test is not whether the site is flawless, it is whether the tradeoffs that were made were sensible ones, clearly communicated, and whether the fundamentals, security, speed, usability, ownership, were genuinely taken care of underneath whatever compromises were made on the smaller details.
 
+## Related reading
+
+- [How to Brief a Web Developer So You Get What You Actually Wanted](/blog/how-to-brief-a-web-developer/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [Web Developer Won't Give You Access? How to Get Control Back](/blog/developer-wont-give-website-access/)
+- [E-commerce Website Basics: What a Small Online Store Actually Needs](/blog/ecommerce-website-basics-small-store/)
+
 If you want an honest, independent review of a website someone else built for you, [get in touch](/contact/). We will tell you plainly what we find, good or bad.

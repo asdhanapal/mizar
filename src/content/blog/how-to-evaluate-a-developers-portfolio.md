@@ -57,4 +57,11 @@ A portfolio tells you what someone has built before and how they talk about it. 
 
 The goal is not to find a portfolio with no weaknesses, since a completely flawless one usually just means you have not asked enough specific questions yet. The goal is understanding, as clearly as you can, what this specific person actually did, how they think about real problems, and how they talk about the moments that did not go perfectly. That understanding predicts working with them far better than how polished their best project screenshots look.
 
+## Related reading
+
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+- [How to Vet an Offshore Software Development Team Before You Sign Anything](/blog/how-to-vet-an-offshore-software-development-team/)
+- [Red Flags When Hiring a Freelance Developer](/blog/red-flags-hiring-a-freelance-developer/)
+- [How to Manage a Remote Development Team Without Micromanaging](/blog/how-to-manage-a-remote-development-team/)
+
 If you want a second opinion on a developer's portfolio before you hire them, or want help designing a fair trial task, [get in touch](/contact/).

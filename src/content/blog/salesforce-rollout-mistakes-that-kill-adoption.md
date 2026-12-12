@@ -74,4 +74,11 @@ Many rollouts are planned and tested almost entirely on desktop, with mobile acc
 
 Almost every adoption failure traces back to the same root cause: the system was built and launched without enough attention to the actual daily experience of the people using it. Technical correctness and genuine usability are different things, and a rollout plan needs to treat both as real requirements, not just the first one.
 
+## Related reading
+
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+- [Migrating From Spreadsheets to Salesforce Without Losing Your Sales Team](/blog/migrating-spreadsheets-to-salesforce-without-losing-sales-team/)
+- [Salesforce Data Migration Checklist Before You Cut Over](/blog/salesforce-data-migration-checklist-before-cutover/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+
 If you are planning a Salesforce rollout and want to avoid these adoption pitfalls from the start, [talk to us](/contact/).

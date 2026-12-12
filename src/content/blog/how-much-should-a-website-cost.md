@@ -68,4 +68,11 @@ Rather than trying to find out "the price of a website" in the abstract, work th
 
 If your budget is genuinely limited, a smaller site built properly is usually the better choice over a larger, more ambitious site built in a rush to hit a low price. A smaller site can grow. A rushed, oversized one often needs expensive fixing before it can be trusted to represent your business properly.
 
+## Related reading
+
+- [How Much Does Custom Software Development Actually Cost?](/blog/how-much-does-custom-software-development-cost/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [Web Developer Won't Give You Access? How to Get Control Back](/blog/developer-wont-give-website-access/)
+- [How to Tell If Your Website Developer Did a Good Job](/blog/did-your-website-developer-do-a-good-job/)
+
 If you want a straight, specific estimate based on what your business actually needs, rather than a generic number pulled from a price list, [get in touch](/contact/) and tell us about your project.

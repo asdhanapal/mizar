@@ -65,4 +65,11 @@ Look past the headline chart and ask what specific work produced the numbers sho
 
 None of this means every agency misrepresents its work. Most reporting gaps come from habit and convenience, not deliberate deception. But a business that understands what to actually look for gets a far clearer picture of what it is paying for either way.
 
+## Related reading
+
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+- [Google Business Profile: The Most Underused Free SEO Tool](/blog/google-business-profile-seo/)
+
 If you want a second, independent look at your current SEO reporting, [talk to us](/contact/).

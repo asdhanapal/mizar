@@ -62,4 +62,11 @@ Without any limits in place, a single customer's unusual spike in usage, whether
 4. Monitor real usage patterns once customers are live, and adjust limits based on actual data rather than the original guess.
 5. Design clear, specific error responses so customers who hit a limit know exactly what happened and what to do next.
 
+## Related reading
+
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+- [CRM API Integration: What It Actually Takes to Connect Two Systems](/blog/crm-api-integration-explained/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+
 If you are building an API into your SaaS product and want help thinking through sensible limits and the infrastructure behind them, [talk to us](/contact/) about what your product's usage patterns look like.

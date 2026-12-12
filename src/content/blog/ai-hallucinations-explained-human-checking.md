@@ -61,4 +61,11 @@ This single habit, applied consistently rather than occasionally, catches the la
 
 AI hallucinations are a real, ongoing characteristic of how these systems work, not an occasional glitch that will disappear with the next update. The practical response is not to avoid AI tools, but to keep a human checking anything specific and consequential before it leaves the building, and to be skeptical of any vendor who claims this risk is fully solved.
 
+## Related reading
+
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+- [AI Chatbots vs AI Agents: What's Actually Different](/blog/ai-chatbots-vs-ai-agents-difference/)
+
 If you are setting up an AI tool and want help thinking through where the real risk sits in your specific process, [talk to us](/contact/).

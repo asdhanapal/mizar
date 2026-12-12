@@ -68,4 +68,11 @@ The exact boundary between what AWS secures and what you secure moves depending 
 
 Larger companies often have dedicated security teams reviewing configuration constantly. Small businesses usually do not, which means the handful of practices above carry more weight, because there is less of a safety net catching mistakes after the fact. The good news is that the basics are genuinely achievable without specialist staff, as long as someone on your side actually owns them.
 
+## Related reading
+
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+- [AWS vs Google Cloud vs Azure: Does It Matter for a Small Business](/blog/aws-vs-google-cloud-vs-azure-small-business/)
+
 Understanding the shared responsibility model is the first step. Acting on your half of it consistently is the part that actually prevents incidents. If you want a straightforward review of how your current AWS setup is configured, [talk to our cloud team](/services/cloud-aws/).

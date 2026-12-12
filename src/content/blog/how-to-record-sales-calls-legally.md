@@ -52,4 +52,11 @@ Good habits regardless of where you are:
 4. What happens when the phone has no internet?
 5. Can we control who hears the recordings?
 
+## Related reading
+
+- [CRM Reporting for Owners Who Don't Trust Their Sales Numbers](/blog/crm-reporting-owners-dont-trust-numbers/)
+- [Lead Routing Rules: How to Make Sure No Enquiry Gets Missed](/blog/lead-routing-rules-crm/)
+- [CRM Adoption: Why Sales Teams Resist New Systems and How to Fix It](/blog/why-sales-teams-resist-new-crm/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+
 If you would like to see how CORE works with your team, [book a demo](/contact/).

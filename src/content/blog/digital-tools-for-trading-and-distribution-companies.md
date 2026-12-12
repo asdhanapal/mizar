@@ -86,4 +86,11 @@ A few reports consistently matter more than generic sales dashboards in a tradin
 
 Do not try to digitise everything at once. Pick the single workflow causing the most repeated manual pain right now, usually order entry, inventory visibility, or collections tracking, and fix that properly first. A working, well-adopted system covering one workflow is worth more than a half-used system covering five.
 
+## Related reading
+
+- [Salesforce for Trading and Distribution Businesses: A Practical Setup Guide](/blog/salesforce-for-trading-distribution-businesses/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+
 If you want help figuring out which part of your operation would benefit most from being built properly, [talk to us](/contact/).

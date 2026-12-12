@@ -71,4 +71,11 @@ Framing the number against a specific risk it reduces, rather than presenting it
 
 The most useful IT budgets are not static. Revisit the full picture at least once a year, and give it a lighter check each quarter, looking at whether actual spend is tracking close to what was planned, and whether anything new has appeared that needs a line of its own.
 
+## Related reading
+
+- [IT Support Retainer vs Pay-As-You-Go: Which Fits a Small Business](/blog/it-support-retainer-vs-pay-as-you-go/)
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [IT Documentation: Why Everything Can't Just Live in Someone's Head](/blog/it-documentation-tribal-knowledge-risk/)
+- [How to Choose Between Managed IT and an In-House IT Person](/blog/managed-it-vs-in-house-it-person/)
+
 If you want help building a realistic IT budget for your business, including an honest look at what you might be under-spending on, [get in touch](/contact/) and we can walk through it together.

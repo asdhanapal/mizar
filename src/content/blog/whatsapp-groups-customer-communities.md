@@ -58,4 +58,11 @@ The difference between these two outcomes was not luck. It was whether the group
 
 The businesses that get real value from WhatsApp groups treat them as a community space with real give and take, not as a cheaper version of a broadcast list. If what you actually want is to push updates to a list of customers without opening a space where they all see each other, a group is the wrong tool, and a broadcast list or the official WhatsApp Business Platform will serve you better.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [How to Measure WhatsApp Marketing ROI Honestly](/blog/measuring-whatsapp-marketing-roi/)
+- [Multi-Agent WhatsApp: How Teams Share One Business Number Properly](/blog/multi-agent-whatsapp-shared-number/)
+- [Salesforce Integration With WhatsApp: What's Actually Possible](/blog/salesforce-whatsapp-integration-whats-possible/)
+
 If you are weighing a WhatsApp community against other ways to reach your customers, [talk to us](/contact/). We help businesses pick the right WhatsApp setup for what they are actually trying to build.

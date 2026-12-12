@@ -67,4 +67,11 @@ A short retirement checklist is enough: confirm all company accounts are signed 
 
 None of this requires a large IT department. A small team with a documented setup process, a clear personal device policy, updates turned on by default, and a plan for lost devices has covered most of what actually matters, without needing specialist staff to maintain it.
 
+## Related reading
+
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [What Happens to Your Business Data When an Employee Leaves](/blog/business-data-when-employee-leaves/)
+- [Data Backup Basics Every Small Business Gets Wrong](/blog/data-backup-basics-small-business-mistakes/)
+- [Network Basics for Non-Technical Business Owners](/blog/network-basics-for-business-owners/)
+
 If you want help putting a device management process in place for your team, [get in touch](/contact/) and we can set up something that fits the size of your business.

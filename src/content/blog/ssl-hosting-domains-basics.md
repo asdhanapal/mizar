@@ -66,4 +66,10 @@ Picture it simply: your domain is your address, hosting is the building at that 
 
 None of this requires deep technical knowledge to check. It requires knowing these three things exist, what each one actually controls, and making sure you, not someone else, hold the keys to all three.
 
+## Related reading
+
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+- [Data Residency Basics for International Clients Hiring Offshore Teams](/blog/data-residency-basics-offshore-teams/)
+- [Web Developer Won't Give You Access? How to Get Control Back](/blog/developer-wont-give-website-access/)
+
 If you are not sure who controls your domain, hosting, or SSL right now, [get in touch](/contact/) and we will help you find out and take it back if needed.

@@ -68,4 +68,11 @@ A brief does not need to specify the technology stack, the database design or th
 
 A brief built this way takes more effort upfront than firing off a quick email, but it pays that effort back immediately. You get quotes you can actually compare, developers who understand what they are pricing, and far fewer expensive surprises once work is underway.
 
+## Related reading
+
+- [Fixed Price vs. Time and Materials: Which Contract Type Fits Your Project](/blog/fixed-price-vs-time-and-materials-contracts/)
+- [How to Structure a Software Contract to Protect Your Business](/blog/how-to-structure-a-software-contract/)
+- [What a Realistic Project Timeline Looks Like vs. a Sales Promise](/blog/realistic-software-project-timeline-vs-sales-promise/)
+- [Red Flags When Hiring a Freelance Developer](/blog/red-flags-hiring-a-freelance-developer/)
+
 If you would like a second set of eyes on a brief before you send it out for quotes, or want help turning a rough idea into one, [get in touch](/contact/).

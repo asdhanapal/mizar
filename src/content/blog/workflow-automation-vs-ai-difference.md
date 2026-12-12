@@ -64,4 +64,11 @@ When a vendor pitches you an "AI-powered" product, ask directly what specificall
 
 "AI-powered" is not automatically better than rule-based automation. For a lot of what actually runs a small business day to day, plain workflow automation is the right tool, and AI should be reserved for the specific parts of a process that genuinely need language understanding.
 
+## Related reading
+
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+- [AI Chatbots vs AI Agents: What's Actually Different](/blog/ai-chatbots-vs-ai-agents-difference/)
+
 If you want help mapping out which parts of your process actually need AI and which are better served by straightforward automation, [talk to us](/contact/).

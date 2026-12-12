@@ -70,4 +70,11 @@ If the answer to the first three is yes, you are probably further along than you
 
 Once real customers are using version one, the next decisions should come from what they actually do and ask for, not from your original feature list. Features that seemed essential at the planning stage are often untouched once customers are live, while small frustrations nobody predicted turn out to matter far more.
 
+## Related reading
+
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [What a SaaS Product Roadmap Should Actually Look Like in Year One](/blog/saas-product-roadmap-for-year-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+
 If you are deciding what belongs in your first version and want a second opinion from people who have scoped MVPs before, [talk to us](/contact/) about your idea.

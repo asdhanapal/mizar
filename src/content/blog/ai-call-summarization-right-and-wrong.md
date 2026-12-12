@@ -63,4 +63,11 @@ Flag calls that involve a complaint, a negotiation, or anything with financial o
 
 AI call summarization saves real time on the writing part of documenting a conversation. It does not remove the need for a person to confirm that what got written down is actually what happened. Treat the output as a draft produced by an assistant who was not in the room and does not know your customer, not as a finished, trustworthy record.
 
+## Related reading
+
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Chatbots vs AI Agents: What's Actually Different](/blog/ai-chatbots-vs-ai-agents-difference/)
+- [AI in Customer Support: What to Automate and What to Keep Human](/blog/ai-customer-support-what-to-automate/)
+
 If you are looking at adding this to your sales or support workflow and want a realistic view of what it will and will not do for your team, [talk to us](/contact/).

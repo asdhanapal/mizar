@@ -87,4 +87,11 @@ For coaching businesses expanding beyond a single centre, a few additional needs
 
 If enquiry follow-up and fee reminders are currently manual and inconsistent, start there. These two areas tend to have the most direct, measurable impact on revenue for an education or coaching business, and they are also the easiest to improve with simple automation before considering anything more elaborate.
 
+## Related reading
+
+- [Software for Real Estate Agencies: What Actually Needs Custom Building](/blog/software-for-real-estate-agencies-what-needs-custom-building/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+
 If you want help setting up a CRM and WhatsApp-based system around enquiries, attendance and fees for your coaching business, [talk to us](/contact/).

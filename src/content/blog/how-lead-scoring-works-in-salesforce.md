@@ -62,4 +62,11 @@ If your business sits in the middle, not obviously too small for scoring but als
 
 However good the scoring logic, it will not help if your team ignores it or distrusts it. Involve experienced reps in reviewing the initial factors, since they often have real intuition about what actually signals a good lead that is worth incorporating. And be clear that scoring is meant to assist judgment, not replace it, since a rigid "always call the highest score first" rule ignores context a human would naturally pick up on.
 
+## Related reading
+
+- [Migrating From Spreadsheets to Salesforce Without Losing Your Sales Team](/blog/migrating-spreadsheets-to-salesforce-without-losing-sales-team/)
+- [Salesforce Flow vs Apex: When You Actually Need Custom Code](/blog/salesforce-flow-vs-apex/)
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+
 If you are considering lead scoring and want help figuring out whether your data and process are ready for it, [talk to us](/contact/).

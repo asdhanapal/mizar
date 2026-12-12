@@ -62,4 +62,11 @@ You do not need to evaluate code to make good decisions about technical debt. Yo
 
 Technical debt cannot be driven to zero, and trying to would be its own kind of mistake, since it would mean moving far too slowly on everything to avoid ever taking a reasonable shortcut. The realistic goal is keeping debt at a level your team can manage, making it a visible, deliberate choice rather than something that accumulates by accident, and paying enough of it down on an ongoing basis that it never grows large enough to seriously threaten the business's ability to keep moving.
 
+## Related reading
+
+- [Fixed Price vs. Time and Materials: Which Contract Type Fits Your Project](/blog/fixed-price-vs-time-and-materials-contracts/)
+- [How to Hand Over a Software Project to a New Developer Without Starting Over](/blog/how-to-hand-over-a-software-project-to-a-new-developer/)
+- [How to Structure a Software Contract to Protect Your Business](/blog/how-to-structure-a-software-contract/)
+- [What a Realistic Project Timeline Looks Like vs. a Sales Promise](/blog/realistic-software-project-timeline-vs-sales-promise/)
+
 If you want an honest, specific assessment of the technical debt in an existing system, or want to talk through how to manage it going forward, [get in touch](/contact/).

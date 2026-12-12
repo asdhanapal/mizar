@@ -55,4 +55,11 @@ Most of the friction described above comes from drift, not from picking the wron
 
 A short, simple set of rules works better than an elaborate policy nobody reads: use chat for quick questions, move decisions into the tracker or a document once they are made, save calls for genuine discussion, and keep documentation for anything the team will need to remember next month. Consistently followed, that alone resolves most of the communication friction distributed teams blame on "not having the right tools."
 
+## Related reading
+
+- [How to Manage a Remote Development Team Without Micromanaging](/blog/how-to-manage-a-remote-development-team/)
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+- [A Founder's Guide to Working With a Remote Engineering Team Across Time Zones](/blog/founders-guide-remote-engineering-team-time-zones/)
+- [Time Zone Management Tools and Habits for International Remote Teams](/blog/time-zone-management-tools-remote-teams/)
+
 If you are setting up communication practices for a distributed team and want an outside perspective on what has worked for teams like yours, [get in touch](/contact/).

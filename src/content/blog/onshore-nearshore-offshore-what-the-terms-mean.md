@@ -80,4 +80,11 @@ Rather than starting from which label sounds safest, start from three questions 
 
 Few growing businesses pick one model exclusively. A frequent, sensible pattern is a small onshore or nearshore lead, someone close to the business who owns priorities and context, paired with an offshore team handling the bulk of the build. This captures continuity where it matters most while still getting the cost and talent-pool benefits offshore offers for the heavier lifting.
 
+## Related reading
+
+- [How to Vet an Offshore Software Development Team Before You Sign Anything](/blog/how-to-vet-an-offshore-software-development-team/)
+- [New Zealand SMEs and Offshore Software Development: A Practical Guide](/blog/new-zealand-smes-offshore-software-development-guide/)
+- [Offshore, Outsourced or In-House: What the Terms Actually Mean](/blog/offshore-vs-outsourced-vs-in-house-development/)
+- [US Startups and Offshore Development: What Actually Works](/blog/us-startups-offshore-development-what-works/)
+
 If you are weighing these options for a real project and want a straight read on what time zone overlap and working rhythm you would actually get with a Chennai-based offshore team, [talk to us](/contact/).

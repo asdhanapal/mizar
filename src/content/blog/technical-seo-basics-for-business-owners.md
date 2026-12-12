@@ -62,4 +62,11 @@ The same content reachable through more than one URL, which happens more often t
 
 Most businesses do not need to master every detail here. A reasonable order of priority is to make sure the site can be crawled and indexed at all, fix anything clearly broken on mobile or clearly slow, then tidy up structure and duplicate content issues as time allows. None of this replaces writing genuinely useful pages, but it clears the path so that work actually gets seen by the people searching for it.
 
+## Related reading
+
+- [How to Audit Your Own Website's SEO Without Paying Anyone](/blog/how-to-audit-your-own-website-seo/)
+- [Common Mistakes Businesses Make When Hiring an SEO or Marketing Agency](/blog/mistakes-hiring-digital-marketing-seo-agency/)
+- [Why Page Speed Affects SEO More Than Most Businesses Realize](/blog/page-speed-and-seo/)
+- [Website Speed: What Actually Slows Sites Down (and What Doesn't)](/blog/website-speed-what-actually-matters/)
+
 If you want a plain-language look at where your own site stands on any of this, [talk to us](/contact/).

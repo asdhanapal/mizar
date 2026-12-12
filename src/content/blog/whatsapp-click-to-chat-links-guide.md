@@ -68,4 +68,11 @@ A click-to-chat link only does its job if what happens after someone taps it fee
 
 Click-to-chat links will not replace a proper WhatsApp Business Platform setup for handling volume, but they solve a specific, common problem well: getting a first message from someone who would otherwise never have bothered. Combined with a catalog or a quick-reply setup on the receiving end, this small piece of friction removal can noticeably increase how many website visitors actually reach out.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [How to Measure WhatsApp Marketing ROI Honestly](/blog/measuring-whatsapp-marketing-roi/)
+- [Multi-Agent WhatsApp: How Teams Share One Business Number Properly](/blog/multi-agent-whatsapp-shared-number/)
+- [Salesforce Integration With WhatsApp: What's Actually Possible](/blog/salesforce-whatsapp-integration-whats-possible/)
+
 If you want click-to-chat links placed and tracked properly across your site and listings, [talk to us](/contact/). We set up WhatsApp entry points as part of a broader digital marketing setup, not as an afterthought.

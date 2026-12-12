@@ -55,4 +55,11 @@ Some benefits, like customers getting answers faster or a team feeling less over
 
 Measuring whether automation paid off is not complicated, but it does require deciding what to track before you start, and being honest about the full cost, including review and correction time, not just the speed of the automated step itself. Skipping this measurement is how businesses end up either overinvesting in automation that is not actually working or underestimating the value of a project that genuinely is.
 
+## Related reading
+
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [Building vs Buying AI Automation for Your Business](/blog/building-vs-buying-ai-automation/)
+- [How to Pick the Right First Automation Project for Your Business](/blog/picking-first-automation-project/)
+- [Where AI Automation Actually Saves Time in a Small Business](/blog/where-ai-automation-saves-time-small-business/)
+
 If you want help setting up a clear way to measure an automation project you are considering or already running, [talk to us](/contact/).

@@ -54,4 +54,11 @@ It does not need to be elaborate, and it does not need a full-time person. It ne
 
 The specific routine matters less than the fact that one person is clearly accountable for it. That can be you, a staff member with a recurring calendar reminder, or an outside developer on a light ongoing arrangement. What causes real damage is not any single missed update. It is nobody being responsible at all, so small issues accumulate quietly until something, usually the contact form or a security problem, forces attention at a worse moment than if it had been caught early.
 
+## Related reading
+
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [Web Developer Won't Give You Access? How to Get Control Back](/blog/developer-wont-give-website-access/)
+- [How to Tell If Your Website Developer Did a Good Job](/blog/did-your-website-developer-do-a-good-job/)
+- [E-commerce Website Basics: What a Small Online Store Actually Needs](/blog/ecommerce-website-basics-small-store/)
+
 If your site has been running untouched for a while and you want an honest check on what state it is actually in, [get in touch](/contact/) and we will tell you plainly what needs attention.

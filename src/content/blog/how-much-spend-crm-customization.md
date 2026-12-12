@@ -73,4 +73,11 @@ A customization that clearly pays for its one-time cost within a few months, thr
 
 There is no fixed percentage of revenue or flat number that makes sense across businesses, since the right amount depends entirely on how much genuine mismatch exists between your process and the CRM's defaults. The discipline of asking "does this save real time or solve a real problem" before funding any request matters more than any specific budget figure.
 
+## Related reading
+
+- [WhatsApp Business API vs the WhatsApp Business App: What's Actually Different](/blog/whatsapp-business-api-vs-app/)
+- [Why 'We'll Just Use a Spreadsheet' Stops Working Past a Certain Team Size](/blog/why-spreadsheet-stops-working-crm/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Tools for Small Business Owners Who Have Never Used Any](/blog/ai-tools-for-small-business-beginners/)
+
 If you are trying to figure out what is genuinely worth building versus what is just preference, [talk to us](/contact/) for an honest read on your specific list, or see our [CRM integration service](/services/crm-integration-development/) for the kind of work we typically scope.

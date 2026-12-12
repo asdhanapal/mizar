@@ -70,4 +70,11 @@ Standard Salesforce reports and dashboards cover most of what a trading or distr
 
 Start with account structure and order tracking, since that is usually the most immediate daily pain point. Add pricing complexity once the basic structure is solid. Bring in accounting and other integrations once the core setup is stable and your team is comfortable with it, rather than trying to build everything simultaneously.
 
+## Related reading
+
+- [Digital Tools for Trading and Distribution Companies](/blog/digital-tools-for-trading-and-distribution-companies/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How Lead Scoring Works in Salesforce and When It's Worth Setting Up](/blog/how-lead-scoring-works-in-salesforce/)
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+
 If you run a trading or distribution business and want help setting up Salesforce around your actual order and dealer process, [talk to us](/contact/).

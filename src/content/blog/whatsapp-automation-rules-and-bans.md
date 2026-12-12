@@ -61,4 +61,11 @@ Most bans are not caused by one dramatic mistake. They build up from a pattern: 
 
 Automating WhatsApp is not a risky idea by itself. It is a normal part of running the channel for a business, and Meta's own platform is built to support it, from catalog messages to order bots to reminder flows. The risk sits underneath: whether the automation runs on the approved platform, and whether the people receiving messages actually asked to hear from you. Get those two things right first, and most of the rest takes care of itself.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [WhatsApp Message Templates: What Gets Approved and What Gets Rejected](/blog/whatsapp-message-template-approval/)
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+
 If you want WhatsApp automation that stays inside the rules, [talk to us](/contact/). We build it on the official WhatsApp Business Platform, connected to your order system or CRM, with templates and opt-in handling set up properly from the start.

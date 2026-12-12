@@ -66,4 +66,11 @@ Ask your vendor directly which payment method they prefer and why, and compare t
 
 This article covers common, general patterns in cross-border invoicing for offshore software work. It is not accounting or tax advice, and the right answer for your specific business depends on your jurisdiction, your accounting setup, and the specific terms you negotiate. Talk to your accountant before finalising payment terms with any offshore vendor.
 
+## Related reading
+
+- [Data Residency Basics for International Clients Hiring Offshore Teams](/blog/data-residency-basics-offshore-teams/)
+- [A Founder's Guide to Working With a Remote Engineering Team Across Time Zones](/blog/founders-guide-remote-engineering-team-time-zones/)
+- [How SaaS Billing and Subscription Systems Actually Work](/blog/how-saas-billing-and-subscriptions-work/)
+- [How to Vet an Offshore Software Development Team Before You Sign Anything](/blog/how-to-vet-an-offshore-software-development-team/)
+
 If you want to see how we structure invoicing and payment terms for international clients in practice, [talk to us](/contact/) and we will walk you through it plainly.

@@ -72,4 +72,11 @@ Admin work is usually priced either as a salary for a full-time or part-time emp
 
 Regardless of which role you hire, ask for specific examples of problems they solved previously, not just certifications or years of experience. Ask how they document their work, since Salesforce orgs built without documentation become hard for the next person to maintain. And ask how they would approach your actual current pain point, not a generic Salesforce question, to see whether their thinking matches your situation.
 
+## Related reading
+
+- [Writing Salesforce Validation Rules Without Breaking Data Entry](/blog/salesforce-validation-rules-without-breaking-data-entry/)
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+
 If you are not sure what your business actually needs, [talk to us](/contact/) and we can help you figure out the right scope before you hire anyone.

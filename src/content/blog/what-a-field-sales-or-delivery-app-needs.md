@@ -62,4 +62,11 @@ Even a genuinely well-built field app can fail in practice if the rollout to rea
 
 A useful field app is rarely the one with the longest feature list. It is the one that respects how the job is actually done: fast where speed matters, offline where connectivity genuinely fails, and honest with the user about whether their work was saved. Everything else is worth adding only once that foundation is solid.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you are building a field sales or delivery app and want it designed around how your team actually works, [tell us about the job](/contact/) and we will scope it from there.

@@ -49,4 +49,11 @@ A mobile app is installed on a phone from an app store. It can use phone feature
 
 Write down what you want a visitor to do: call you, book, buy, sign in. The answer usually points to the right choice.
 
+## Related reading
+
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [Web Developer Won't Give You Access? How to Get Control Back](/blog/developer-wont-give-website-access/)
+- [How to Tell If Your Website Developer Did a Good Job](/blog/did-your-website-developer-do-a-good-job/)
+- [E-commerce Website Basics: What a Small Online Store Actually Needs](/blog/ecommerce-website-basics-small-store/)
+
 If you are unsure, [tell us what you want to achieve](/contact/). We will suggest the simplest option that does the job.

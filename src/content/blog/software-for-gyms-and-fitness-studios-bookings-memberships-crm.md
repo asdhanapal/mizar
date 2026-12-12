@@ -88,4 +88,11 @@ Most gyms and studios grow significantly through word of mouth, and a few simple
 
 If membership renewals or class no-shows are currently a manual, reactive process, that is usually the highest-value place to start. Automated billing, renewal alerts and class reminders are comparatively simple to set up and tend to have a direct, visible effect on both revenue and member experience.
 
+## Related reading
+
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+
 If you want help setting up a booking, membership and CRM system that fits how your gym or studio actually runs, [talk to us](/contact/).

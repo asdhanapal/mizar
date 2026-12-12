@@ -60,4 +60,11 @@ Some of the strongest setups do not pick one channel at all, they sequence them.
 
 Think about where your customers already expect to hear from you, how fast each message needs to land, and how much content the message actually has to carry. A single order confirmation might reasonably go out on WhatsApp with a PDF invoice attached, covering the speed of WhatsApp and the formality of email in the same interaction.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [Email Marketing Basics for Businesses That Have Never Done It](/blog/email-marketing-basics/)
+- [How to Measure WhatsApp Marketing ROI Honestly](/blog/measuring-whatsapp-marketing-roi/)
+- [Multi-Agent WhatsApp: How Teams Share One Business Number Properly](/blog/multi-agent-whatsapp-shared-number/)
+
 If you want help deciding which channels to use and setting them up so they do not compete with each other, [talk to us](/contact/). We help businesses build a messaging mix across WhatsApp, SMS, and email that matches what each message actually needs.

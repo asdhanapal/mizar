@@ -66,4 +66,11 @@ If none of that is true after a genuine effort to find it, that is not a reason 
 
 Validation reduces risk. It does not remove it. Some things only become clear once real customers are using a real product, and no amount of pre-launch conversation substitutes for that. The goal of this stage is to make sure you are not building in a direction nobody wants, not to guarantee success.
 
+## Related reading
+
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+- [Headless CMS vs Traditional CMS: Does Your Business Need Either?](/blog/headless-cms-vs-traditional-cms/)
+
 If you have validated a problem and are ready to turn it into a working first version, [talk to us](/contact/) about what a realistic first build would involve.

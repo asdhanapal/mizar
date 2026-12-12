@@ -60,4 +60,11 @@ Standard Salesforce reporting covers most of what a sales manager needs, but it 
 
 Start by mapping your actual sales process end to end: how a lead becomes a site visit, becomes a booking, becomes a sale, and what information matters at each stage. Only then decide which parts need a custom object versus which fit inside standard Salesforce features. Real estate businesses that skip this mapping step often end up over-building, adding custom objects and fields for things standard Salesforce already handles well, which adds unnecessary complexity to maintain later.
 
+## Related reading
+
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+- [Salesforce Service Cloud vs Sales Cloud: Which to Set Up First](/blog/salesforce-service-cloud-vs-sales-cloud/)
+- [Salesforce vs HubSpot vs Zoho: How to Actually Choose](/blog/salesforce-vs-hubspot-vs-zoho-how-to-choose/)
+
 If you are setting up or rebuilding Salesforce for a real estate business and want help figuring out what actually needs custom work, [talk to us](/contact/).

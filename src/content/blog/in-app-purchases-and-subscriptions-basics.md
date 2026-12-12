@@ -63,4 +63,11 @@ Selling digital goods or subscriptions through an app can carry its own tax and 
 
 Billing logic is one of the areas where getting it wrong is expensive to fix after real customers are already depending on it. Scope the purchase and subscription logic properly before building, test it thoroughly on Google's test tracks, and be deliberate about how pricing matches the way your app actually delivers value.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you are planning in-app purchases or subscriptions for an Android app, [talk to us](/contact/) about getting the billing logic right from the start.

@@ -57,4 +57,11 @@ In-house tends to make the most sense for an ongoing, core capability the busine
 
 The honest conclusion is that each option fits a different shape of problem, and plenty of businesses use all three at different points as their needs change: a freelancer to validate something quickly, an agency to build it out properly, and eventually in-house staff once a capability becomes permanent and central enough to justify the commitment. The mistake is defaulting to whichever option is most familiar or most convenient right now, rather than matching the choice to what the actual work in front of you needs.
 
+## Related reading
+
+- [How to Evaluate a Developer's Portfolio Before Hiring Them](/blog/how-to-evaluate-a-developers-portfolio/)
+- [How to Manage a Remote Development Team Without Micromanaging](/blog/how-to-manage-a-remote-development-team/)
+- [Communication Tools That Actually Work for Distributed Teams](/blog/communication-tools-for-distributed-teams/)
+- [Fixed Price vs. Time and Materials: Which Contract Type Fits Your Project](/blog/fixed-price-vs-time-and-materials-contracts/)
+
 If you want an honest conversation about which structure fits what you are trying to build, including whether an agency relationship like ours is actually the right fit, [get in touch](/contact/).

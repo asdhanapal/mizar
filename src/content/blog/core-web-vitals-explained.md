@@ -78,4 +78,11 @@ It also explains why a brand-new page sometimes shows no Core Web Vitals data at
 
 Start with whichever metric is failing for the most pages at once, since a shared template issue affecting many pages is worth more to fix than a single unusual page. Image optimisation and reducing unnecessary third-party scripts tend to improve both LCP and INP simultaneously, which makes them a reasonable starting point for most sites with multiple Core Web Vitals issues at once.
 
+## Related reading
+
+- [Why Page Speed Affects SEO More Than Most Businesses Realize](/blog/page-speed-and-seo/)
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Google Business Profile: The Most Underused Free SEO Tool](/blog/google-business-profile-seo/)
+
 If you want your site's actual Core Web Vitals measured and explained in plain terms, [talk to us](/contact/).

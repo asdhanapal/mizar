@@ -62,4 +62,11 @@ A fair amount of the push toward headless in recent years has come from the tech
 
 Ask yourself one direct question: will this content genuinely need to appear in more than one kind of place, such as a website and a separate app, within a timeframe that matters to your planning? If yes, headless deserves serious consideration. If no, a traditional CMS or a simpler static approach will almost always serve you better, for less money and less ongoing complexity.
 
+## Related reading
+
+- [Static Site vs CMS: Which Is Right for a Small Business?](/blog/static-site-vs-cms-small-business/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+
 If you are weighing this decision for your own business and want an honest recommendation based on what you actually need, [get in touch](/contact/) and we will talk through it plainly.

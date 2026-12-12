@@ -57,4 +57,11 @@ This same pattern holds across industries. A retail bot can confidently handle "
 
 A chatbot that is honest about its limits earns trust. One that pretends to be a person, or that traps customers in a menu loop when they need help, loses it fast, and that loss shows up in how people rate your number and talk about your business. The right question is not "can we automate support," but "which parts of support are repetitive enough to automate well," and building from there.
 
+## Related reading
+
+- [Multi-Agent WhatsApp: How Teams Share One Business Number Properly](/blog/multi-agent-whatsapp-shared-number/)
+- [AI Chatbots vs AI Agents: What's Actually Different](/blog/ai-chatbots-vs-ai-agents-difference/)
+- [AI in Customer Support: What to Automate and What to Keep Human](/blog/ai-customer-support-what-to-automate/)
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+
 If you want a WhatsApp chatbot that is actually connected to your order or customer data, instead of guessing at answers, [talk to us](/contact/). We build chatbot flows tied into real systems, with a clean handoff to your team for everything else.

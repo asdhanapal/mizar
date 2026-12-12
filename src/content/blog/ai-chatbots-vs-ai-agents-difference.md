@@ -64,4 +64,11 @@ If the answers are no, no, and unclear, you are likely looking at a chatbot with
 
 The label matters less than the actual capability. Decide what your use case genuinely requires, in terms of live data access, multi-step actions, and handoff quality, and judge any tool, whatever it is called, against that. A simple chatbot that fits your need well beats an expensive agent that does not, and the reverse is just as true.
 
+## Related reading
+
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+- [AI in Customer Support: What to Automate and What to Keep Human](/blog/ai-customer-support-what-to-automate/)
+
 If you are not sure which one your situation calls for, [talk to us](/contact/) and we will give you a straight answer, including if the honest answer is that you do not need either yet.

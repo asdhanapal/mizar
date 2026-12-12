@@ -56,4 +56,11 @@ Small businesses often skip sandbox testing for AppExchange apps because setting
 
 Resist installing an app speculatively because it looks interesting. Identify a specific, real problem first, search AppExchange for apps addressing that exact problem, evaluate two or three candidates against your actual needs, and test before fully committing. This keeps your org lean and avoids the common outcome of a dozen half-configured apps nobody quite remembers installing or why.
 
+## Related reading
+
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Tools for Small Business Owners Who Have Never Used Any](/blog/ai-tools-for-small-business-beginners/)
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+
 If you are not sure whether an AppExchange app fits your situation or whether a custom solution would serve you better, [talk to us](/contact/).

@@ -59,4 +59,11 @@ A new developer has a natural, understandable bias toward preferring to build so
 
 Done properly, a handover means the money and time already spent on the existing system keep paying off instead of being effectively discarded. It takes real, deliberate effort, more than most people expect going in, but it is almost always cheaper than the alternative: a new developer quietly rebuilding from scratch because nobody gave them what they needed to do anything else.
 
+## Related reading
+
+- [How to Structure a Software Contract to Protect Your Business](/blog/how-to-structure-a-software-contract/)
+- [Fixed Price vs. Time and Materials: Which Contract Type Fits Your Project](/blog/fixed-price-vs-time-and-materials-contracts/)
+- [What to Ask a Vendor Before Signing an Annual Software Contract](/blog/questions-before-signing-an-annual-software-contract/)
+- [What a Realistic Project Timeline Looks Like vs. a Sales Promise](/blog/realistic-software-project-timeline-vs-sales-promise/)
+
 If you are planning a handover to a new developer, or inheriting a project and need an honest first assessment of what you are working with, [get in touch](/contact/).

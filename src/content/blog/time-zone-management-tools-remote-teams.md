@@ -61,4 +61,11 @@ A recurring mistake with distributed teams is setting up a meeting time that wor
 
 The honest summary is that almost every genuinely useful "time zone management tool" is either already built into standard calendar and messaging software, or is a habit rather than a product at all. Teams that struggle across time zones are rarely missing a tool. They are usually missing a clear brief, a protected overlap window used for the right things, and a predictable rhythm of written updates that does not depend on someone being awake to answer a question.
 
+## Related reading
+
+- [Communication Tools That Actually Work for Distributed Teams](/blog/communication-tools-for-distributed-teams/)
+- [A Founder's Guide to Working With a Remote Engineering Team Across Time Zones](/blog/founders-guide-remote-engineering-team-time-zones/)
+- [How to Manage a Remote Development Team Without Micromanaging](/blog/how-to-manage-a-remote-development-team/)
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+
 If you are setting up or troubleshooting a working rhythm with a remote or offshore team and want a straight read on what would actually help your specific situation, [talk to us](/contact/).

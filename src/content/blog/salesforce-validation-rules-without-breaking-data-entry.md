@@ -69,4 +69,11 @@ Consider a rule requiring a close date whenever an opportunity moves to "Negotia
 
 The goal is not zero bad data, which is unrealistic, and it is not zero friction, which would mean no rules at all. The goal is catching the data problems that genuinely matter to your business, with clear enough messaging that people understand why a save was blocked and what to do next, while leaving normal, legitimate work unobstructed.
 
+## Related reading
+
+- [Salesforce Admin vs Salesforce Developer: Which to Hire](/blog/salesforce-admin-vs-developer-which-to-hire/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How Lead Scoring Works in Salesforce and When It's Worth Setting Up](/blog/how-lead-scoring-works-in-salesforce/)
+
 If your Salesforce validation rules are causing more frustration than they are solving, or you are setting up data quality controls for the first time, [talk to us](/contact/).

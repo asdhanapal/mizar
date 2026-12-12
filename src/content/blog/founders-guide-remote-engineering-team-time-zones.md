@@ -78,4 +78,11 @@ Once the basics above are in place, the time difference stops being purely a pro
 
 Do not judge the relationship by how many hours overlap or how quickly messages get answered. Judge it by whether decisions get stuck waiting on you for days, whether problems are raised early while there is still time to fix them cheaply, and whether you could describe, without checking in specially, roughly what got delivered this week. Those three things tell you far more about whether the arrangement is working than any measure of responsiveness ever will.
 
+## Related reading
+
+- [Communication Tools That Actually Work for Distributed Teams](/blog/communication-tools-for-distributed-teams/)
+- [How to Manage a Remote Development Team Without Micromanaging](/blog/how-to-manage-a-remote-development-team/)
+- [Time Zone Management Tools and Habits for International Remote Teams](/blog/time-zone-management-tools-remote-teams/)
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+
 If you are setting up or struggling with a remote engineering relationship and want an honest conversation about what a workable rhythm would look like for your specific situation, [talk to us](/contact/).

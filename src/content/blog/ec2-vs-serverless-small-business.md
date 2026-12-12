@@ -66,4 +66,11 @@ Rather than treating this as an all-or-nothing choice, look at your actual workl
 
 The decision is rarely permanent. Businesses regularly start with one approach and move specific pieces to the other as their needs become clearer. What matters most early on is not getting the theoretically perfect architecture, but choosing something your team can run and understand.
 
+## Related reading
+
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+- [AWS vs Google Cloud vs Azure: Does It Matter for a Small Business](/blog/aws-vs-google-cloud-vs-azure-small-business/)
+
 If you want help working out which approach fits your actual workload, [talk to our cloud team](/services/cloud-aws/) and we will walk through it with you honestly.

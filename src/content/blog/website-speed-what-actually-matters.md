@@ -72,4 +72,11 @@ Chasing a perfect speed score for its own sake is not a good use of time. Fixing
 
 If a speed audit hands you a long list of issues, you do not need to fix all of them at once, and some are not worth fixing at all for the benefit they offer. A reasonable order is to start with image compression, since it is usually the fastest fix with the biggest visible improvement, then look at hosting if the whole site feels sluggish rather than just one heavy page, then review third-party scripts for anything you can remove outright. Leave smaller, more technical optimisations, the kind that shave fractions of a second, for later, once the bigger, more obvious problems are actually dealt with. Diminishing returns set in quickly past a certain point, and chasing them can cost more developer time than the improvement is worth to an ordinary visitor.
 
+## Related reading
+
+- [How to Audit Your Own Website's SEO Without Paying Anyone](/blog/how-to-audit-your-own-website-seo/)
+- [Common Mistakes Businesses Make When Hiring an SEO or Marketing Agency](/blog/mistakes-hiring-digital-marketing-seo-agency/)
+- [Why Page Speed Affects SEO More Than Most Businesses Realize](/blog/page-speed-and-seo/)
+- [Technical SEO Basics Every Business Owner Should Actually Understand](/blog/technical-seo-basics-for-business-owners/)
+
 If your site feels slow and you are not sure why, [get in touch](/contact/) and we will look at what is actually causing it rather than guessing from a generic checklist.

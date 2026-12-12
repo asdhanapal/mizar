@@ -64,4 +64,11 @@ Before putting any AI support setup in front of real customers, have someone on 
 
 AI can take real volume off a support team by handling routine, factual, low-stakes questions well, and by drafting responses for a person to finish on less routine ones. It should not be handling complaints, exceptions, high-stakes decisions, or anything during a major issue, and it should always have a clear, fast path to a person for anything outside its scope. Used this way, it is a genuine time saver. Used as a wholesale replacement for support staff, it tends to cost a business more in customer frustration than it saves in salary.
 
+## Related reading
+
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+- [AI Chatbots vs AI Agents: What's Actually Different](/blog/ai-chatbots-vs-ai-agents-difference/)
+
 If you want help figuring out where that line should sit for your specific support operation, [talk to us](/contact/).

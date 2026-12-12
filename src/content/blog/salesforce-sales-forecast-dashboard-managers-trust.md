@@ -72,4 +72,11 @@ If your business sells more than one product line, or has multiple sales teams w
 
 A trustworthy forecast dashboard is mostly a data discipline project wearing a reporting project's clothing. The visual layer matters, but it cannot fix pipeline data that nobody keeps current. Get the underlying habits right first, and a fairly simple dashboard will already feel more trustworthy than an elaborate one sitting on messy data.
 
+## Related reading
+
+- [Salesforce Reports vs Dashboards: The Actual Difference](/blog/salesforce-reports-vs-dashboards/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How Lead Scoring Works in Salesforce and When It's Worth Setting Up](/blog/how-lead-scoring-works-in-salesforce/)
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+
 If your Salesforce forecasts are not matching reality and you want help fixing both the data and the dashboard, [talk to us](/contact/).

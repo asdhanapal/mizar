@@ -62,4 +62,11 @@ Hiring a software company is one of the biggest decisions a growing business mak
 
 You do not need every answer to be perfect. You are looking for a company that answers plainly, puts things in writing and is comfortable being asked. Pay attention to how the questions land. A team that welcomes them is usually a team that is easy to work with later.
 
+## Related reading
+
+- [What Is SaaS? A Plain-English Guide for Owners](/blog/what-is-saas-plain-english-guide/)
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+
 Ask the same questions of every company you talk to and write the answers side by side. The differences are usually obvious within an hour.

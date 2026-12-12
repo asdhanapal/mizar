@@ -69,4 +69,11 @@ A disavow tool exists for the rare case where a site has been targeted by an act
 
 Earning genuine backlinks takes time, and there is no way around that honestly. A new site with no reputation will not attract links overnight, no matter how good the content is, simply because nobody knows it exists yet. Patience, combined with genuinely useful content and a bit of outreach, beats any shortcut that promises faster results, because the shortcuts that actually move fast are usually the ones that risk a penalty.
 
+## Related reading
+
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+- [Google Business Profile: The Most Underused Free SEO Tool](/blog/google-business-profile-seo/)
+- [How Long SEO Actually Takes to Show Results](/blog/how-long-seo-takes/)
+
 If you want an honest look at your current backlink profile, or help building a realistic link-earning plan, [talk to us](/contact/).

@@ -70,4 +70,11 @@ Run the first project for a few weeks with regular checking, not a quick glance 
 
 The best first automation project is not the most impressive one. It is the one that is frequent enough to learn from, stable enough to stay accurate, low-stakes enough to fail safely, and clear enough to judge honestly. Get this right once, and expanding from there gets a lot easier.
 
+## Related reading
+
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [Building vs Buying AI Automation for Your Business](/blog/building-vs-buying-ai-automation/)
+- [How to Measure Whether an Automation Project Actually Paid Off](/blog/measuring-automation-project-roi/)
+- [Where AI Automation Actually Saves Time in a Small Business](/blog/where-ai-automation-saves-time-small-business/)
+
 If you want help identifying which task in your business actually fits that profile, [talk to us](/contact/).

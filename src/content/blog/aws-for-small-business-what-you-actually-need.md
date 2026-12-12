@@ -77,4 +77,11 @@ You do not need to understand every AWS service to evaluate a proposal sensibly.
 
 It also helps to ask how the proposal would change if your traffic were a tenth of what is being planned for, and how it would change if it were ten times larger. A setup that barely changes shape across that range is probably reasonably sized. A setup that was clearly built around the larger number, with no smaller starting option offered, is worth questioning directly.
 
+## Related reading
+
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS vs Google Cloud vs Azure: Does It Matter for a Small Business](/blog/aws-vs-google-cloud-vs-azure-small-business/)
+- [Monitoring and Alerts: What a Small Business Actually Needs to Watch](/blog/cloud-monitoring-alerts-small-business/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+
 AWS is a genuinely useful platform for a small business, but only when the setup matches the business, not the other way around. If you want a second opinion on a quote you have received, or a plain assessment of what your business actually needs on AWS, [talk to our cloud team](/services/cloud-aws/).

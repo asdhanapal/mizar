@@ -63,4 +63,11 @@ Even a genuinely useful notification can backfire if it arrives at the wrong mom
 
 Start with the smallest set of transactional notifications, the ones tied to something the user is actually waiting for, and nothing else. Add anything closer to marketing only after you have real usage data and a clear reason, since it is far easier to add more notifications later than to win back users who muted or uninstalled over notifications that felt like noise from day one.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you are building notifications into an Android app and want to get the permission flow and the channel setup right from the start, [talk to us](/contact/) about the build.

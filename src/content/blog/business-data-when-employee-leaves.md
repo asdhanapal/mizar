@@ -70,4 +70,11 @@ A short, written offboarding checklist, used every time regardless of how the de
 
 Offboarding well is not about distrust of departing employees. Most departures are perfectly ordinary, and most people leaving a business have no intention of causing harm. The checklist exists for the cases that are not ordinary, and for the simple fact that forgotten access, left active for no reason, is a risk with no upside at all.
 
+## Related reading
+
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [Data Backup Basics Every Small Business Gets Wrong](/blog/data-backup-basics-small-business-mistakes/)
+- [Device Management for Small Teams: What Actually Matters](/blog/device-management-for-small-teams/)
+- [Network Basics for Non-Technical Business Owners](/blog/network-basics-for-business-owners/)
+
 If you want help building a proper offboarding process for your team, [get in touch](/contact/) and we can help you put one together that actually gets followed.

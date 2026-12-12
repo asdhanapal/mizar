@@ -47,4 +47,10 @@ Every engagement gets a weekly or twice-weekly call scheduled inside the overlap
 
 If you are evaluating a few teams for a Middle East engagement, ask each of them: where exactly is your team based, what hours will they actually be online, who owns the code and the data once the project ends, and can they name a specific person who will still be reachable six months after launch. If an agency cannot answer all four plainly, that is worth knowing before you sign anything.
 
+## Related reading
+
+- [A Buyer's Guide to Software Vendor Shopping for UAE and Gulf Companies](/blog/uae-gulf-software-vendor-shopping-guide/)
+- [A Founder's Guide to Working With a Remote Engineering Team Across Time Zones](/blog/founders-guide-remote-engineering-team-time-zones/)
+- [Data Residency Basics for International Clients Hiring Offshore Teams](/blog/data-residency-basics-offshore-teams/)
+
 If you want an honest view on what a CRM, Salesforce rollout or custom platform would take for your business in the Gulf, [talk to us](/contact/) and we will reply with real numbers, not a sales script.

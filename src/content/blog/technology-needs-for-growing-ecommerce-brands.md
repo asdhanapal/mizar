@@ -89,4 +89,11 @@ Off-the-shelf storefront platforms and plugins cover most needs well into meanin
 
 Below that point, it is almost always cheaper and faster to configure existing tools well rather than build custom.
 
+## Related reading
+
+- [Technology Checklist for Opening a New Retail Location](/blog/technology-checklist-for-opening-a-new-retail-location/)
+- [Technology Stack for a Multi-Branch Retail Chain](/blog/technology-stack-for-a-multi-branch-retail-chain/)
+- [Digital Tools for Construction and Contracting Businesses](/blog/digital-tools-for-construction-and-contracting-businesses/)
+- [Digital Transformation for Family Businesses Making the Jump From Paper and Spreadsheets](/blog/digital-transformation-for-family-businesses-leaving-spreadsheets/)
+
 If you want an honest read on whether your current e-commerce setup needs custom work or just better configuration, [talk to us](/contact/).

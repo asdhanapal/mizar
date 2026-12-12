@@ -75,4 +75,11 @@ Call recording law is not uniform. Consent requirements differ by country, and w
 
 ## Getting the full picture back
 
+## Related reading
+
+- [Why your agents' offline calls are invisible to your CRM](/blog/why-offline-calls-are-invisible-to-your-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+
 A CRM that only sees half your calls gives a false sense of visibility, which is arguably worse than knowing you have no visibility at all. If your team's calls are disappearing between the phone and the CRM, it is worth fixing the capture point rather than asking reps to try harder at manual logging. [Talk to us](/contact/) about your specific call setup, or see how [CORE](/core/) handles this for teams making calls from mobile phones.

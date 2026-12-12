@@ -73,4 +73,11 @@ For a cross-border contract, it is worth knowing, before signing, which country'
 
 None of these clauses individually guarantees a smooth engagement, and a contract alone does not replace having chosen a trustworthy team in the first place. What a well-written contract does is remove ambiguity on the points most likely to cause a dispute later: who owns what, what counts as done, how money and data move, and how the relationship ends if it needs to. A vendor comfortable putting all of this in writing clearly is usually a vendor comfortable being held to their word, which is itself a useful signal before you sign anything.
 
+## Related reading
+
+- [How to Vet an Offshore Software Development Team Before You Sign Anything](/blog/how-to-vet-an-offshore-software-development-team/)
+- [Currency and Invoicing When Paying an Offshore Software Team](/blog/currency-invoicing-offshore-software-team/)
+- [Data Residency Basics for International Clients Hiring Offshore Teams](/blog/data-residency-basics-offshore-teams/)
+- [A Founder's Guide to Working With a Remote Engineering Team Across Time Zones](/blog/founders-guide-remote-engineering-team-time-zones/)
+
 This article covers practical points worth checking yourself. It is not legal advice, and a lawyer familiar with cross-border service contracts should review the actual document for anything beyond a small, low-stakes project. If you want to see how we structure our own contracts with international clients, [talk to us](/contact/) and we will walk you through it directly.

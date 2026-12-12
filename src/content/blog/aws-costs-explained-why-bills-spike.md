@@ -58,4 +58,11 @@ Most of the useful information in an AWS bill is hidden a layer below the single
 
 Cost control on AWS is not something you set up once and forget. It is closer to a habit: tagging resources as you create them, checking a cost dashboard on a regular schedule, and asking honest questions before adding a new service rather than after the bill arrives. Small businesses that treat cost review as a short recurring task, rather than an emergency response, tend to avoid the worst surprises.
 
+## Related reading
+
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+- [AWS vs Google Cloud vs Azure: Does It Matter for a Small Business](/blog/aws-vs-google-cloud-vs-azure-small-business/)
+- [Monitoring and Alerts: What a Small Business Actually Needs to Watch](/blog/cloud-monitoring-alerts-small-business/)
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+
 If your AWS bill has been harder to predict than it should be, [talk to our cloud team](/services/cloud-aws/) and we will help you find out exactly where the cost is coming from.

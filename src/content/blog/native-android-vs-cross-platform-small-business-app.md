@@ -56,4 +56,11 @@ Beyond the technical factors above, there is a practical one worth being honest 
 
 Ask two honest questions. Does the app need deep, reliable access to a phone capability that only native code handles well, such as background call detection, continuous location tracking in the background, or heavy offline data sync? And is there a real, funded plan to also ship on iOS within the next year or two, not a vague someday? A strong "yes" to the first points toward native even if the second is also true. A weak "no" to the first and a real "yes" to the second points toward cross-platform. Android only, with no serious hardware demands either way, is close to a toss-up, and in that case the deciding factor is usually which approach your development team already does well.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you are weighing this for a real app you are planning to build, [tell us what the app needs to do](/contact/) and we will give you a straight recommendation for your specific case, not a generic one.

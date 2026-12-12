@@ -67,4 +67,11 @@ People often assume static sites are simply cheaper overall, but that is only tr
 
 Think about what you will actually do with the site in its first year, not what you might theoretically want someday. A static site that never gets updated because nobody has the time anyway is not actually a limitation. A CMS you pay to maintain but barely use is wasted money.
 
+## Related reading
+
+- [E-commerce Website Basics: What a Small Online Store Actually Needs](/blog/ecommerce-website-basics-small-store/)
+- [Headless CMS vs Traditional CMS: Does Your Business Need Either?](/blog/headless-cms-vs-traditional-cms/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Tools for Small Business Owners Who Have Never Used Any](/blog/ai-tools-for-small-business-beginners/)
+
 If you want help working out which approach genuinely fits how your business operates day to day, [talk to us](/contact/). We will ask about how you plan to use the site before recommending a technology, not the other way around.

@@ -60,4 +60,11 @@ Sending paid advertising traffic to a general homepage instead of a dedicated la
 
 Ask directly: does this need to drive one specific action for a defined period, or does it need to represent the ongoing business and be found by people who are not already following a specific link? The first points to a landing page. The second points to a full website. Many growing businesses eventually need both, just not necessarily both at once, or built at the same time.
 
+## Related reading
+
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [Web Developer Won't Give You Access? How to Get Control Back](/blog/developer-wont-give-website-access/)
+- [How to Tell If Your Website Developer Did a Good Job](/blog/did-your-website-developer-do-a-good-job/)
+- [E-commerce Website Basics: What a Small Online Store Actually Needs](/blog/ecommerce-website-basics-small-store/)
+
 If you are planning a campaign and are not sure whether you need a dedicated landing page, a few new pages on your existing site, or something else entirely, [get in touch](/contact/) and we will help you work out the right scope before you spend on either.

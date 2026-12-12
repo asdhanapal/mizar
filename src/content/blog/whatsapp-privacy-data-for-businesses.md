@@ -54,4 +54,11 @@ Think through what actually happens when a customer messages your business for t
 
 WhatsApp does not need to be treated as a special, higher-risk channel, but it also should not be treated as an informal space exempt from the same care a business already applies to its other customer data. Getting consent right, storing data securely, and being honest with customers about what their number is used for covers most of what actually matters here.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [Data Residency Basics for International Clients Hiring Offshore Teams](/blog/data-residency-basics-offshore-teams/)
+- [GDPR Basics Every Business Selling Into Europe Should Know](/blog/gdpr-basics-for-businesses-selling-to-europe/)
+- [How Cloud Backups Actually Work, and Why the Cloud Isn't a Backup Strategy by Itself](/blog/how-cloud-backups-actually-work/)
+
 If you want help setting up WhatsApp messaging alongside a CRM that handles customer data properly, [talk to us](/contact/). We build WhatsApp and CRM integrations with data handling built in from the start, not added as an afterthought.

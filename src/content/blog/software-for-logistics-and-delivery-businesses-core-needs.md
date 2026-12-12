@@ -93,4 +93,11 @@ For businesses running their own vehicles rather than relying entirely on third-
 
 If you are running fewer than a handful of vehicles, a simple shared tracking sheet and WhatsApp updates may genuinely be enough for now. Once dispatching takes up a significant part of someone's day, or customers are regularly asking where their delivery is, that is the point where a proper dispatch system and driver app start to pay for themselves.
 
+## Related reading
+
+- [Digital Tools for Construction and Contracting Businesses](/blog/digital-tools-for-construction-and-contracting-businesses/)
+- [Digital Transformation for Family Businesses Making the Jump From Paper and Spreadsheets](/blog/digital-transformation-for-family-businesses-leaving-spreadsheets/)
+- [8 Questions to Ask Before Hiring a Software Company](/blog/questions-to-ask-before-hiring-a-software-company/)
+- [Software for Financial Services Startups: Compliance-Aware Basics](/blog/software-for-financial-services-startups-compliance-aware-basics/)
+
 If you want help scoping a dispatch system or driver app around how your specific fleet actually operates, [talk to us](/contact/).

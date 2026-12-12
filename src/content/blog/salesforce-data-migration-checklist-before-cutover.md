@@ -65,4 +65,11 @@ A data migration checklist is easy to treat as a purely technical document, but 
 
 A rushed data migration tends to produce problems that surface weeks later, often discovered by a frustrated user rather than caught in testing, by which point they are more expensive and more disruptive to fix. Working through a deliberate checklist before cutover costs real time upfront, but it is reliably cheaper than fixing a bad migration after your team has already built new habits and reports on top of flawed data.
 
+## Related reading
+
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+- [Common Salesforce Rollout Mistakes That Kill Team Adoption](/blog/salesforce-rollout-mistakes-that-kill-adoption/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [Cloud Migration Checklist: What to Check Before You Cut Over](/blog/cloud-migration-checklist-before-cutover/)
+
 If you are planning a data migration into Salesforce and want a second set of eyes on your plan before you cut over, [talk to us](/contact/).

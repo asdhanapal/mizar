@@ -65,4 +65,11 @@ It is easy to spend far more time comparing providers than the decision actually
 
 For the overwhelming majority of small businesses, AWS, Google Cloud and Azure are all capable of running your systems reliably and affordably. The provider choice is a reasonable thing to think about, but it should not be the decision you spend the most time agonizing over. How the setup is designed, secured and maintained will affect your business far more than which of the three names is on the bill.
 
+## Related reading
+
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+- [Monitoring and Alerts: What a Small Business Actually Needs to Watch](/blog/cloud-monitoring-alerts-small-business/)
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+
 If you want help deciding which provider fits your existing tools and team, or a straightforward setup on any of the three, [talk to our cloud team](/services/cloud-aws/).

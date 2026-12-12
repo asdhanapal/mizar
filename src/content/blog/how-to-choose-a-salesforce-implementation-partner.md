@@ -79,4 +79,11 @@ When you get quotes from more than one partner, put them side by side on the sam
 
 A Salesforce implementation is as much about process and people as it is about software configuration. The right partner spends real time understanding how your business works before they open the setup screens, and they stay reachable after launch, not just before the invoice is paid.
 
+## Related reading
+
+- [Salesforce Data Migration Checklist Before You Cut Over](/blog/salesforce-data-migration-checklist-before-cutover/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [Salesforce for Real Estate Businesses: What Actually Needs Customizing](/blog/salesforce-for-real-estate-businesses/)
+- [Common Salesforce Rollout Mistakes That Kill Team Adoption](/blog/salesforce-rollout-mistakes-that-kill-adoption/)
+
 If you are evaluating Salesforce for your business and want a straightforward view of what a proper implementation involves, [talk to us](/contact/).

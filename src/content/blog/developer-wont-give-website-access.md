@@ -64,4 +64,11 @@ Before you start any website project, agree these in writing:
 - At the end of the project you receive the logins, a full backup and short handover notes.
 - Ownership of the finished work passes to you when you have paid.
 
+## Related reading
+
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [Data Residency Basics for International Clients Hiring Offshore Teams](/blog/data-residency-basics-offshore-teams/)
+- [How to Tell If Your Website Developer Did a Good Job](/blog/did-your-website-developer-do-a-good-job/)
+
 A good developer will say yes to all of these without any argument. If someone resists, that tells you something before you have spent a rupee.

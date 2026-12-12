@@ -59,4 +59,11 @@ A SaaS product is more than a few screens. It usually needs:
 
 A good partner will answer these clearly and help you start small.
 
+## Related reading
+
+- [8 Questions to Ask Before Hiring a Software Company](/blog/questions-to-ask-before-hiring-a-software-company/)
+- [SaaS Pricing Models Explained: Flat, Tiered, Usage-Based and Per-Seat](/blog/saas-pricing-models-flat-tiered-usage-based-per-seat/)
+- [SaaS vs Custom Software: When Buying Beats Building](/blog/saas-vs-custom-software-when-to-buy-vs-build/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+
 If you have an idea and want an honest opinion on whether to build or buy, [talk to us](/contact/).

@@ -77,4 +77,11 @@ Each of these points to a different paid tier, since HubSpot's plans are not one
 
 HubSpot's free tier is a strong starting point for a small business with simple needs, especially one that expects to eventually want marketing tools in the same system. If your needs are purely sales tracking with no marketing ambitions, a simpler dedicated CRM might cost less once you do need to pay for features.
 
+## Related reading
+
+- [Salesforce vs HubSpot vs Zoho: How to Actually Choose](/blog/salesforce-vs-hubspot-vs-zoho-how-to-choose/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+
 If you are weighing HubSpot against other options, or need help getting your website and email properly connected to whichever CRM you choose, [talk to us](/contact/) about your specific setup.

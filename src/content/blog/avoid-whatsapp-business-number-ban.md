@@ -62,4 +62,11 @@ None of these checks take long, and skipping them is usually where the trouble s
 
 Every one of Meta's enforcement signals comes back to the same thing: did the person receiving your message want it. Businesses that build their WhatsApp list the honest way, from real customers who said yes, rarely run into ban trouble at all. Businesses that chase shortcuts, whether that is a bought list or an app-control tool that ignores rate limits, are the ones who end up writing an appeal.
 
+## Related reading
+
+- [WhatsApp Automation: What's Actually Allowed and What Gets Numbers Banned](/blog/whatsapp-automation-rules-and-bans/)
+- [WhatsApp Business API vs the WhatsApp Business App: What's Actually Different](/blog/whatsapp-business-api-vs-app/)
+- [How to Set Up a WhatsApp Catalog for a Small Business](/blog/whatsapp-catalog-setup-guide/)
+- [WhatsApp Marketing for Small Business, Without Bans](/blog/whatsapp-marketing-for-small-business/)
+
 If you want a second opinion on your current WhatsApp setup before it becomes a problem, [talk to us](/contact/). We help businesses clean up list practices and move to the official WhatsApp Business Platform properly, so the number stays usable.

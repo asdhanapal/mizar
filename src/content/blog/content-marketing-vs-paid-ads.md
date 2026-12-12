@@ -66,4 +66,11 @@ Neither direction is wrong. The mistake worth avoiding is treating the current c
 
 ## Where this leaves a small budget
 
+## Related reading
+
+- [Social Media vs SEO: Why They Solve Different Problems](/blog/social-media-vs-seo/)
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+- [Email Marketing Basics for Businesses That Have Never Done It](/blog/email-marketing-basics/)
+
 There is no universally correct answer, only the right answer for your specific timeline, margins and patience. If you want help thinking through which approach actually fits your business right now, [talk to us](/contact/).

@@ -57,4 +57,11 @@ A technically well-configured system can still fail on the human side. Staff nee
 
 The most common mistake we see is treating Salesforce compliance setup as a purely technical project. The technical configuration supports compliance, but it does not define it. Your compliance or legal advisor should set the requirements; your Salesforce partner should build to meet them, and the two should be talking to each other throughout the project, not handing off a finished build at the end for a compliance review that comes too late to change anything meaningfully.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [CRM and Automation for Healthcare Clinics: What's Actually Allowed](/blog/crm-automation-for-healthcare-clinics-what-is-actually-allowed/)
+- [GDPR Basics Every Business Selling Into Europe Should Know](/blog/gdpr-basics-for-businesses-selling-to-europe/)
+
 If you are setting up Salesforce for a healthcare business and want a technical partner who will work alongside your compliance advisor rather than around them, [talk to us](/contact/). Again, nothing here is legal advice, and specific compliance decisions should be confirmed with a qualified professional.

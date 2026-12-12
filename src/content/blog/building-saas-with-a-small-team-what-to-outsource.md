@@ -56,4 +56,11 @@ It is tempting to treat outsourcing purely as a way to save money compared with 
 
 Before deciding whether to outsource something, ask: does this need deep, ongoing understanding of our specific product and customers to do well, or does it need specialised skill applied to a clearly bounded problem? The first kind belongs close to your core team. The second kind is a strong candidate to bring in outside help for, freeing your own small team to stay focused on the parts of the product only you can really build well.
 
+## Related reading
+
+- [How to Validate a SaaS Idea Before You Build Anything](/blog/how-to-validate-a-saas-idea-before-you-build/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+- [Headless CMS vs Traditional CMS: Does Your Business Need Either?](/blog/headless-cms-vs-traditional-cms/)
+
 If you are a small team deciding what to build yourselves and what to bring in help for, [talk to us](/contact/) about where your SaaS product is right now.

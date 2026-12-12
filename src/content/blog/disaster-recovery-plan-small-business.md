@@ -72,4 +72,11 @@ A few recurring mistakes show up across small businesses writing their first dis
 
 You do not need an elaborate, enterprise-grade plan on day one. A short document naming your priority systems, your target recovery time, where backups live, and who does what in an emergency is a genuine improvement over nothing, and it can grow as your business does.
 
+## Related reading
+
+- [How Cloud Backups Actually Work, and Why the Cloud Isn't a Backup Strategy by Itself](/blog/how-cloud-backups-actually-work/)
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+- [AWS vs Google Cloud vs Azure: Does It Matter for a Small Business](/blog/aws-vs-google-cloud-vs-azure-small-business/)
+
 If you want help working out realistic recovery targets and putting a plan in place that your team could actually follow, [talk to our cloud team](/services/cloud-aws/).

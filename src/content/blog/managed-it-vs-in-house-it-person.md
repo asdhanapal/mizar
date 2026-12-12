@@ -79,4 +79,11 @@ Neither is automatically better here. Some businesses find a good managed provid
 
 Many growing businesses eventually land on both: an in-house person who understands the day-to-day and the people, backed by a managed provider who covers specialist work, after-hours monitoring, and acts as a safety net when the in-house person is stretched or away. This is not doubling the cost. It is usually cheaper than trying to make one in-house hire cover everything a managed team would, because you are only buying the specialist coverage you actually need.
 
+## Related reading
+
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [How to Plan an IT Budget When You've Never Had One](/blog/how-to-plan-an-it-budget/)
+- [IT Documentation: Why Everything Can't Just Live in Someone's Head](/blog/it-documentation-tribal-knowledge-risk/)
+- [IT Support Retainer vs Pay-As-You-Go: Which Fits a Small Business](/blog/it-support-retainer-vs-pay-as-you-go/)
+
 If you are weighing this decision for your own business, [get in touch](/contact/) and we can talk through what your current setup is actually missing, rather than selling you a package you do not need.

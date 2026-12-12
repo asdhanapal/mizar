@@ -62,4 +62,11 @@ Between a fully fixed server and fully automated scaling, there is a reasonable 
 
 Start with a simple, fixed setup that comfortably handles your actual current traffic. Add auto-scaling once you can point to a real, recurring pattern of demand that a fixed setup struggles with, not because it is considered a best practice in the abstract. Scaling complexity should follow real need, not the other way around.
 
+## Related reading
+
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+- [AWS vs Google Cloud vs Azure: Does It Matter for a Small Business](/blog/aws-vs-google-cloud-vs-azure-small-business/)
+
 If you are not sure whether your current traffic justifies auto-scaling, or want help setting it up safely with sensible limits, [talk to our cloud team](/services/cloud-aws/).

@@ -75,4 +75,11 @@ This outside pass matters more than most teams expect. Anyone close to a project
 
 Not everything needs to be perfect before you go live, and treating every item above as a hard blocker can delay a launch for no good reason. A missing blog, a thinner-than-ideal about page, or a design detail that could be refined later are all reasonable things to launch without and improve afterward. What should not wait is anything that actually breaks for a real visitor: a form that fails silently, a page that is unreadable on a phone, or missing analytics that means you lose data you can never recover. Draw a clear line between "not yet polished" and "actually broken," and only let the first category slide.
 
+## Related reading
+
+- [Cloud Migration Checklist: What to Check Before You Cut Over](/blog/cloud-migration-checklist-before-cutover/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [Web Developer Won't Give You Access? How to Get Control Back](/blog/developer-wont-give-website-access/)
+- [How to Tell If Your Website Developer Did a Good Job](/blog/did-your-website-developer-do-a-good-job/)
+
 None of this needs to be perfect before launch. It needs to be checked, deliberately, against a list like this one, rather than assumed to be fine because the homepage looks good. If you want a second set of eyes on a site before it goes live, [get in touch](/contact/) and we will run through it with you.

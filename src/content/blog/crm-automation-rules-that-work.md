@@ -76,4 +76,11 @@ None of these are automatically bad ideas. They just need a higher bar of confid
 
 The teams that get the most value from CRM automation tend to start with a small number of high-confidence rules, like lead assignment and follow-up reminders, and expand carefully from there, checking that each rule still makes sense before adding the next one. Building everything automatable on day one usually means building several rules that nobody later has the appetite to review or fix.
 
+## Related reading
+
+- [CRM and Automation for Healthcare Clinics: What's Actually Allowed](/blog/crm-automation-for-healthcare-clinics-what-is-actually-allowed/)
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+
 If you want help figuring out which automations are actually worth building for your specific sales process, [talk to us](/contact/), or see our [CRM integration service](/services/crm-integration-development/) for how we approach this kind of setup work.

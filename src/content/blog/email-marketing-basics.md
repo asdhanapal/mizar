@@ -73,4 +73,10 @@ Beyond legal consent requirements, a sender's reputation with email providers af
 
 Pick one simple, reliable email tool, set up a basic signup form with a genuine reason to subscribe, write a short welcome sequence, and commit to sending something genuinely useful on a consistent, sustainable schedule. This alone puts a business meaningfully ahead of simply having no email strategy at all.
 
+## Related reading
+
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Social Media vs SEO: Why They Solve Different Problems](/blog/social-media-vs-seo/)
+- [WhatsApp vs SMS vs Email: Which Channel Actually Gets Replies](/blog/whatsapp-vs-sms-vs-email/)
+
 If you want help setting up a proper email marketing foundation for your business, [talk to us](/contact/).

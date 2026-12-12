@@ -64,4 +64,11 @@ Customers can select items from your catalog, build a small cart inside the chat
 
 A catalog is only as good as its upkeep. Review it monthly: remove items you no longer stock, update prices, and add new products as they come in. If you run both a website and a WhatsApp catalog, keeping them in sync by hand gets tedious fast, which is where connecting WhatsApp to your order or inventory system earns its keep.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [WhatsApp Business API vs the WhatsApp Business App: What's Actually Different](/blog/whatsapp-business-api-vs-app/)
+- [WhatsApp Marketing for Small Business, Without Bans](/blog/whatsapp-marketing-for-small-business/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+
 If you want your WhatsApp catalog connected to your actual stock and order records instead of updated by hand, [talk to us](/contact/). We set up WhatsApp catalogs and order flows that stay in sync with the rest of your business.

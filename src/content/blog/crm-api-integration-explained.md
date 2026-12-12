@@ -85,4 +85,11 @@ A developer who has clear, specific answers to these questions is a much safer b
 
 ## Getting it built properly
 
+## Related reading
+
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [How to Build a Customer 360 View Without Buying New Software](/blog/customer-360-view-without-new-software/)
+- [Two-Way CRM Sync Explained: What Breaks and Why](/blog/two-way-crm-sync-explained/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+
 A CRM API integration done well is close to invisible: data just shows up where it should, without anyone noticing the machinery underneath. Getting there takes planning before any code is written, not just technical skill during the build. If you have two systems that need to talk to each other, [talk to us](/contact/) about what that would actually involve, or see our [CRM integration service](/services/crm-integration-development/) for how we scope this kind of work.

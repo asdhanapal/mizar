@@ -64,4 +64,11 @@ If you are new to the vendor and not yet fully confident in the product, ask whe
 
 None of these questions are adversarial, and a vendor who is confident in their product and terms should be comfortable answering all of them plainly. Treat hesitation or vagueness on any of these points as useful information about what the relationship will actually be like once you are a signed, committed customer rather than a prospect they are still trying to win.
 
+## Related reading
+
+- [How to Hand Over a Software Project to a New Developer Without Starting Over](/blog/how-to-hand-over-a-software-project-to-a-new-developer/)
+- [How to Structure a Software Contract to Protect Your Business](/blog/how-to-structure-a-software-contract/)
+- [Red Flags When Hiring a Freelance Developer](/blog/red-flags-hiring-a-freelance-developer/)
+- [What Owning Your Source Code Actually Means (And Why to Check)](/blog/what-owning-your-source-code-actually-means/)
+
 If you want a second opinion on a software contract before you sign, or want to understand how we structure our own agreements, [get in touch](/contact/).

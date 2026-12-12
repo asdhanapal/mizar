@@ -66,4 +66,11 @@ A useful, low-effort signal is how your strongest salespeople respond to an AI t
 
 AI agents are a genuine productivity tool in sales for the repetitive and preparatory parts of the process. They are not a substitute for the trust-building, judgment, and negotiation that make up the core of selling, especially for anything beyond simple, low-value, high-volume transactions. Positioning them correctly, as support for your sales team rather than a replacement for it, is what makes this kind of automation actually land well.
 
+## Related reading
+
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+- [AI Chatbots vs AI Agents: What's Actually Different](/blog/ai-chatbots-vs-ai-agents-difference/)
+- [AI in Customer Support: What to Automate and What to Keep Human](/blog/ai-customer-support-what-to-automate/)
+
 If you want to figure out which parts of your sales process are genuinely worth automating, [talk to us](/contact/).

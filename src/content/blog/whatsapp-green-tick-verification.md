@@ -56,4 +56,11 @@ It is worth being clear about what actually changes once a business gets verifie
 
 For a business that depends on customer trust at first contact, like financial services, healthcare-adjacent businesses, or anything where impersonation risk is real, the badge is worth pursuing. For a smaller, locally known business, the badge is a nice-to-have rather than something to spend significant effort on before getting the fundamentals of messaging, consent, and response quality right first.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [How to Measure WhatsApp Marketing ROI Honestly](/blog/measuring-whatsapp-marketing-roi/)
+- [Multi-Agent WhatsApp: How Teams Share One Business Number Properly](/blog/multi-agent-whatsapp-shared-number/)
+- [Salesforce Integration With WhatsApp: What's Actually Possible](/blog/salesforce-whatsapp-integration-whats-possible/)
+
 If you want help setting up a proper WhatsApp Business Platform account and building toward verification, [talk to us](/contact/). We set up the underlying platform correctly from the start, which is the first real requirement before verification is even possible.

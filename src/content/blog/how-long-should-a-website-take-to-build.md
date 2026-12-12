@@ -79,4 +79,11 @@ If you genuinely need a shorter timeline, there are ways to do it honestly:
 
 Ask whoever is building your site to break the project into the stages above, with a rough time estimate for each one, and to be clear about what depends on you versus what depends on them. A timeline with no stages, just a single end date, is harder to trust and harder to manage if something runs behind.
 
+## Related reading
+
+- [How to Brief a Web Developer So You Get What You Actually Wanted](/blog/how-to-brief-a-web-developer/)
+- [Website Redesign vs Rebuild: How to Tell Which One You Need](/blog/website-redesign-vs-rebuild/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [Web Developer Won't Give You Access? How to Get Control Back](/blog/developer-wont-give-website-access/)
+
 If you are planning a website project and want a straight answer on how long yours would realistically take, [get in touch](/contact/) and tell us what you need the site to do. We will give you a real estimate, not a sales number.

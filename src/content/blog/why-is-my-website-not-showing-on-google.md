@@ -60,4 +60,11 @@ Even a perfectly built site usually needs weeks or months before it ranks for co
 4. Improve your pages so they answer real questions (reasons 3 and 6).
 5. Be patient and keep building links (reasons 5 and 7).
 
+## Related reading
+
+- [How to Audit Your Own Website's SEO Without Paying Anyone](/blog/how-to-audit-your-own-website-seo/)
+- [Common Mistakes Businesses Make When Hiring an SEO or Marketing Agency](/blog/mistakes-hiring-digital-marketing-seo-agency/)
+- [Why Page Speed Affects SEO More Than Most Businesses Realize](/blog/page-speed-and-seo/)
+- [Technical SEO Basics Every Business Owner Should Actually Understand](/blog/technical-seo-basics-for-business-owners/)
+
 If you would like a plain-language review of why your site is not showing, [talk to us](/contact/). We will tell you honestly what is wrong and what it will take.

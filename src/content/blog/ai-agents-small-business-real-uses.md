@@ -62,4 +62,11 @@ This is slower than the pitch most vendors make, where an agent is presented as 
 
 AI agents are a genuine, practical tool for small business operations today, not a future promise and not a complete replacement for people. Used on the right tasks, with real oversight and accurate source information, they free up time on repetitive work. Used carelessly, or pointed at tasks that need human judgment, they create new problems faster than they solve old ones.
 
+## Related reading
+
+- [Building vs Buying AI Automation for Your Business](/blog/building-vs-buying-ai-automation/)
+- [How to Measure Whether an Automation Project Actually Paid Off](/blog/measuring-automation-project-roi/)
+- [How to Pick the Right First Automation Project for Your Business](/blog/picking-first-automation-project/)
+- [Where AI Automation Actually Saves Time in a Small Business](/blog/where-ai-automation-saves-time-small-business/)
+
 If you want a grounded assessment of where an AI agent would actually help in your business, rather than a sales pitch for one, [talk to us](/contact/).

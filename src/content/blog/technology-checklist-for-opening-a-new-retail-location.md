@@ -81,4 +81,11 @@ The single habit that prevents the most opening-day problems is a proper dry run
 
 Work backward from opening day. Billing and inventory need to be fully tested at least a week before launch, with staff trained and comfortable, not just technically functional. Connectivity to the rest of the business and reporting can be refined after opening, but should not be an afterthought either.
 
+## Related reading
+
+- [Technology Needs for Growing E-Commerce Brands](/blog/technology-needs-for-growing-ecommerce-brands/)
+- [Technology Stack for a Multi-Branch Retail Chain](/blog/technology-stack-for-a-multi-branch-retail-chain/)
+- [Cloud Migration Checklist: What to Check Before You Cut Over](/blog/cloud-migration-checklist-before-cutover/)
+- [Digital Tools for Construction and Contracting Businesses](/blog/digital-tools-for-construction-and-contracting-businesses/)
+
 If you are opening a new location and want a second opinion on your technology setup before launch, [talk to us](/contact/).

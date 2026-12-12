@@ -55,4 +55,11 @@ A useful personal check: before asking for an update, ask whether you genuinely 
 
 Good oversight is quieter than it feels like it should be. It looks like a clear brief at the start, a predictable rhythm of visible progress, a short list of things that genuinely warrant your input, and growing confidence over time that things are moving even on days you have not personally checked. It is less exciting than daily vigilance, and it works better, for the team's output and for your own time.
 
+## Related reading
+
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+- [Communication Tools That Actually Work for Distributed Teams](/blog/communication-tools-for-distributed-teams/)
+- [Fixed Price vs. Time and Materials: Which Contract Type Fits Your Project](/blog/fixed-price-vs-time-and-materials-contracts/)
+- [A Founder's Guide to Working With a Remote Engineering Team Across Time Zones](/blog/founders-guide-remote-engineering-team-time-zones/)
+
 If you are setting up a remote development relationship and want help designing a working process that does not rely on either micromanagement or blind trust, [get in touch](/contact/).

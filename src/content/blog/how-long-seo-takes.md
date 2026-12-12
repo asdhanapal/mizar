@@ -64,4 +64,11 @@ This is not a reason to treat every ranking change as unexplainable or to give u
 
 Rather than fixating on a ranking position by a specific date, track leading indicators early on: whether pages are getting indexed, whether impressions are climbing in Search Console, and whether specific technical and content work is actually being completed as planned. These tell you whether the engine underneath is working, well before the final ranking results fully arrive.
 
+## Related reading
+
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+- [Google Business Profile: The Most Underused Free SEO Tool](/blog/google-business-profile-seo/)
+
 If you want an honest, specific timeline based on your actual starting point rather than a generic promise, [talk to us](/contact/).

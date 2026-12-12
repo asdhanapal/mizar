@@ -55,4 +55,11 @@ Maintenance work like this tends to fall through the cracks specifically because
 
 An app left untouched for a couple of years does not instantly break. It quietly loses eligibility for updates, then loses visibility to new users, and the eventual fix usually means catching up on several versions' worth of changes at once, which costs more and takes longer than keeping pace a little at a time would have. Treating Android app maintenance as an ongoing budget line, not a one-time project that finishes at launch, is the difference between a small yearly task and an expensive scramble every couple of years.
 
+## Related reading
+
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+- [App Store vs Play Store: What's Different About Launching on Android](/blog/app-store-vs-play-store-launching-on-android/)
+
 If your Android app has not been touched in a while and you want an honest check on where it stands against current Play Store requirements, [talk to us](/contact/) about a maintenance review.

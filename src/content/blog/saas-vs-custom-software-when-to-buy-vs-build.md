@@ -68,4 +68,11 @@ Buy versus build is not always all-or-nothing. A common and often underused appr
 
 Buying is the safer default for most needs. Building is justified when the gap between what exists and what you actually need is real, specific and important enough to be worth the ongoing responsibility that comes with owning your own software.
 
+## Related reading
+
+- [SaaS Pricing Models Explained: Flat, Tiered, Usage-Based and Per-Seat](/blog/saas-pricing-models-flat-tiered-usage-based-per-seat/)
+- [What Is SaaS? A Plain-English Guide for Owners](/blog/what-is-saas-plain-english-guide/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+
 If you are weighing this decision for your own business and want an honest, outside opinion, [talk to us](/contact/) about what you are trying to solve.

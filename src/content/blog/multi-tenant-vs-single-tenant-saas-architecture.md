@@ -66,4 +66,11 @@ A few honest questions help narrow this down:
 
 Getting this decision roughly right at the start matters more than getting every other early technical decision right, because it is genuinely hard to change later without a real migration project.
 
+## Related reading
+
+- [SaaS Security Basics Every Founder Should Understand](/blog/saas-security-basics-for-non-technical-founders/)
+- [SaaS Uptime and SLAs: What a Realistic Commitment Looks Like](/blog/saas-uptime-and-slas-a-realistic-commitment/)
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+
 If you are weighing this decision for a product you are about to build, [talk to us](/contact/) about your customer base and what a sensible architecture would look like for it.

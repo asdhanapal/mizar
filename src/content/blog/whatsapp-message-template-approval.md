@@ -62,4 +62,11 @@ This distinction trips up more businesses than any formatting rule, because the 
 
 Businesses that treat template writing as an ongoing discipline, rather than a box to tick once, tend to have smoother campaigns. Keep a short internal library of approved templates by purpose, reuse the structure that worked before, and avoid drifting an approved template's actual use away from what it was written for. That discipline is what keeps both your templates and your number in good standing over time.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [WhatsApp Automation: What's Actually Allowed and What Gets Numbers Banned](/blog/whatsapp-automation-rules-and-bans/)
+- [GDPR Basics Every Business Selling Into Europe Should Know](/blog/gdpr-basics-for-businesses-selling-to-europe/)
+- [How to Measure WhatsApp Marketing ROI Honestly](/blog/measuring-whatsapp-marketing-roi/)
+
 If you want help building a set of templates that get approved the first time and actually match how your business communicates, [talk to us](/contact/). We write and manage WhatsApp templates as part of setting up the messaging platform properly.

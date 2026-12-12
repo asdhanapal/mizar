@@ -63,4 +63,11 @@ Given how tight the local alternative market is, it is worth vetting an offshore
 
 Offshore development works well for a lot of New Zealand SMEs, provided the time zone gap is treated honestly rather than talked up as something closer to a full working day than it actually is. A narrower overlap, used deliberately, combined with a genuinely clear written brief, is enough to run a project well.
 
+## Related reading
+
+- [How to Vet an Offshore Software Development Team Before You Sign Anything](/blog/how-to-vet-an-offshore-software-development-team/)
+- [Offshore, Outsourced or In-House: What the Terms Actually Mean](/blog/offshore-vs-outsourced-vs-in-house-development/)
+- [Onshore, Nearshore or Offshore: What the Terms Actually Mean and How to Choose](/blog/onshore-nearshore-offshore-what-the-terms-mean/)
+- [US Startups and Offshore Development: What Actually Works](/blog/us-startups-offshore-development-what-works/)
+
 If you want to see exactly how a Chennai-based team structures delivery around that overlap window for New Zealand clients, [see our New Zealand service page](/locations/new-zealand/), or [talk to us](/contact/) directly for a straight read on your project.

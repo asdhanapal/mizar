@@ -66,4 +66,11 @@ Moving is not just a technical switch. It usually means choosing a provider, get
 
 It is also worth being honest that the API is not automatically better for every business. If your volume is genuinely low, moving to the API adds cost and complexity for little real benefit. The right move is the one that matches your actual message volume and how much you need WhatsApp tied into the rest of your business, not whichever option sounds more advanced.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [How Much Should a Small Business Spend on CRM Customization](/blog/how-much-spend-crm-customization/)
+- [How to Set Up a WhatsApp Catalog for a Small Business](/blog/whatsapp-catalog-setup-guide/)
+- [WhatsApp Marketing for Small Business, Without Bans](/blog/whatsapp-marketing-for-small-business/)
+
 If you are not sure which side of that line your business is on, or you want WhatsApp properly connected to your CRM instead of run by hand, [talk to us](/contact/).

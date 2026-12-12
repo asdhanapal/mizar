@@ -71,4 +71,11 @@ The clearest technical argument for Apex over Flow is bulk performance. Flow was
 
 Start by listing what you actually need automated. For each item, ask: how many records does this touch, does it need to run outside normal user actions (like during bulk imports), and does a non-technical person need to adjust it later. Those three questions resolve most of the Flow-versus-Apex decision without needing a developer on the call just to answer it.
 
+## Related reading
+
+- [How Lead Scoring Works in Salesforce and When It's Worth Setting Up](/blog/how-lead-scoring-works-in-salesforce/)
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+
 If you are not sure whether your automation plans need custom code or can be handled with Flow, [talk to us](/contact/) and we can help you scope it properly before you build anything.

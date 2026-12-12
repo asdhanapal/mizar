@@ -69,4 +69,11 @@ Marketing can only do so much if the website it sends traffic to is slow, confus
 - A reasonable initial contract length, with room to walk away if it is not working.
 - Some attention paid to the website itself, not only to driving traffic toward it.
 
+## Related reading
+
+- [How to Audit Your Own Website's SEO Without Paying Anyone](/blog/how-to-audit-your-own-website-seo/)
+- [Why Page Speed Affects SEO More Than Most Businesses Realize](/blog/page-speed-and-seo/)
+- [Technical SEO Basics Every Business Owner Should Actually Understand](/blog/technical-seo-basics-for-business-owners/)
+- [Website Speed: What Actually Slows Sites Down (and What Doesn't)](/blog/website-speed-what-actually-matters/)
+
 Getting these right before you sign avoids most of the frustration that comes later. If you want an honest look at your current marketing setup, or help choosing what to prioritise first, [talk to us](/contact/).

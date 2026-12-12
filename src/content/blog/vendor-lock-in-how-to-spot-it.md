@@ -65,4 +65,10 @@ These clauses are rarely the ones a salesperson highlights, which is exactly why
 
 Realising you are already stuck with a vendor you would otherwise replace is not a dead end. The first useful step is quantifying the actual cost of leaving, in time, money, and disruption, rather than assuming it is impossible without properly checking. Data export and migration are often more achievable than they first appear, especially with some planning, and sometimes the real barrier is less about technical difficulty and more about nobody having sat down to work out what leaving would actually take.
 
+## Related reading
+
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+- [What to Ask a Vendor Before Signing an Annual Software Contract](/blog/questions-before-signing-an-annual-software-contract/)
+- [Software Licensing Basics: What Small Businesses Get Wrong](/blog/software-licensing-basics-mistakes/)
+
 If you want a second opinion on a contract before you sign it, or help assessing how locked in you already are with your current tools, [get in touch](/contact/) and we can take a look with you.

@@ -63,4 +63,11 @@ Regardless of platform, a good listing still needs clear screenshots, an honest 
 
 Most launch delays come from avoidable mistakes: a data safety form that does not match what the app actually does, a signing setup nobody fully understands, or skipping internal testing and finding problems only after going live. A development team that has actually shipped apps on the Play Store before will know these pitfalls well enough to avoid most of them.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you are preparing to launch an Android app and want it done right the first time, [talk to us](/contact/) about the build and the launch together.

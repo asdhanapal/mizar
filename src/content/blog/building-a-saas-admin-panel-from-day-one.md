@@ -58,4 +58,11 @@ As your customer base and team grow, a few additions tend to become worthwhile:
 
 The admin panel is used every single day by the people keeping your business running. It deserves the same basic care as the customer-facing product: a reasonably clear interface, sensible permissions, and attention to making common tasks fast rather than fiddly. It does not need to be beautiful. It does need to work reliably and save your team time, not cost them more of it.
 
+## Related reading
+
+- [SaaS MVP: What to Actually Include in Version One](/blog/saas-mvp-what-to-include-in-version-one/)
+- [What a SaaS Product Roadmap Should Actually Look Like in Year One](/blog/saas-product-roadmap-for-year-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+
 If you are building a SaaS product and want the admin side planned properly alongside the customer-facing part, [talk to us](/contact/) about what your team will actually need to support it.

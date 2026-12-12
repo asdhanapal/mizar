@@ -62,4 +62,11 @@ One practical benefit worth knowing about separately is the ease of adding read 
 
 For most small businesses running a standard database engine with a typical workload, a managed service is a sensible default that removes real operational burden without meaningfully limiting what you can do. The exceptions tend to be businesses with highly specialized database requirements that genuinely need operating-system-level access, which is a smaller group than people often assume.
 
+## Related reading
+
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+- [AWS vs Google Cloud vs Azure: Does It Matter for a Small Business](/blog/aws-vs-google-cloud-vs-azure-small-business/)
+- [Monitoring and Alerts: What a Small Business Actually Needs to Watch](/blog/cloud-monitoring-alerts-small-business/)
+
 If you are weighing whether to move an existing database to a managed service, or want help planning the migration safely, [talk to our cloud team](/services/cloud-aws/).

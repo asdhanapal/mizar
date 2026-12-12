@@ -64,4 +64,11 @@ A reasonable contract states what the vendor is responsible for if something is 
 
 None of these clauses need to be hostile or adversarial in tone. A contract written this way reads as a shared, specific understanding of the engagement, not a weapon either side is preparing to use against the other. The businesses that have the smoothest vendor relationships are usually the ones that got these basics in writing early, calmly, before there was any reason to need them.
 
+## Related reading
+
+- [Fixed Price vs. Time and Materials: Which Contract Type Fits Your Project](/blog/fixed-price-vs-time-and-materials-contracts/)
+- [How to Hand Over a Software Project to a New Developer Without Starting Over](/blog/how-to-hand-over-a-software-project-to-a-new-developer/)
+- [What a Realistic Project Timeline Looks Like vs. a Sales Promise](/blog/realistic-software-project-timeline-vs-sales-promise/)
+- [Red Flags When Hiring a Freelance Developer](/blog/red-flags-hiring-a-freelance-developer/)
+
 If you want help reviewing a software contract before you sign it, or want to see how we structure our own agreements, [get in touch](/contact/).

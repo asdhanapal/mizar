@@ -78,4 +78,11 @@ If any of these surface obvious duplicates within a few minutes, it is worth ass
 
 ## Getting the sources talking to each other
 
+## Related reading
+
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+- [Lead Routing Rules: How to Make Sure No Enquiry Gets Missed](/blog/lead-routing-rules-crm/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+
 Most duplicate problems trace back to lead sources that were never properly integrated with the CRM in the first place. If your forms, ad platforms and spreadsheets are all creating leads independently, fixing the integration is usually more effective than any manual cleanup routine. [Talk to us](/contact/) about tidying up how leads flow into your CRM.

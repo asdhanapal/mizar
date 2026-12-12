@@ -58,4 +58,11 @@ This is the habit worth building: treat delivery, read, and reply figures as dia
 
 Overstating WhatsApp's return feels good in a report for exactly one cycle, until budget decisions get made on numbers that do not hold up. A measurement setup that tracks real orders back to WhatsApp, even if the resulting numbers are more modest than a vanity metric would suggest, gives you something you can actually act on: whether to send more, send less, or change what you are sending.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [Multi-Agent WhatsApp: How Teams Share One Business Number Properly](/blog/multi-agent-whatsapp-shared-number/)
+- [Salesforce Integration With WhatsApp: What's Actually Possible](/blog/salesforce-whatsapp-integration-whats-possible/)
+- [WhatsApp Automation: What's Actually Allowed and What Gets Numbers Banned](/blog/whatsapp-automation-rules-and-bans/)
+
 If you want WhatsApp activity properly connected to your CRM or order system so you can see real results instead of estimates, [talk to us](/contact/). We build the tracking layer that ties messaging to actual outcomes, not just delivery counts.

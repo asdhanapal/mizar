@@ -80,4 +80,11 @@ A page can pass every item above and still fail in practice if it is uncomfortab
 
 Run through each section honestly for your most important pages first, the ones most directly connected to enquiries or sales, rather than trying to fix every page on the site at once. Small, consistent improvements across the pages that matter most tend to produce a clearer result than a scattered pass across the entire site.
 
+## Related reading
+
+- [How to Write Meta Descriptions That Actually Get Clicked](/blog/how-to-write-meta-descriptions/)
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+
 If you want a second, honest pair of eyes on your key pages against this checklist, [talk to us](/contact/).

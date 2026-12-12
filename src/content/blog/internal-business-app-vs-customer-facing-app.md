@@ -65,4 +65,11 @@ It is common for the same underlying business process to need one internal view 
 
 Before building either kind, write down who specifically will use it, how much choice they have about using it at all, and how quickly a problem needs to be fixable. Those answers point clearly toward how much to invest in public-facing polish versus internal speed and access control.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you are planning an app for your own team, your customers, or both, [tell us who it is actually for](/contact/) and we will scope it to match.

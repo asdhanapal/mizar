@@ -58,4 +58,11 @@ Picture a local clinic weighing this exact decision. Patients mostly want to fin
 
 Look honestly at what you are hoping an app would do for your business, and check each hope against the specific gaps above. Most of the time, most of those hopes are already covered by a properly built mobile website. The remainder, if there is a genuine one, is where a dedicated app earns its real cost.
 
+## Related reading
+
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you are not sure which side of that line your business sits on, [tell us what you are trying to achieve](/contact/) and we will give you a straight recommendation.

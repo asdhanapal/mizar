@@ -69,4 +69,11 @@ As you grow, especially if you start selling to larger companies, you will likel
 
 Honest, specific answers to these questions are a far better sign than a long list of buzzwords. Security in SaaS is less about any single clever technique and more about consistent, unglamorous discipline applied everywhere, all the time.
 
+## Related reading
+
+- [Multi-Tenant vs Single-Tenant SaaS Architecture: What Founders Should Know](/blog/multi-tenant-vs-single-tenant-saas-architecture/)
+- [SaaS Uptime and SLAs: What a Realistic Commitment Looks Like](/blog/saas-uptime-and-slas-a-realistic-commitment/)
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+
 If you want a plain-English security review of a SaaS product you are building or already running, [talk to us](/contact/) about what that would involve.

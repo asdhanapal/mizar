@@ -61,4 +61,11 @@ If your business currently has no documentation at all, do not try to document e
 
 It is easy to treat documentation as a nice-to-have that gets done once there is spare time, which usually means it never gets done at all. It is more accurate to treat it as a basic form of risk management, in the same category as backups and access control. The business that writes it down is the business that survives a key person being unavailable at the wrong moment, without that absence turning into a genuine crisis.
 
+## Related reading
+
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [How to Plan an IT Budget When You've Never Had One](/blog/how-to-plan-an-it-budget/)
+- [IT Support Retainer vs Pay-As-You-Go: Which Fits a Small Business](/blog/it-support-retainer-vs-pay-as-you-go/)
+- [How to Choose Between Managed IT and an In-House IT Person](/blog/managed-it-vs-in-house-it-person/)
+
 If you want help putting together proper IT documentation for your business, [get in touch](/contact/) and we can help you build something that actually gets used.

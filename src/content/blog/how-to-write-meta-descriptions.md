@@ -73,4 +73,11 @@ A meta description is not something to write once and never look at again. Searc
 
 Meta descriptions are a small piece of a page, but they sit at exactly the moment someone decides whether to visit you or a competitor instead. Writing them properly is a genuinely low-effort, high-value habit worth building across your whole site.
 
+## Related reading
+
+- [On-Page SEO Checklist: What Every Page Should Actually Have](/blog/on-page-seo-checklist/)
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+
 If you want help auditing and rewriting your site's meta descriptions properly, [talk to us](/contact/).

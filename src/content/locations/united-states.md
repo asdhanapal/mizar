@@ -51,4 +51,10 @@ Every US engagement runs on detailed written specs and daily async updates rathe
 
 Before choosing between teams for a US engagement, ask each one plainly: where exactly is the team based, how do they actually handle the lack of daytime overlap rather than talking around it, who owns the code and data once the engagement ends, and is there a specific person still reachable six months after launch. An agency that glosses over the time zone question entirely is worth being cautious about.
 
+## Related reading
+
+- [US Startups and Offshore Development: What Actually Works](/blog/us-startups-offshore-development-what-works/)
+- [Currency and Invoicing When Paying an Offshore Software Team](/blog/currency-invoicing-offshore-software-team/)
+- [Data Residency Basics for International Clients Hiring Offshore Teams](/blog/data-residency-basics-offshore-teams/)
+
 If you want an honest view of what a CRM build, Salesforce rollout or custom platform would cost and take, including exactly how we'd structure communication across the time difference, [talk to us](/contact/) and we'll reply with real numbers, not a sales script.

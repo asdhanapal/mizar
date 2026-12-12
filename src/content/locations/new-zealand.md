@@ -53,4 +53,10 @@ Given the narrower live window, we also lean harder on clear written specs befor
 
 If you're weighing a few teams for a New Zealand engagement, ask each one directly: where exactly is the team based, what hours will they genuinely be online relative to yours, who owns the code and the data once the project wraps up, and is there a named person still reachable six months after launch if something needs fixing. An agency that won't answer all four clearly is telling you something before you've even signed anything.
 
+## Related reading
+
+- [New Zealand SMEs and Offshore Software Development: A Practical Guide](/blog/new-zealand-smes-offshore-software-development-guide/)
+- [Time Zone Management Tools and Habits for International Remote Teams](/blog/time-zone-management-tools-remote-teams/)
+- [What to Check Before Signing a Contract With an Offshore Development Team](/blog/what-to-check-before-signing-offshore-development-contract/)
+
 If you want a straight read on what a CRM build, Salesforce rollout or custom platform would take for your business, [talk to us](/contact/) and we'll come back with real numbers, not a pitch.

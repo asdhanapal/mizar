@@ -72,4 +72,11 @@ Launch with a smaller, well-executed set of products rather than attempting your
 
 It is not enough to test that the website looks right and that payments process correctly in isolation. Place a genuine test order yourself, all the way through: add an item to the cart, go through checkout, pay with a real small transaction if your payment processor allows it, and then follow what happens on your side. Does the order notification actually reach you promptly? Does the customer receive a clear confirmation email with accurate details? Is it obvious, from your side, what you need to do next to fulfil that order? Running through this full journey yourself, before any real customer does, is one of the most valuable things you can do before launch, because it is where gaps between the website and your actual operations tend to surface, and where they are far cheaper to fix before a real customer is affected by them.
 
+## Related reading
+
+- [Static Site vs CMS: Which Is Right for a Small Business?](/blog/static-site-vs-cms-small-business/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Tools for Small Business Owners Who Have Never Used Any](/blog/ai-tools-for-small-business-beginners/)
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+
 If you are planning to sell online and want help working out the right scope and platform for your specific business, [get in touch](/contact/) and we will walk through it with you.

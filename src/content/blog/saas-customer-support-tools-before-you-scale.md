@@ -59,4 +59,11 @@ Support conversations are one of the richest sources of product insight a SaaS c
 
 Elaborate support analytics dashboards, complex ticket routing rules, and multiple support channels all have their place eventually, but rarely in the first year. They add overhead that outpaces the actual support volume most early SaaS companies have, and the time spent configuring them is often better spent directly talking to customers.
 
+## Related reading
+
+- [AI in Customer Support: What to Automate and What to Keep Human](/blog/ai-customer-support-what-to-automate/)
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+
 If you are figuring out what support setup makes sense for where your SaaS product is right now, [talk to us](/contact/) about your current volume and team.

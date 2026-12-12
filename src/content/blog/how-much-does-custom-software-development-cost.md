@@ -78,4 +78,11 @@ A developer who answers these plainly, in writing, before work starts is a far b
 
 A quote that only covers building the software and stops there is incomplete. Software needs a place to run, someone watching that it stays up, and a plan for fixing problems that only show up once real users are on it. These ongoing costs are usually much smaller than the build cost, but they do not go away, and a budget that ignores them tends to get an unpleasant surprise six months after launch.
 
+## Related reading
+
+- [How Much Should a Business Website Actually Cost?](/blog/how-much-should-a-website-cost/)
+- [How to Plan an IT Budget When You've Never Had One](/blog/how-to-plan-an-it-budget/)
+- [IT Support Retainer vs Pay-As-You-Go: Which Fits a Small Business](/blog/it-support-retainer-vs-pay-as-you-go/)
+- [SaaS vs Custom Software: When Buying Beats Building](/blog/saas-vs-custom-software-when-to-buy-vs-build/)
+
 If you have an idea and want a straight, no-pressure read on roughly where it sits and what drives the cost up or down, [talk to us](/contact/). We would rather tell you honestly that something is simpler than you think than quote you for complexity you do not need.

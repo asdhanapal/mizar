@@ -53,4 +53,10 @@ We also make a point of documenting decisions as we make them rather than after 
 
 Before you choose between a few teams for an Australian engagement, ask each one directly: exactly where is your team based, what hours will they genuinely be online relative to yours, who owns the code and the data once the engagement finishes, and is there a specific person still reachable six months after launch. If an agency dodges any of those four questions, treat that as useful information before you sign.
 
+## Related reading
+
+- [Why Australian Businesses Are Increasingly Outsourcing Software Development](/blog/why-australian-businesses-outsource-software-development/)
+- [Time Zone Management Tools and Habits for International Remote Teams](/blog/time-zone-management-tools-remote-teams/)
+- [Onshore, Nearshore or Offshore: What the Terms Actually Mean and How to Choose](/blog/onshore-nearshore-offshore-what-the-terms-mean/)
+
 If you want a straight assessment of what a CRM build, Salesforce rollout or custom platform would realistically cost and take, [talk to us](/contact/) and we'll give you real numbers, not a sales pitch.

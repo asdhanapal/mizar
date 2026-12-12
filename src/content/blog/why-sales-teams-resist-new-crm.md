@@ -78,4 +78,11 @@ Any one of these is worth investigating immediately rather than waiting for a qu
 
 ## Getting this right from the start
 
+## Related reading
+
+- [CRM Reporting for Owners Who Don't Trust Their Sales Numbers](/blog/crm-reporting-owners-dont-trust-numbers/)
+- [How to Record Sales Calls and Stay Within the Law](/blog/how-to-record-sales-calls-legally/)
+- [Lead Routing Rules: How to Make Sure No Enquiry Gets Missed](/blog/lead-routing-rules-crm/)
+- [Migrating From Spreadsheets to Salesforce Without Losing Your Sales Team](/blog/migrating-spreadsheets-to-salesforce-without-losing-sales-team/)
+
 A CRM that nobody trusts is worse than no CRM at all, because it gives false confidence in numbers that are not real. If you are planning a rollout, or inheriting one that has stalled, it is worth getting someone who has seen this pattern before to look at the setup, not just the software. [Talk to us](/contact/) if you want a second opinion before you commit a whole sales team to a new system.

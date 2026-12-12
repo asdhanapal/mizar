@@ -68,4 +68,11 @@ Keyword research works best as an ongoing habit rather than a single exercise do
 4. Check what already ranks for your strongest candidates.
 5. Group related phrases and build one solid page per genuine topic.
 
+## Related reading
+
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+- [Google Business Profile: The Most Underused Free SEO Tool](/blog/google-business-profile-seo/)
+
 Keyword research done this way takes an afternoon, not a specialist tool subscription. If you want help turning this into an actual content plan, [talk to us](/contact/).

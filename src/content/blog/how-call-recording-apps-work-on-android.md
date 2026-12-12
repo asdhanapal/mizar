@@ -56,4 +56,11 @@ The hardest part of building a call-recording app well is not any single feature
 
 Ask specifically how the app behaves with no internet connection at the moment of the call, whether it has been tested on the actual phone models and Android versions your team uses, where recordings are stored and who can access them, and how call details actually reach your CRM. These questions tend to separate a genuinely reliable app from one that only looks reliable in a short demo.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you want to see how CORE handles this on your own team's phones and CRM, [book a demo](/contact/).

@@ -64,4 +64,11 @@ When stages reflect real buyer behaviour, lost deals get marked honestly, and th
 
 None of this requires expensive software. It requires sitting down with how your sales process actually works before building anything in the CRM, and keeping the structure honest once it is live.
 
+## Related reading
+
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+
 If your pipeline has turned into a list nobody trusts, or you are setting one up for the first time and want it built around how your business actually sells, [get in touch](/contact/).

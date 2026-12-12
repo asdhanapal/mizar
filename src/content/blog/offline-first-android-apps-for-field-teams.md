@@ -60,4 +60,11 @@ Full offline-first architecture is not the only option between "needs no interne
 
 Picture a normal working day for the people who will use this app. If they regularly spend real stretches of time somewhere with no signal, a warehouse floor, a delivery route, a site without towers nearby, offline-first earns its cost. If connectivity drops are rare and brief, simpler retry logic and clear error messages will usually do the job for far less engineering effort.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you are building a field app and are not sure whether it needs full offline support, [tell us how your team actually works](/contact/) and we will help you scope it honestly, not oversell it.

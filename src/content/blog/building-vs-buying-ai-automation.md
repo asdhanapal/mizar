@@ -62,4 +62,11 @@ Whichever path you choose first, be aware that switching later has real cost, no
 
 Neither building nor buying is the universally better choice. Buying gets you moving fast with lower upfront risk, at the cost of fitting your process to someone else's assumptions. Building gets you an exact fit, at the cost of real upfront investment and an ongoing maintenance commitment you need to be honest with yourself about taking on. The right answer depends on your specific process, your budget, and your appetite for ongoing upkeep, not on which option sounds more impressive.
 
+## Related reading
+
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [How to Measure Whether an Automation Project Actually Paid Off](/blog/measuring-automation-project-roi/)
+- [How to Pick the Right First Automation Project for Your Business](/blog/picking-first-automation-project/)
+- [Where AI Automation Actually Saves Time in a Small Business](/blog/where-ai-automation-saves-time-small-business/)
+
 If you want help thinking through which path makes sense for your specific situation, [talk to us](/contact/).

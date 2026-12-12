@@ -62,4 +62,11 @@ A business whose customers mostly search with specific intent, such as "emergenc
 
 One more practical difference worth knowing: SEO performance is relatively straightforward to measure against real business outcomes, since tools like Search Console and Analytics can connect a specific search term to a visit, and sometimes all the way through to an enquiry. Social media performance is often measured through platform-reported numbers such as reach, impressions and engagement, which are useful for understanding activity but do not always translate cleanly into a clear picture of actual leads or sales. This does not make social media less valuable. It does mean a business should be honest with itself about which channel's numbers are being judged by a genuinely comparable standard, rather than assuming a large reach number and a smaller but well-tracked traffic number mean one channel is automatically outperforming the other.
 
+## Related reading
+
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+- [Email Marketing Basics for Businesses That Have Never Done It](/blog/email-marketing-basics/)
+
 If you want help deciding where your own limited time and budget would actually go furthest, [talk to us](/contact/).

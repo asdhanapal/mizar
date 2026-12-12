@@ -63,4 +63,11 @@ Choosing a hosting location addresses where data physically sits, but it does no
 
 A team that answers these plainly, and is willing to configure hosting to a specific regional requirement when asked, is giving you a useful signal about how seriously they take this.
 
+## Related reading
+
+- [What Cloud Migration to AWS Actually Means, and Whether You Need It Yet](/blog/aws-cloud-migration-do-you-need-it/)
+- [Currency and Invoicing When Paying an Offshore Software Team](/blog/currency-invoicing-offshore-software-team/)
+- [Web Developer Won't Give You Access? How to Get Control Back](/blog/developer-wont-give-website-access/)
+- [A Founder's Guide to Working With a Remote Engineering Team Across Time Zones](/blog/founders-guide-remote-engineering-team-time-zones/)
+
 This article is general awareness information about data residency as a concept, not legal advice. Confirm any specific regulatory, contractual or industry requirement that applies to your business with a qualified lawyer before making decisions based on it. If you want to talk through how we would configure hosting and data handling for a specific project, [talk to us](/contact/).

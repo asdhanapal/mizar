@@ -79,4 +79,11 @@ Treating third-party app permissions with the same discipline as internal user p
 
 CRM permissions are easy to get right at launch and easy to let drift once the business grows, people change roles, and nobody revisits the original setup. Treating permission review as a recurring task, even briefly once or twice a year, catches most of the gaps that otherwise accumulate quietly.
 
+## Related reading
+
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+
 If your CRM permissions were set up once years ago and never reviewed since, it is worth an audit before, not after, something goes wrong. [Talk to us](/contact/) about reviewing your current setup, or see our [Salesforce implementation service](/services/salesforce-implementation/) if you are configuring permissions as part of a new rollout.

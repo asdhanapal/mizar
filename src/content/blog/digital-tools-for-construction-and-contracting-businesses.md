@@ -87,4 +87,11 @@ Contracting businesses often share equipment across multiple active sites, and l
 
 The common thread across all of this is that it needs to work for people on a site, often with limited time and patience for complicated software, not just for someone sitting at a desk in the office. A simple mobile app or mobile-friendly tool that lets site staff log progress, materials and issues in a couple of taps tends to get used consistently. A complicated system that requires sitting down at a computer usually does not, no matter how capable it is on paper. Starting with the smallest version that site staff will actually use every day, and expanding it gradually, tends to work far better than trying to launch a fully featured system all at once.
 
+## Related reading
+
+- [Digital Transformation for Family Businesses Making the Jump From Paper and Spreadsheets](/blog/digital-transformation-for-family-businesses-leaving-spreadsheets/)
+- [8 Questions to Ask Before Hiring a Software Company](/blog/questions-to-ask-before-hiring-a-software-company/)
+- [Software for Financial Services Startups: Compliance-Aware Basics](/blog/software-for-financial-services-startups-compliance-aware-basics/)
+- [Software for Logistics and Delivery Businesses: The Core Needs](/blog/software-for-logistics-and-delivery-businesses-core-needs/)
+
 If you want help building a simple site progress and material tracking tool that your crews will actually use, [talk to us](/contact/).

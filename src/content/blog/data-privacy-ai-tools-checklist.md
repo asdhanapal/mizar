@@ -61,4 +61,11 @@ Once you have checked a tool, write down what you found: where the data goes, wh
 
 Checking an AI tool's data handling before adoption is a short, specific exercise, not a lengthy legal process, for most low- and medium-risk use cases. For anything touching customer personal data, financial information, or health information, it is worth slowing down and getting a proper answer in writing before you connect it to real data. This single habit prevents most of the privacy problems businesses run into with AI tools.
 
+## Related reading
+
+- [AI Tools for Small Business Owners Who Have Never Used Any](/blog/ai-tools-for-small-business-beginners/)
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+
 If you want a second opinion on a specific tool's data practices before you adopt it, [get in touch](/contact/).

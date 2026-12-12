@@ -65,4 +65,11 @@ Sometimes repositioning the router solves the problem outright. Other times, an 
 
 Basic network setup, changing default passwords, setting up a guest network, and keeping devices updated, is manageable without specialist knowledge. More complex situations, like a growing office needing multiple access points, a network supporting several locations, or any setup involving sensitive customer data, benefit from a proper technical review. Getting the fundamentals right yourself first still matters, because it means any outside help is building on a reasonably solid foundation rather than fixing basic gaps first.
 
+## Related reading
+
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [What Happens to Your Business Data When an Employee Leaves](/blog/business-data-when-employee-leaves/)
+- [Data Backup Basics Every Small Business Gets Wrong](/blog/data-backup-basics-small-business-mistakes/)
+- [Device Management for Small Teams: What Actually Matters](/blog/device-management-for-small-teams/)
+
 If you want a straightforward review of your current network setup, [get in touch](/contact/) and we can take a look and tell you plainly what, if anything, needs attention.

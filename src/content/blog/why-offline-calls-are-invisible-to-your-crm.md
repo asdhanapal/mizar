@@ -26,4 +26,11 @@ When calls happen outside the system, managers lose:
 
 The fix is not to force agents back onto a dialer that does not work. It is to capture the calls where they already happen. An Android app such as [CORE](/core/) detects calls, records them, uploads the audio to cloud storage and syncs the metadata to the CRM automatically.
 
+## Related reading
+
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+- [How to Choose Business Software Without Getting Locked In](/blog/choose-business-software-without-lock-in/)
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+
 Recording laws differ by country and state, so make sure your process obtains the consent required where you operate.

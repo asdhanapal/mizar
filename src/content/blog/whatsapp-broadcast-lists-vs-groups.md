@@ -64,4 +64,11 @@ The reverse mistake also happens: businesses build a broadcast list assuming it 
 
 If the goal is reaching a large list of customers reliably, with messages that are tracked, consented to, and allowed to use proper templates, both of these features fall short. Broadcast lists depend on whether people saved your number, and groups were never designed to carry one-way marketing at all. That is exactly the gap the official WhatsApp Business Platform is built to close, with proper opt-in handling and delivery you can actually rely on.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [How to Measure WhatsApp Marketing ROI Honestly](/blog/measuring-whatsapp-marketing-roi/)
+- [Multi-Agent WhatsApp: How Teams Share One Business Number Properly](/blog/multi-agent-whatsapp-shared-number/)
+- [Salesforce Integration With WhatsApp: What's Actually Possible](/blog/salesforce-whatsapp-integration-whats-possible/)
+
 If you are not sure which approach fits your customers, [talk to us](/contact/). We help businesses choose between broadcast-style updates, community groups, and a proper WhatsApp Business Platform setup, based on what you are actually trying to do.

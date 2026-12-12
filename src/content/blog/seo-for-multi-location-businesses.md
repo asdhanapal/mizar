@@ -66,4 +66,11 @@ Just as content and profiles need to be specific to each location, so does the e
 
 Start by auditing what currently exists: how many locations have verified Google Business Profiles, how many have genuinely unique location pages versus templated ones, and whether business details are actually consistent everywhere they appear. Multi-location SEO rewards the same accuracy and consistency as single-location SEO, simply applied correctly across every location at once rather than left to drift between them.
 
+## Related reading
+
+- [Google Business Profile: The Most Underused Free SEO Tool](/blog/google-business-profile-seo/)
+- [Local SEO: How to Actually Rank for "Near Me" Searches](/blog/local-seo-near-me-searches/)
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+
 If you want help auditing or building out proper location pages and profiles across your locations, [talk to us](/contact/).

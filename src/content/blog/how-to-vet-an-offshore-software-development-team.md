@@ -77,4 +77,11 @@ Time zone gaps and written communication across language and culture are the mos
 
 None of these checks individually guarantees a good outcome, and no team will score perfectly on every point. What you are looking for is a pattern: do they answer plainly, put things in writing, and welcome scrutiny rather than brushing past it. A team that is comfortable being checked thoroughly before you sign is usually a team that is comfortable being held to its word afterward.
 
+## Related reading
+
+- [How to Evaluate a Developer's Portfolio Before Hiring Them](/blog/how-to-evaluate-a-developers-portfolio/)
+- [Offshore, Outsourced or In-House: What the Terms Actually Mean](/blog/offshore-vs-outsourced-vs-in-house-development/)
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+- [How to Manage a Remote Development Team Without Micromanaging](/blog/how-to-manage-a-remote-development-team/)
+
 If you want a second opinion on an offshore proposal you have received, or want to talk through how we structure engagements ourselves, [get in touch](/contact/).

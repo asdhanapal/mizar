@@ -64,4 +64,11 @@ Backups are one part of disaster recovery, not the whole thing. A backup tells y
 
 A backup that has never been restored is an assumption, not a guarantee. Software bugs, misconfigured schedules and silent failures are common enough that testing a restore occasionally, ideally into a separate environment, is the only way to know your backups would actually work when you need them. This does not need to happen often, but it needs to happen.
 
+## Related reading
+
+- [What a Disaster Recovery Plan Actually Looks Like for a Small Business](/blog/disaster-recovery-plan-small-business/)
+- [AWS Costs Explained: Why Bills Spike and How to Control Them](/blog/aws-costs-explained-why-bills-spike/)
+- [AWS for Small Businesses: What You Actually Need vs What Gets Oversold](/blog/aws-for-small-business-what-you-actually-need/)
+- [AWS vs Google Cloud vs Azure: Does It Matter for a Small Business](/blog/aws-vs-google-cloud-vs-azure-small-business/)
+
 Getting backups right is less about buying a tool and more about designing the setup correctly from the start. If you want a straight assessment of whether your current backup setup would actually protect you, [talk to our cloud team](/services/cloud-aws/).

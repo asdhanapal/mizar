@@ -67,4 +67,11 @@ Many projects do not have to pick one model for the whole engagement. A common a
 
 Neither model is inherently better. The mistake is picking one by habit or by whichever a vendor pushes, rather than by matching it to how settled your requirements actually are and how much involvement you can realistically give the project. Get that match right, and the contract type stops being a source of friction and becomes what it is meant to be: a fair way to share risk between two sides.
 
+## Related reading
+
+- [How to Structure a Software Contract to Protect Your Business](/blog/how-to-structure-a-software-contract/)
+- [What a Realistic Project Timeline Looks Like vs. a Sales Promise](/blog/realistic-software-project-timeline-vs-sales-promise/)
+- [Why the Cheapest Quote Is Rarely the Cheapest Outcome](/blog/why-the-cheapest-quote-is-rarely-the-cheapest-outcome/)
+- [Agency vs. Freelancer vs. In-House Developer: Honest Tradeoffs](/blog/agency-vs-freelancer-vs-in-house-developer/)
+
 If you are weighing which structure fits a project you are about to start, [get in touch](/contact/) and we will walk through it honestly, including whether we think our own pricing would suit what you are planning.

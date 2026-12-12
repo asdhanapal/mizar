@@ -63,4 +63,11 @@ It is reasonable to want some sense of scale before committing to a project, eve
 
 The single most reliable way to launch sooner is to build less in version one, deliberately, not accidentally. A small, well-built first version that does one job properly, tested with a small group before going fully public, reaches real users faster and with fewer surprises than a bigger version that keeps slipping while trying to do everything at once.
 
+## Related reading
+
+- [Android App Maintenance: What Breaks After Google Play Policy Updates](/blog/android-app-maintenance-google-play-policy-updates/)
+- [App Permissions: What to Actually Ask For, and Why Users Refuse the Rest](/blog/android-app-permissions-what-to-ask-for/)
+- [Android App, Website or Web App: What Should You Build First?](/blog/android-app-vs-website-vs-web-app-what-to-build-first/)
+- [App Analytics: What to Actually Track in Your First Version](/blog/app-analytics-what-to-track-in-version-one/)
+
 If you want a realistic timeline for an Android app you are planning, [tell us what it needs to do](/contact/) and we will walk through the stages honestly for your specific case.

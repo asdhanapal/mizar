@@ -60,4 +60,11 @@ Once an automated version is running, repeat the same measurement, including the
 
 AI automation saves real time in a small business, but on a narrower set of tasks than most pitches suggest: repetitive writing, summarizing, answering routine questions, routing, and structured data entry. On judgment calls, highly variable work, and low-volume tasks, the time savings are often smaller than they look on a slide, and sometimes the automation itself becomes a new task to manage.
 
+## Related reading
+
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [Building vs Buying AI Automation for Your Business](/blog/building-vs-buying-ai-automation/)
+- [How to Measure Whether an Automation Project Actually Paid Off](/blog/measuring-automation-project-roi/)
+- [How to Pick the Right First Automation Project for Your Business](/blog/picking-first-automation-project/)
+
 If you want a straight assessment of where automation would actually save your business time, rather than a general sales pitch, [talk to us](/contact/).

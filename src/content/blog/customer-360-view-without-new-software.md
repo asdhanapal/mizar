@@ -71,4 +71,11 @@ This is the actual payoff worth aiming for, more than the dashboard itself: fewe
 
 ## Starting with what you already pay for
 
+## Related reading
+
+- [How to Connect Your Website Forms to Any CRM Automatically](/blog/connect-website-forms-to-crm-automatically/)
+- [CRM API Integration: What It Actually Takes to Connect Two Systems](/blog/crm-api-integration-explained/)
+- [Two-Way CRM Sync Explained: What Breaks and Why](/blog/two-way-crm-sync-explained/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+
 A genuinely useful customer 360 view is well within reach for most businesses without buying a new platform, as long as the existing systems are connected properly and the matching logic is solid. [Talk to us](/contact/) about what a simple version of this would look like for your specific set of tools, or see our [CRM integration service](/services/crm-integration-development/) for how we approach connecting existing systems.

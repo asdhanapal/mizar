@@ -72,4 +72,11 @@ The steps above are deliberately the smaller, high-impact subset. They will not 
 
 The biggest mistake with cybersecurity checklists is treating them as a project with an end date. New staff join, new tools get adopted, and new threats appear. A short review every few months, checking that the basics above are still in place and still being followed, is what actually keeps a small business protected over time, rather than just protected on the day the checklist was first completed.
 
+## Related reading
+
+- [What Happens to Your Business Data When an Employee Leaves](/blog/business-data-when-employee-leaves/)
+- [Data Backup Basics Every Small Business Gets Wrong](/blog/data-backup-basics-small-business-mistakes/)
+- [Device Management for Small Teams: What Actually Matters](/blog/device-management-for-small-teams/)
+- [How to Plan an IT Budget When You've Never Had One](/blog/how-to-plan-an-it-budget/)
+
 If you want an honest assessment of where your business currently stands against this list, [get in touch](/contact/) and we will go through it with you directly.

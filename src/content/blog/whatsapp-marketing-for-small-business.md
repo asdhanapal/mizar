@@ -48,4 +48,11 @@ These are the ideas behind WhatsApp's rules. Policies change, so always check Wh
 
 Begin with one useful message to customers who have already agreed, such as an order update. See how people respond, then add more. Connecting WhatsApp to your customer records means messages can be sent automatically and replies do not get lost.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [WhatsApp Business API vs the WhatsApp Business App: What's Actually Different](/blog/whatsapp-business-api-vs-app/)
+- [How to Set Up a WhatsApp Catalog for a Small Business](/blog/whatsapp-catalog-setup-guide/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+
 If you want to set this up properly, [talk to us](/contact/). We build WhatsApp messaging on the official platform with permission handling and CRM integration.

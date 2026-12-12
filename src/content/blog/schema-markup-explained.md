@@ -63,4 +63,11 @@ Many website platforms offer plugins or built-in features that generate schema a
 
 Start with whichever schema type most obviously matches your actual content, such as LocalBusiness for a business's own pages, or FAQPage for a page that genuinely contains a list of questions and answers. Validate the implementation using Google's Rich Results Test before considering it done, and check Search Console periodically for structured data errors that can appear as a site changes over time.
 
+## Related reading
+
+- [Backlinks Explained: What Actually Helps and What Google Penalizes](/blog/backlinks-explained/)
+- [Content Marketing vs Paid Ads: Where Should a Small Budget Go First](/blog/content-marketing-vs-paid-ads/)
+- [Core Web Vitals Explained in Plain English](/blog/core-web-vitals-explained/)
+- [Google Business Profile: The Most Underused Free SEO Tool](/blog/google-business-profile-seo/)
+
 If you want help implementing schema markup correctly on the pages where it would genuinely help, [talk to us](/contact/).

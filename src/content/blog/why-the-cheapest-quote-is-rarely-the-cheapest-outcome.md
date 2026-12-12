@@ -56,4 +56,11 @@ A vendor who answers these plainly, whether their price is high or low, is givin
 
 None of this means expensive is automatically better. Plenty of higher quotes reflect overhead rather than quality, and plenty of efficient, well-run teams genuinely cost less without cutting anything that matters. The goal is not to distrust low prices on principle, it is to stop treating price as a stand-in for quality in either direction, and to actually compare what each quote is proposing to deliver, in enough detail to judge whether the number makes sense.
 
+## Related reading
+
+- [Fixed Price vs. Time and Materials: Which Contract Type Fits Your Project](/blog/fixed-price-vs-time-and-materials-contracts/)
+- [How to Structure a Software Contract to Protect Your Business](/blog/how-to-structure-a-software-contract/)
+- [Red Flags When Hiring a Freelance Developer](/blog/red-flags-hiring-a-freelance-developer/)
+- [How to Evaluate a Developer's Portfolio Before Hiring Them](/blog/how-to-evaluate-a-developers-portfolio/)
+
 If you want a second opinion on a quote you have received, or want a proposal built from an honest look at your actual scope, [get in touch](/contact/).

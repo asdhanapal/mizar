@@ -71,4 +71,11 @@ Whatever the policy, consistency matters more than generosity. Customers who get
 
 SaaS billing is one of those parts of a product that customers barely notice when it works, and notice immediately when it does not. Getting the fundamentals right, clear trials, sensible handling of failed payments, correct proration and honest invoicing, prevents a steady stream of support headaches later.
 
+## Related reading
+
+- [Building a SaaS Admin Panel: What It Needs From Day One](/blog/building-a-saas-admin-panel-from-day-one/)
+- [Building a SaaS Product With a Small Team: What to Outsource First](/blog/building-saas-with-a-small-team-what-to-outsource/)
+- [CRM or Custom-Built Lead Tracker: How to Choose](/blog/crm-vs-custom-lead-tracker/)
+- [Currency and Invoicing When Paying an Offshore Software Team](/blog/currency-invoicing-offshore-software-team/)
+
 If you are building subscription billing into a SaaS product and want it set up properly from the start, [talk to us](/contact/) about what that would involve for your pricing model.

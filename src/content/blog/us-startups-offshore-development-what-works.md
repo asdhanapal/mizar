@@ -58,4 +58,11 @@ It also tends to suit founders who are comfortable making decisions without a sa
 
 A startup evaluating this arrangement for the first time does better by agreeing on the basics upfront rather than discovering them mid-project. Before work begins, it is worth settling: what the standing cadence of written updates will look like, which early-morning or late-evening slots either side is actually willing to use for a live call, and who the single point of contact is on each side so questions do not get lost between people. None of this is complicated, but skipping it is the most common reason an otherwise well-matched offshore engagement starts off rocky.
 
+## Related reading
+
+- [How to Vet an Offshore Software Development Team Before You Sign Anything](/blog/how-to-vet-an-offshore-software-development-team/)
+- [New Zealand SMEs and Offshore Software Development: A Practical Guide](/blog/new-zealand-smes-offshore-software-development-guide/)
+- [Offshore, Outsourced or In-House: What the Terms Actually Mean](/blog/offshore-vs-outsourced-vs-in-house-development/)
+- [Onshore, Nearshore or Offshore: What the Terms Actually Mean and How to Choose](/blog/onshore-nearshore-offshore-what-the-terms-mean/)
+
 If you are a US startup weighing whether this working rhythm fits your stage and your team's habits, [see our United States service page](/locations/united-states/) for exactly how we structure async delivery, or [talk to us](/contact/) for a straight conversation about your specific project.

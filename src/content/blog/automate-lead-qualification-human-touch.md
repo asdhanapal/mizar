@@ -64,4 +64,11 @@ If you already know where your enquiries naturally arrive, whether that is Whats
 
 Automating lead qualification saves time on sorting, not on selling. It will not make a weak sales process stronger, and it can make a confusing or impersonal one worse if the automated step feels like a wall between the customer and a real person. The businesses that get real value from this treat it as a fast, polite first filter, not a replacement for the human part of selling.
 
+## Related reading
+
+- [AI Agents in Sales: Realistic Use Cases Beyond the Hype](/blog/ai-agents-in-sales-realistic-use-cases/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Call Summarization: What It Actually Gets Right and Wrong](/blog/ai-call-summarization-right-and-wrong/)
+- [AI Chatbots vs AI Agents: What's Actually Different](/blog/ai-chatbots-vs-ai-agents-difference/)
+
 If you want help figuring out which parts of your lead process are worth automating and which should stay with your team, [get in touch](/contact/).

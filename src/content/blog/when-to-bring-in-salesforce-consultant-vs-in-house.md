@@ -64,4 +64,11 @@ Two patterns are worth watching for regardless of which way you lean. The first 
 
 Ask for specific experience with the exact type of task you need, not general Salesforce credentials. Ask how they handle knowledge transfer, since a good consultant should leave your internal team more capable afterward, not more dependent. And be clear about scope upfront, so you are not paying consultant rates for routine work that could easily move in-house once the complex part is done.
 
+## Related reading
+
+- [How to Clean Up a Messy Salesforce Org Before Re-Implementing](/blog/clean-up-messy-salesforce-org-before-reimplementing/)
+- [How Lead Scoring Works in Salesforce and When It's Worth Setting Up](/blog/how-lead-scoring-works-in-salesforce/)
+- [How to Choose a Salesforce Implementation Partner](/blog/how-to-choose-a-salesforce-implementation-partner/)
+- [Migrating From Spreadsheets to Salesforce Without Losing Your Sales Team](/blog/migrating-spreadsheets-to-salesforce-without-losing-sales-team/)
+
 If you are not sure whether your next Salesforce project needs outside help, [talk to us](/contact/) and we can give you an honest read on the scope involved.

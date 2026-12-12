@@ -76,4 +76,11 @@ Financial software is generally expected to be changed carefully, not casually, 
 
 Rather than trying to anticipate every possible regulatory requirement before writing any code, a reasonable starting posture for most financial services startups is: build audit trails and access control in from day one rather than planned as a later addition, keep sensitive data handling deliberately conservative, and get compliance input early on the specific requirements for your licence and activity, rather than after the product is already built.
 
+## Related reading
+
+- [How to Avoid Getting Your WhatsApp Business Number Banned](/blog/avoid-whatsapp-business-number-ban/)
+- [Digital Tools for Construction and Contracting Businesses](/blog/digital-tools-for-construction-and-contracting-businesses/)
+- [Digital Transformation for Family Businesses Making the Jump From Paper and Spreadsheets](/blog/digital-transformation-for-family-businesses-leaving-spreadsheets/)
+- [GDPR Basics Every Business Selling Into Europe Should Know](/blog/gdpr-basics-for-businesses-selling-to-europe/)
+
 This post is general awareness information, not legal or financial compliance advice. If you want help building the technical side of this, audit trails, access control, and reliable transaction handling, once you have clarity on your specific compliance requirements, [talk to us](/contact/).

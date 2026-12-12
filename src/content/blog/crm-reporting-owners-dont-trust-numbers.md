@@ -71,4 +71,11 @@ A good sign to look for: reps start correcting the CRM themselves, in real time,
 
 ## Getting back to numbers you can act on
 
+## Related reading
+
+- [How to Record Sales Calls and Stay Within the Law](/blog/how-to-record-sales-calls-legally/)
+- [Lead Routing Rules: How to Make Sure No Enquiry Gets Missed](/blog/lead-routing-rules-crm/)
+- [CRM Adoption: Why Sales Teams Resist New Systems and How to Fix It](/blog/why-sales-teams-resist-new-crm/)
+- [Call Logging in CRM: Why Most Teams Never Set It Up Properly](/blog/call-logging-in-crm/)
+
 Trustworthy CRM reporting is less about finding the right dashboard and more about building the discipline that feeds it. If your team's numbers have drifted from reality, fixing the inputs is usually faster and cheaper than replacing the system. [Talk to us](/contact/) if you want help diagnosing where your specific reporting has gone wrong, or see our [CRM integration service](/services/crm-integration-development/) for related setup work.

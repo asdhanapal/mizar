@@ -76,4 +76,11 @@ If you are unsure whether your team has actually crossed the line, try this: pic
 
 ## Knowing when it's time
 
+## Related reading
+
+- [How Much Should a Small Business Spend on CRM Customization](/blog/how-much-spend-crm-customization/)
+- [WhatsApp Business API vs the WhatsApp Business App: What's Actually Different](/blog/whatsapp-business-api-vs-app/)
+- [How AI Agents Are Actually Being Used in Small Businesses Today](/blog/ai-agents-small-business-real-uses/)
+- [AI Tools for Small Business Owners Who Have Never Used Any](/blog/ai-tools-for-small-business-beginners/)
+
 There is no shame in using a spreadsheet for as long as it genuinely works. The mistake is staying on one well past the point where the cracks are visible, because the cost of that delay shows up as missed follow-ups and lost leads, not as a line item anyone notices on a budget. If the signs above sound familiar, [talk to us](/contact/) about a CRM setup sized appropriately for where your business actually is, or see our [CRM integration service](/services/crm-integration-development/) for how we handle this kind of migration.

@@ -77,4 +77,11 @@ This is not as strong a solution as individual accounts, since you still cannot 
 
 None of this needs to happen as one disruptive overhaul. Rolling out a password manager, switching one shared login at a time to individual accounts, and turning on multi-factor authentication for the most sensitive systems first is enough to materially reduce risk within a few weeks, without asking the team to change everything about how they work on day one.
 
+## Related reading
+
+- [What a Basic Cybersecurity Checklist Actually Looks Like for a Small Business](/blog/basic-cybersecurity-checklist-small-business/)
+- [What Happens to Your Business Data When an Employee Leaves](/blog/business-data-when-employee-leaves/)
+- [Data Backup Basics Every Small Business Gets Wrong](/blog/data-backup-basics-small-business-mistakes/)
+- [Device Management for Small Teams: What Actually Matters](/blog/device-management-for-small-teams/)
+
 If you want help setting this up properly for your team, [get in touch](/contact/) and we can put together a plan that fits how your business actually operates.
